@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "source": "Mackolik",
-  "updatedAt": "2026-12-24T06:09:51.906802+03:00",
+  "updatedAt": "2026-12-24T13:52:49.202137+03:00",
   "matches": [
     {
       "id": "c42j166bjyt3hsbbdgzy47fh0",
@@ -24,26 +24,31 @@
       "sortOrder": 0,
       "mstUtc": 1798106400000,
       "competitionId": "7af85xa75vozt2l4hzi6ryts7",
-      "periodId": 16,
+      "periodId": 10,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
+      "lastUpdated": 1798109500000,
+      "status": "state",
+      "state": "live",
+      "substate": "halfTime",
       "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
+        "home": "3",
+        "away": "0",
+        "ht": {
+          "home": 3,
+          "away": 0
+        },
         "agg": null,
         "pen": null
       },
-      "statusBoxContent": null,
+      "statusBoxContent": "İY",
       "winner": null,
       "advancingTeam": null,
       "redCards": {
         "home": 0,
         "away": 0
-      }
+      },
+      "iddaaCode": 3452280,
+      "liveBetting": true
     },
     {
       "id": "c3169ekf8pn7fh3ptmgjgpc7o",
@@ -68,7 +73,7 @@
       "competitionId": "7af85xa75vozt2l4hzi6ryts7",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -85,7 +90,9 @@
       "redCards": {
         "home": 0,
         "away": 0
-      }
+      },
+      "iddaaCode": 3452265,
+      "liveBetting": true
     },
     {
       "id": "c298jjenko6hrcmecv897y7mc",
@@ -110,7 +117,7 @@
       "competitionId": "7af85xa75vozt2l4hzi6ryts7",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -127,7 +134,9 @@
       "redCards": {
         "home": 0,
         "away": 0
-      }
+      },
+      "iddaaCode": 3484268,
+      "liveBetting": true
     },
     {
       "id": "c4lcl3n6ti9sgsbk2fkigqxw4",
@@ -152,7 +161,7 @@
       "competitionId": "7af85xa75vozt2l4hzi6ryts7",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -169,7 +178,9 @@
       "redCards": {
         "home": 0,
         "away": 0
-      }
+      },
+      "iddaaCode": 3452289,
+      "liveBetting": true
     },
     {
       "id": "c3t64qofej7uxl67xhp8coaac",
@@ -194,7 +205,7 @@
       "competitionId": "7af85xa75vozt2l4hzi6ryts7",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -211,7 +222,9 @@
       "redCards": {
         "home": 0,
         "away": 0
-      }
+      },
+      "iddaaCode": 3452283,
+      "liveBetting": true
     },
     {
       "id": "bq8gxjqppxlv94m0dizv3k55g",
@@ -236,7 +249,7 @@
       "competitionId": "3btdfgw79qiz3jmyfudovtbu2",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -280,7 +293,7 @@
       "competitionId": "3btdfgw79qiz3jmyfudovtbu2",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -324,7 +337,7 @@
       "competitionId": "3btdfgw79qiz3jmyfudovtbu2",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -368,7 +381,7 @@
       "competitionId": "8k1xcsyvxapl4jlsluh3eomre",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -412,7 +425,7 @@
       "competitionId": "8k1xcsyvxapl4jlsluh3eomre",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -456,7 +469,7 @@
       "competitionId": "8k1xcsyvxapl4jlsluh3eomre",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -500,7 +513,7 @@
       "competitionId": "1eruend45vd20g9hbrpiggs5u",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -544,7 +557,7 @@
       "competitionId": "f39uq10c8xhg5e6rwwcf6lhgc",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -588,7 +601,7 @@
       "competitionId": "f39uq10c8xhg5e6rwwcf6lhgc",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -632,7 +645,7 @@
       "competitionId": "1zcp6rnjil25rnsv1ttcz3dhx",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -651,7 +664,7 @@
         "away": 0
       },
       "iddaaCode": 3400667,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "98duxwt4r1005z06uod2fh79w",
@@ -676,7 +689,7 @@
       "competitionId": "1zcp6rnjil25rnsv1ttcz3dhx",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -695,7 +708,7 @@
         "away": 0
       },
       "iddaaCode": 3400663,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "macko17955875749884630407",
@@ -720,7 +733,7 @@
       "competitionId": "macko16413686295837732868",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -762,7 +775,7 @@
       "competitionId": "iu1vi94p4p28oozl1h9bvplr",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -781,7 +794,7 @@
         "away": 0
       },
       "iddaaCode": 3402748,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "bikkadgfgxj7vdbr5msnq3f9w",
@@ -806,7 +819,7 @@
       "competitionId": "iu1vi94p4p28oozl1h9bvplr",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -825,7 +838,7 @@
         "away": 0
       },
       "iddaaCode": 3402749,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "7e00cd83icjnf2erj23lsgw0k",
@@ -850,7 +863,7 @@
       "competitionId": "145hkd59i6foieuwr4mwi6wlq",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -869,7 +882,7 @@
         "away": 0
       },
       "iddaaCode": 3402754,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "bd5luxoaa0cxslfaatv4gfeac",
@@ -894,7 +907,7 @@
       "competitionId": "2r2ay9s8cr8pv2p5mq7b9hvpq",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -913,7 +926,7 @@
         "away": 0
       },
       "iddaaCode": 3468364,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "89r7dyd3c10zysp0k2m6ku61g",
@@ -938,7 +951,7 @@
       "competitionId": "2r2ay9s8cr8pv2p5mq7b9hvpq",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -957,7 +970,7 @@
         "away": 0
       },
       "iddaaCode": 3468359,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "2b1l9km2jaxluq4ltnu32p8no",
@@ -980,21 +993,24 @@
       "sortOrder": 30,
       "mstUtc": 1798101000000,
       "competitionId": "117yqo02rs8dykkxpm274w3bd",
-      "periodId": 16,
+      "periodId": 14,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
+      "lastUpdated": 1798109500000,
+      "status": "state",
+      "state": "post",
+      "substate": "fullTime",
       "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
+        "home": "4",
+        "away": "0",
+        "ht": {
+          "home": 0,
+          "away": 0
+        },
         "agg": null,
         "pen": null
       },
-      "statusBoxContent": null,
-      "winner": null,
+      "statusBoxContent": "MS",
+      "winner": "home",
       "advancingTeam": null,
       "redCards": {
         "home": 0,
@@ -1026,7 +1042,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1045,7 +1061,7 @@
         "away": 0
       },
       "iddaaCode": 3402732,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "5gx9j5hq3hsdowrnbiu3tlel0",
@@ -1070,7 +1086,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1089,7 +1105,7 @@
         "away": 0
       },
       "iddaaCode": 3402731,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "5h90y5y9g1zja8vz3xddgsjkk",
@@ -1114,7 +1130,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1133,7 +1149,7 @@
         "away": 0
       },
       "iddaaCode": 3402733,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "5hwntu7j9l2av571tghw42dqs",
@@ -1158,7 +1174,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1177,7 +1193,7 @@
         "away": 0
       },
       "iddaaCode": 3402735,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "5hkw9icvgtyc66h0mxmnxx8gk",
@@ -1202,7 +1218,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1221,133 +1237,7 @@
         "away": 0
       },
       "iddaaCode": 3402734,
-      "liveBetting": false
-    },
-    {
-      "id": "3fzehn6j2mz3wpitsq1gtkoic",
-      "rbId": null,
-      "matchName": "Al Wasl U23 vs Ajman U23",
-      "homeTeam": {
-        "id": "bwmnktqji2rrc976h1qf38zro",
-        "name": "Al Wasl U23",
-        "slug": "al-wasl-u23"
-      },
-      "awayTeam": {
-        "id": "ai8ucn8gxn1x5mz0a5ls3isyc",
-        "name": "Ajman U23",
-        "slug": "ajman-u23"
-      },
-      "matchSlug": "al-wasl-u23-vs-ajman-u23",
-      "seriesId": null,
-      "stageId": 94516,
-      "formatId": null,
-      "sortOrder": 37,
-      "mstUtc": 1798116600000,
-      "competitionId": "eh23n2rqhcdg7mpo3a7ec78yx",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "3ewzryw8kaesohpty8qsr5xxw",
-      "rbId": null,
-      "matchName": "Bani Yas U23 vs Kalba U23",
-      "homeTeam": {
-        "id": "3o6xmalecupxxqlv5ylj3yz9w",
-        "name": "Bani Yas U23",
-        "slug": "bani-yas-u23"
-      },
-      "awayTeam": {
-        "id": "9opdwah4a84s1g26yvi0zji8k",
-        "name": "Kalba U23",
-        "slug": "kalba-u23"
-      },
-      "matchSlug": "bani-yas-u23-vs-kalba-u23",
-      "seriesId": null,
-      "stageId": 94516,
-      "formatId": null,
-      "sortOrder": 38,
-      "mstUtc": 1798116600000,
-      "competitionId": "eh23n2rqhcdg7mpo3a7ec78yx",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "3f6ocdbhm2zcm5sekjykp1wyc",
-      "rbId": null,
-      "matchName": "Dubai United U23 vs Hatta U23",
-      "homeTeam": {
-        "id": "439dew2aacc0wwywiyslw2qdw",
-        "name": "Dubai United U23",
-        "slug": "dubai-united-u23"
-      },
-      "awayTeam": {
-        "id": "9j32s0w1bjrs0na1kmxy6gdg4",
-        "name": "Hatta U23",
-        "slug": "hatta-u23"
-      },
-      "matchSlug": "dubai-united-u23-vs-hatta-u23",
-      "seriesId": null,
-      "stageId": 94516,
-      "formatId": null,
-      "sortOrder": 39,
-      "mstUtc": 1798116600000,
-      "competitionId": "eh23n2rqhcdg7mpo3a7ec78yx",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
+      "liveBetting": true
     },
     {
       "id": "u7wwv30qjuu8a2i85gqdasyc",
@@ -1367,12 +1257,12 @@
       "seriesId": null,
       "stageId": 95899,
       "formatId": null,
-      "sortOrder": 40,
+      "sortOrder": 38,
       "mstUtc": 1798117200000,
       "competitionId": "duuc1qczfnawwncru1ly6o66",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1391,7 +1281,7 @@
         "away": 0
       },
       "iddaaCode": 3478534,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "v4pjroakgcr4zfmlrwau9hck",
@@ -1411,12 +1301,12 @@
       "seriesId": null,
       "stageId": 95899,
       "formatId": null,
-      "sortOrder": 41,
+      "sortOrder": 39,
       "mstUtc": 1798126200000,
       "competitionId": "duuc1qczfnawwncru1ly6o66",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1435,7 +1325,7 @@
         "away": 0
       },
       "iddaaCode": 3478537,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "vqgquaidyl46dsi4ilpzjklw",
@@ -1455,12 +1345,12 @@
       "seriesId": null,
       "stageId": 95899,
       "formatId": null,
-      "sortOrder": 42,
+      "sortOrder": 40,
       "mstUtc": 1798126200000,
       "competitionId": "duuc1qczfnawwncru1ly6o66",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1479,7 +1369,7 @@
         "away": 0
       },
       "iddaaCode": 3478536,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "9yxdk9ek6y41acf76wj8mncpg",
@@ -1499,12 +1389,12 @@
       "seriesId": null,
       "stageId": 92623,
       "formatId": null,
-      "sortOrder": 44,
+      "sortOrder": 42,
       "mstUtc": 1798117200000,
       "competitionId": "3nwcjuff6go8bs35fsnyq7h79",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1541,12 +1431,12 @@
       "seriesId": null,
       "stageId": 92623,
       "formatId": null,
-      "sortOrder": 45,
+      "sortOrder": 43,
       "mstUtc": 1798128000000,
       "competitionId": "3nwcjuff6go8bs35fsnyq7h79",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1583,12 +1473,12 @@
       "seriesId": null,
       "stageId": 95406,
       "formatId": null,
-      "sortOrder": 46,
+      "sortOrder": 44,
       "mstUtc": 1798070400000,
       "competitionId": "6lrwyoy74oz0t5udrnmuyql6a",
       "periodId": 14,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "state",
       "state": "post",
       "substate": "fullTime",
@@ -1630,12 +1520,12 @@
       "seriesId": null,
       "stageId": 95406,
       "formatId": null,
-      "sortOrder": 47,
+      "sortOrder": 45,
       "mstUtc": 1798142400000,
       "competitionId": "6lrwyoy74oz0t5udrnmuyql6a",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1674,12 +1564,12 @@
       "seriesId": null,
       "stageId": 95406,
       "formatId": null,
-      "sortOrder": 49,
+      "sortOrder": 47,
       "mstUtc": 1798142400000,
       "competitionId": "6lrwyoy74oz0t5udrnmuyql6a",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1718,12 +1608,12 @@
       "seriesId": null,
       "stageId": 95406,
       "formatId": null,
-      "sortOrder": 50,
+      "sortOrder": 48,
       "mstUtc": 1798142400000,
       "competitionId": "6lrwyoy74oz0t5udrnmuyql6a",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1762,12 +1652,12 @@
       "seriesId": null,
       "stageId": 95406,
       "formatId": null,
-      "sortOrder": 48,
+      "sortOrder": 46,
       "mstUtc": 1798142400000,
       "competitionId": "6lrwyoy74oz0t5udrnmuyql6a",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1804,12 +1694,12 @@
       "seriesId": null,
       "stageId": 95354,
       "formatId": null,
-      "sortOrder": 51,
+      "sortOrder": 50,
       "mstUtc": 1798131600000,
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1846,12 +1736,12 @@
       "seriesId": null,
       "stageId": 95354,
       "formatId": null,
-      "sortOrder": 52,
+      "sortOrder": 51,
       "mstUtc": 1798131600000,
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1888,12 +1778,12 @@
       "seriesId": null,
       "stageId": 95354,
       "formatId": null,
-      "sortOrder": 53,
+      "sortOrder": 52,
       "mstUtc": 1798131600000,
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1930,12 +1820,12 @@
       "seriesId": null,
       "stageId": 95354,
       "formatId": null,
-      "sortOrder": 54,
+      "sortOrder": 53,
       "mstUtc": 1798131600000,
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1972,12 +1862,12 @@
       "seriesId": null,
       "stageId": 95354,
       "formatId": null,
-      "sortOrder": 55,
+      "sortOrder": 54,
       "mstUtc": 1798131600000,
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2014,12 +1904,12 @@
       "seriesId": 100000743,
       "stageId": 100000770,
       "formatId": null,
-      "sortOrder": 18,
+      "sortOrder": 17,
       "mstUtc": 1798110000000,
       "competitionId": "macko16413686295837732868",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2056,24 +1946,27 @@
       "seriesId": null,
       "stageId": 92642,
       "formatId": null,
-      "sortOrder": 68,
+      "sortOrder": 67,
       "mstUtc": 1798101000000,
       "competitionId": "9729m7q80fqr4xnwjdwf2neac",
-      "periodId": 16,
+      "periodId": 14,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
+      "lastUpdated": 1798109500000,
+      "status": "state",
+      "state": "post",
+      "substate": "fullTime",
       "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
+        "home": "2",
+        "away": "5",
+        "ht": {
+          "home": 1,
+          "away": 3
+        },
         "agg": null,
         "pen": null
       },
-      "statusBoxContent": null,
-      "winner": null,
+      "statusBoxContent": "MS",
+      "winner": "away",
       "advancingTeam": null,
       "redCards": {
         "home": 0,
@@ -2083,7 +1976,7 @@
     {
       "id": "ldl5scoazh94h6t570iftkwk",
       "rbId": null,
-      "matchName": "Kasetsart U21 vs Prachuap",
+      "matchName": "Kasetsart U21 vs Prachuap U21",
       "homeTeam": {
         "id": "6km8upbkf7wfgr30ds9h9q7mc",
         "name": "Kasetsart U21",
@@ -2091,30 +1984,33 @@
       },
       "awayTeam": {
         "id": "b1nr2ti6ui68rpeykcsinb9xw",
-        "name": "Prachuap",
-        "slug": "prachuap"
+        "name": "Prachuap U21",
+        "slug": "prachuap-u21"
       },
-      "matchSlug": "kasetsart-u21-vs-prachuap",
+      "matchSlug": "kasetsart-u21-vs-prachuap-u21",
       "seriesId": null,
       "stageId": 92642,
       "formatId": null,
-      "sortOrder": 69,
+      "sortOrder": 68,
       "mstUtc": 1798106400000,
       "competitionId": "9729m7q80fqr4xnwjdwf2neac",
-      "periodId": 16,
+      "periodId": 10,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
+      "lastUpdated": 1798109500000,
+      "status": "state",
+      "state": "live",
+      "substate": "halfTime",
       "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
+        "home": "1",
+        "away": "0",
+        "ht": {
+          "home": 1,
+          "away": 0
+        },
         "agg": null,
         "pen": null
       },
-      "statusBoxContent": null,
+      "statusBoxContent": "İY",
       "winner": null,
       "advancingTeam": null,
       "redCards": {
@@ -2140,12 +2036,12 @@
       "seriesId": 100000743,
       "stageId": 100000770,
       "formatId": null,
-      "sortOrder": 17,
-      "mstUtc": 1798110000000,
+      "sortOrder": 22,
+      "mstUtc": 1798113600000,
       "competitionId": "macko16413686295837732868",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2182,12 +2078,12 @@
       "seriesId": 100000743,
       "stageId": 100000770,
       "formatId": null,
-      "sortOrder": 19,
+      "sortOrder": 18,
       "mstUtc": 1798110000000,
       "competitionId": "macko16413686295837732868",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2224,12 +2120,12 @@
       "seriesId": 100000743,
       "stageId": 100000770,
       "formatId": null,
-      "sortOrder": 20,
+      "sortOrder": 19,
       "mstUtc": 1798110000000,
       "competitionId": "macko16413686295837732868",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2266,12 +2162,12 @@
       "seriesId": 100000743,
       "stageId": 100000770,
       "formatId": null,
-      "sortOrder": 21,
+      "sortOrder": 20,
       "mstUtc": 1798110000000,
       "competitionId": "macko16413686295837732868",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2308,12 +2204,12 @@
       "seriesId": 100000743,
       "stageId": 100000770,
       "formatId": null,
-      "sortOrder": 22,
+      "sortOrder": 21,
       "mstUtc": 1798110000000,
       "competitionId": "macko16413686295837732868",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2350,12 +2246,12 @@
       "seriesId": null,
       "stageId": 95134,
       "formatId": null,
-      "sortOrder": 64,
+      "sortOrder": 63,
       "mstUtc": 1798128000000,
       "competitionId": "55wk5bkpezt6g1idk4yl7rpaj",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2392,12 +2288,12 @@
       "seriesId": null,
       "stageId": 96702,
       "formatId": null,
-      "sortOrder": 59,
+      "sortOrder": 58,
       "mstUtc": 1798120800000,
       "competitionId": "47ab9wtg48ksd11exck2122js",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2434,12 +2330,12 @@
       "seriesId": null,
       "stageId": 94461,
       "formatId": null,
-      "sortOrder": 56,
+      "sortOrder": 55,
       "mstUtc": 1798128000000,
       "competitionId": "2z9rz5s0wn8de1nnrvxzddf2w",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2458,7 +2354,7 @@
         "away": 0
       },
       "iddaaCode": 3411883,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "24jj6v6p8rog4qaxm71oiblzo",
@@ -2478,12 +2374,12 @@
       "seriesId": null,
       "stageId": 95134,
       "formatId": null,
-      "sortOrder": 65,
+      "sortOrder": 64,
       "mstUtc": 1798128000000,
       "competitionId": "55wk5bkpezt6g1idk4yl7rpaj",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2525,7 +2421,7 @@
       "competitionId": "f4jc2cc5nq7flaoptpi5ua4k4",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2564,12 +2460,12 @@
       "seriesId": null,
       "stageId": 96705,
       "formatId": null,
-      "sortOrder": 61,
+      "sortOrder": 60,
       "mstUtc": 1798131600000,
       "competitionId": "255lni1lapp38q1ce7pdkvkdl",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2606,12 +2502,12 @@
       "seriesId": null,
       "stageId": 96705,
       "formatId": null,
-      "sortOrder": 62,
+      "sortOrder": 61,
       "mstUtc": 1798135200000,
       "competitionId": "255lni1lapp38q1ce7pdkvkdl",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2651,16 +2547,19 @@
       "sortOrder": 23,
       "mstUtc": 1798102800000,
       "competitionId": "macko16413686295837732868",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
+      "periodId": 2,
+      "periodStart": 1798106800000,
+      "lastUpdated": 1798109500000,
+      "status": "minutes",
+      "state": "live",
       "substate": "none",
       "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
+        "home": "1",
+        "away": "3",
+        "ht": {
+          "home": 0,
+          "away": 0
+        },
         "agg": null,
         "pen": null
       },
@@ -2690,17 +2589,17 @@
       "seriesId": null,
       "stageId": 94419,
       "formatId": null,
-      "sortOrder": 43,
+      "sortOrder": 41,
       "mstUtc": 1798077600000,
       "competitionId": "civf31q1inxohs4a03y8reetf",
-      "periodId": 2,
-      "periodStart": 1798081558000,
-      "lastUpdated": 1798081678000,
-      "status": "minutes",
-      "state": "live",
-      "substate": "none",
+      "periodId": 14,
+      "periodStart": null,
+      "lastUpdated": 1798109500000,
+      "status": "state",
+      "state": "post",
+      "substate": "fullTime",
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0",
         "ht": {
           "home": 0,
@@ -2709,8 +2608,8 @@
         "agg": null,
         "pen": null
       },
-      "statusBoxContent": null,
-      "winner": null,
+      "statusBoxContent": "MS",
+      "winner": "home",
       "advancingTeam": null,
       "redCards": {
         "home": 0,
@@ -2737,12 +2636,12 @@
       "seriesId": null,
       "stageId": 94461,
       "formatId": null,
-      "sortOrder": 57,
+      "sortOrder": 56,
       "mstUtc": 1798129800000,
       "competitionId": "2z9rz5s0wn8de1nnrvxzddf2w",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2761,7 +2660,7 @@
         "away": 0
       },
       "iddaaCode": 3411885,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "dst3lndre8be511tqxia3wges",
@@ -2781,12 +2680,12 @@
       "seriesId": null,
       "stageId": 96628,
       "formatId": null,
-      "sortOrder": 58,
+      "sortOrder": 57,
       "mstUtc": 1798110000000,
       "competitionId": "4ad9sdnscsipc990sp5l5n1wq",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2823,12 +2722,12 @@
       "seriesId": null,
       "stageId": 96702,
       "formatId": null,
-      "sortOrder": 60,
+      "sortOrder": 59,
       "mstUtc": 1798135200000,
       "competitionId": "47ab9wtg48ksd11exck2122js",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2865,12 +2764,12 @@
       "seriesId": null,
       "stageId": 96706,
       "formatId": null,
-      "sortOrder": 63,
+      "sortOrder": 62,
       "mstUtc": 1798133400000,
       "competitionId": "255lni1lapp38q1ce7pdkvkdl",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2907,12 +2806,12 @@
       "seriesId": null,
       "stageId": 96291,
       "formatId": null,
-      "sortOrder": 66,
+      "sortOrder": 65,
       "mstUtc": 1798128000000,
       "competitionId": "9rh1w6v2524luqs6gdkasyxso",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2949,12 +2848,12 @@
       "seriesId": 29282,
       "stageId": 93611,
       "formatId": null,
-      "sortOrder": 67,
+      "sortOrder": 66,
       "mstUtc": 1798113300000,
       "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2973,133 +2872,7 @@
         "away": 0
       },
       "iddaaCode": 3402747,
-      "liveBetting": false
-    },
-    {
-      "id": "cbbblamhagfdu3me1dwfj9s7o",
-      "rbId": null,
-      "matchName": "Northern City vs Wa Power",
-      "homeTeam": {
-        "id": "2vkbxqaqlicor21384k5kox78",
-        "name": "Northern City",
-        "slug": "northern-city"
-      },
-      "awayTeam": {
-        "id": "4wauivc7tscz37hx92suk3tw4",
-        "name": "Wa Power",
-        "slug": "wa-power"
-      },
-      "matchSlug": "northern-city-vs-wa-power",
-      "seriesId": 29618,
-      "stageId": 95844,
-      "formatId": null,
-      "sortOrder": 70,
-      "mstUtc": 1798156800000,
-      "competitionId": "1m4sxndpm5lnnc09qn84cu2vo",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "dv3wa7nv3tyk643ictvot9slw",
-      "rbId": null,
-      "matchName": "Attram de Visser vs Home Stars",
-      "homeTeam": {
-        "id": "4gux6it2p44yrpppaf38gg2ui",
-        "name": "Attram de Visser",
-        "slug": "attram-de-visser"
-      },
-      "awayTeam": {
-        "id": "cydw9g93acmlep166fbxgl990",
-        "name": "Home Stars",
-        "slug": "home-stars"
-      },
-      "matchSlug": "attram-de-visser-vs-home-stars",
-      "seriesId": null,
-      "stageId": 95846,
-      "formatId": null,
-      "sortOrder": 71,
-      "mstUtc": 1798156800000,
-      "competitionId": "1m4sxndpm5lnnc09qn84cu2vo",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "duk15tv593ygihuzb0651oob8",
-      "rbId": null,
-      "matchName": "Golden Kicks vs Accra Lions",
-      "homeTeam": {
-        "id": "6vns8j4qe2s0ehs4yxhikzlzo",
-        "name": "Golden Kicks",
-        "slug": "golden-kicks"
-      },
-      "awayTeam": {
-        "id": "2amqotr36osj10ralnitblmvo",
-        "name": "Accra Lions",
-        "slug": "accra-lions"
-      },
-      "matchSlug": "golden-kicks-vs-accra-lions",
-      "seriesId": null,
-      "stageId": 95846,
-      "formatId": null,
-      "sortOrder": 72,
-      "mstUtc": 1798156800000,
-      "competitionId": "1m4sxndpm5lnnc09qn84cu2vo",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
+      "liveBetting": true
     },
     {
       "id": "5ikb94ajeqxtz8n8pmqqnu8lw",
@@ -3124,7 +2897,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -3144,9 +2917,713 @@
       },
       "iddaaCode": 3407050,
       "liveBetting": false
+    },
+    {
+      "id": "hr2rhztvu0o13keowp63sro4",
+      "rbId": null,
+      "matchName": "Shenavarsazi vs Ario",
+      "homeTeam": {
+        "id": "2nelr203f9z2sna2w8w80ndw4",
+        "name": "Shenavarsazi",
+        "slug": "shenavarsazi"
+      },
+      "awayTeam": {
+        "id": "dchlskf0q86cqjjhz9mq3j40k",
+        "name": "Ario",
+        "slug": "ario"
+      },
+      "matchSlug": "shenavarsazi-vs-ario",
+      "seriesId": null,
+      "stageId": 96957,
+      "formatId": null,
+      "sortOrder": 37,
+      "mstUtc": 1798116300000,
+      "competitionId": "abs7n2ae3oydilk0tgmpnsj89",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798109500000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3409890,
+      "liveBetting": false
+    },
+    {
+      "id": "5oh7gjejv461s9gpuu45kpmhg",
+      "rbId": null,
+      "matchName": "Dodoma vs Young Africans",
+      "homeTeam": {
+        "id": "5i4eaccsx6bo4zvbtm3h30fmc",
+        "name": "Dodoma",
+        "slug": "dodoma"
+      },
+      "awayTeam": {
+        "id": "es0todg3ftqeg5ml6lfq55rof",
+        "name": "Young Africans",
+        "slug": "young-africans"
+      },
+      "matchSlug": "dodoma-vs-young-africans",
+      "seriesId": null,
+      "stageId": 96813,
+      "formatId": null,
+      "sortOrder": 49,
+      "mstUtc": 1798133400000,
+      "competitionId": "9z5643nd06afqu01ea2wt8y4g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798109500000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3492114,
+      "liveBetting": true
     }
   ],
   "odds": {
+    "98owqcemixai0ekwb2cdj5yqc": {
+      "Maç Sonucu": [
+        {
+          "secenek": "1",
+          "oran": "1.74"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.79"
+        },
+        {
+          "secenek": "2",
+          "oran": "3.17"
+        },
+        {
+          "secenek": "1",
+          "oran": "1.94"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.99"
+        },
+        {
+          "secenek": "2",
+          "oran": "3.37"
+        }
+      ],
+      "Çifte Şans": [
+        {
+          "secenek": "1-X",
+          "oran": "1.08"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.13"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.45"
+        },
+        {
+          "secenek": "1-X",
+          "oran": "1.28"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.33"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.65"
+        }
+      ],
+      "2,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.44"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.80"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.64"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.00"
+        }
+      ],
+      "1. Yarı 0,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "2.26"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.24"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.46"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.44"
+        }
+      ],
+      "1. Yarı Çifte Şans": [
+        {
+          "secenek": "1-2",
+          "oran": "1.41"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.22"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.61"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.42"
+        }
+      ],
+      "1. Yarı Sonucu": [
+        {
+          "secenek": "1",
+          "oran": "2.32"
+        },
+        {
+          "secenek": "X",
+          "oran": "1.82"
+        },
+        {
+          "secenek": "2",
+          "oran": "3.79"
+        },
+        {
+          "secenek": "1",
+          "oran": "2.52"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.02"
+        },
+        {
+          "secenek": "2",
+          "oran": "3.99"
+        }
+      ],
+      "2. Yarı Sonucu": [
+        {
+          "secenek": "1",
+          "oran": "2.11"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.12"
+        },
+        {
+          "secenek": "2",
+          "oran": "3.31"
+        },
+        {
+          "secenek": "1",
+          "oran": "2.31"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.32"
+        },
+        {
+          "secenek": "2",
+          "oran": "3.51"
+        }
+      ],
+      "Tek/Çift": [
+        {
+          "secenek": "Tek",
+          "oran": "1.66"
+        },
+        {
+          "secenek": "Çift",
+          "oran": "1.54"
+        },
+        {
+          "secenek": "Tek",
+          "oran": "1.86"
+        },
+        {
+          "secenek": "Çift",
+          "oran": "1.74"
+        }
+      ],
+      "Karşılıklı Gol": [
+        {
+          "secenek": "Var",
+          "oran": "1.63"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.58"
+        },
+        {
+          "secenek": "Var",
+          "oran": "1.83"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.78"
+        }
+      ],
+      "Hnd. MS (0:1)": [
+        {
+          "secenek": "1",
+          "oran": "3.22"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.19"
+        },
+        {
+          "secenek": "+1h",
+          "oran": "1.47"
+        },
+        {
+          "secenek": "1",
+          "oran": "3.42"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.39"
+        },
+        {
+          "secenek": "+1h",
+          "oran": "1.67"
+        }
+      ],
+      "1. Yarı Deplasman 0,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.26"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.21"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.46"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.41"
+        }
+      ],
+      "Ev Sahibi 1,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.41"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.87"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.61"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.07"
+        }
+      ],
+      "Deplasman 0,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "2.13"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.29"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.33"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.49"
+        }
+      ],
+      "1. Yarı Karşılıklı Gol": [
+        {
+          "secenek": "Var",
+          "oran": "4.12"
+        },
+        {
+          "secenek": "Var",
+          "oran": "4.32"
+        }
+      ],
+      "1. Yarı Ev Sahibi 0,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.53"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.68"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.73"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.88"
+        }
+      ]
+    },
+    "bi7p9eo9xepmexcqysoj56yok": {
+      "Maç Sonucu": [
+        {
+          "secenek": "1",
+          "oran": "3.45"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.38"
+        },
+        {
+          "secenek": "2",
+          "oran": "1.51"
+        },
+        {
+          "secenek": "1",
+          "oran": "3.65"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.58"
+        },
+        {
+          "secenek": "2",
+          "oran": "1.71"
+        }
+      ],
+      "Çifte Şans": [
+        {
+          "secenek": "1-X",
+          "oran": "1.65"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.06"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.05"
+        },
+        {
+          "secenek": "1-X",
+          "oran": "1.85"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.26"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.25"
+        }
+      ],
+      "2,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.91"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.38"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.11"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.58"
+        }
+      ],
+      "1. Yarı 1,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.34"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.99"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.54"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.19"
+        }
+      ],
+      "1. Yarı Çifte Şans": [
+        {
+          "secenek": "1-X",
+          "oran": "1.33"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.29"
+        },
+        {
+          "secenek": "1-X",
+          "oran": "1.53"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.49"
+        }
+      ],
+      "1. Yarı Sonucu": [
+        {
+          "secenek": "1",
+          "oran": "3.83"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.09"
+        },
+        {
+          "secenek": "2",
+          "oran": "1.96"
+        },
+        {
+          "secenek": "1",
+          "oran": "4.03"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.29"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.16"
+        }
+      ],
+      "2. Yarı Sonucu": [
+        {
+          "secenek": "1",
+          "oran": "3.43"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.45"
+        },
+        {
+          "secenek": "2",
+          "oran": "1.83"
+        },
+        {
+          "secenek": "1",
+          "oran": "3.63"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.65"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.03"
+        }
+      ],
+      "Tek/Çift": [
+        {
+          "secenek": "Tek",
+          "oran": "1.63"
+        },
+        {
+          "secenek": "Çift",
+          "oran": "1.58"
+        },
+        {
+          "secenek": "Tek",
+          "oran": "1.83"
+        },
+        {
+          "secenek": "Çift",
+          "oran": "1.78"
+        }
+      ],
+      "Karşılıklı Gol": [
+        {
+          "secenek": "Var",
+          "oran": "1.38"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.91"
+        },
+        {
+          "secenek": "Var",
+          "oran": "1.58"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "2.11"
+        }
+      ],
+      "Hnd. MS (1:0)": [
+        {
+          "secenek": "+1h",
+          "oran": "1.69"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.29"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.44"
+        },
+        {
+          "secenek": "+1h",
+          "oran": "1.89"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.49"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.64"
+        }
+      ],
+      "1. Yarı Deplasman 0,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.84"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.41"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.04"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.61"
+        }
+      ],
+      "Ev Sahibi 1,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.21"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.38"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.41"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.58"
+        }
+      ],
+      "Deplasman 1,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.82"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.43"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.02"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.63"
+        }
+      ],
+      "1. Yarı Karşılıklı Gol": [
+        {
+          "secenek": "Var",
+          "oran": "3.22"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.06"
+        },
+        {
+          "secenek": "Var",
+          "oran": "3.42"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.26"
+        }
+      ],
+      "1. Yarı Ev Sahibi 0,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.35"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.97"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.55"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.17"
+        }
+      ]
+    },
     "aixa83tc9km4ub5d7lg0qmpsk": {
       "Maç Sonucu": [
         {
@@ -4404,310 +4881,6 @@
         {
           "secenek": "Üst",
           "oran": "2.55"
-        }
-      ]
-    },
-    "98owqcemixai0ekwb2cdj5yqc": {
-      "Maç Sonucu": [
-        {
-          "secenek": "1",
-          "oran": "1.74"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.86"
-        },
-        {
-          "secenek": "2",
-          "oran": "3.08"
-        },
-        {
-          "secenek": "1",
-          "oran": "1.94"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.06"
-        },
-        {
-          "secenek": "2",
-          "oran": "3.28"
-        }
-      ],
-      "Çifte Şans": [
-        {
-          "secenek": "1-X",
-          "oran": "1.10"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.12"
-        },
-        {
-          "secenek": "X-2",
-          "oran": "1.45"
-        },
-        {
-          "secenek": "1-X",
-          "oran": "1.30"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.32"
-        },
-        {
-          "secenek": "X-2",
-          "oran": "1.65"
-        }
-      ],
-      "2,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.44"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.80"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.64"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.00"
-        }
-      ],
-      "1. Yarı 0,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "2.26"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.24"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "2.46"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.44"
-        }
-      ],
-      "1. Yarı Çifte Şans": [
-        {
-          "secenek": "1-2",
-          "oran": "1.41"
-        },
-        {
-          "secenek": "X-2",
-          "oran": "1.21"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.61"
-        },
-        {
-          "secenek": "X-2",
-          "oran": "1.41"
-        }
-      ],
-      "1. Yarı Sonucu": [
-        {
-          "secenek": "1",
-          "oran": "2.34"
-        },
-        {
-          "secenek": "X",
-          "oran": "1.81"
-        },
-        {
-          "secenek": "2",
-          "oran": "3.75"
-        },
-        {
-          "secenek": "1",
-          "oran": "2.54"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.01"
-        },
-        {
-          "secenek": "2",
-          "oran": "3.95"
-        }
-      ],
-      "2. Yarı Sonucu": [
-        {
-          "secenek": "1",
-          "oran": "2.11"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.14"
-        },
-        {
-          "secenek": "2",
-          "oran": "3.26"
-        },
-        {
-          "secenek": "1",
-          "oran": "2.31"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.34"
-        },
-        {
-          "secenek": "2",
-          "oran": "3.46"
-        }
-      ],
-      "Tek/Çift": [
-        {
-          "secenek": "Tek",
-          "oran": "1.65"
-        },
-        {
-          "secenek": "Çift",
-          "oran": "1.56"
-        },
-        {
-          "secenek": "Tek",
-          "oran": "1.85"
-        },
-        {
-          "secenek": "Çift",
-          "oran": "1.76"
-        }
-      ],
-      "Karşılıklı Gol": [
-        {
-          "secenek": "Var",
-          "oran": "1.64"
-        },
-        {
-          "secenek": "Yok",
-          "oran": "1.57"
-        },
-        {
-          "secenek": "Var",
-          "oran": "1.84"
-        },
-        {
-          "secenek": "Yok",
-          "oran": "1.77"
-        }
-      ],
-      "Hnd. MS (0:1)": [
-        {
-          "secenek": "1",
-          "oran": "3.24"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.16"
-        },
-        {
-          "secenek": "+1h",
-          "oran": "1.47"
-        },
-        {
-          "secenek": "1",
-          "oran": "3.44"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.36"
-        },
-        {
-          "secenek": "+1h",
-          "oran": "1.67"
-        }
-      ],
-      "1. Yarı Deplasman 0,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.26"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.20"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.46"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.40"
-        }
-      ],
-      "Ev Sahibi 1,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.40"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.88"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.60"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.08"
-        }
-      ],
-      "Deplasman 0,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "2.14"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.29"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "2.34"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.49"
-        }
-      ],
-      "1. Yarı Karşılıklı Gol": [
-        {
-          "secenek": "Var",
-          "oran": "4.13"
-        },
-        {
-          "secenek": "Var",
-          "oran": "4.33"
-        }
-      ],
-      "1. Yarı Ev Sahibi 0,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.52"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.70"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.72"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.90"
         }
       ]
     },
@@ -6216,326 +6389,6 @@
         {
           "secenek": "Üst",
           "oran": "1.49"
-        }
-      ]
-    },
-    "bi7p9eo9xepmexcqysoj56yok": {
-      "Maç Sonucu": [
-        {
-          "secenek": "1",
-          "oran": "2.90"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.16"
-        },
-        {
-          "secenek": "2",
-          "oran": "1.71"
-        },
-        {
-          "secenek": "1",
-          "oran": "3.10"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.36"
-        },
-        {
-          "secenek": "2",
-          "oran": "1.91"
-        }
-      ],
-      "Çifte Şans": [
-        {
-          "secenek": "1-X",
-          "oran": "1.47"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.09"
-        },
-        {
-          "secenek": "X-2",
-          "oran": "1.11"
-        },
-        {
-          "secenek": "1-X",
-          "oran": "1.67"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.29"
-        },
-        {
-          "secenek": "X-2",
-          "oran": "1.31"
-        }
-      ],
-      "2,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.83"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.43"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "2.03"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.63"
-        }
-      ],
-      "1. Yarı 1,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.31"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.07"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.51"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.27"
-        }
-      ],
-      "1. Yarı Çifte Şans": [
-        {
-          "secenek": "1-X",
-          "oran": "1.25"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.31"
-        },
-        {
-          "secenek": "X-2",
-          "oran": "1.07"
-        },
-        {
-          "secenek": "1-X",
-          "oran": "1.45"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.51"
-        },
-        {
-          "secenek": "X-2",
-          "oran": "1.27"
-        }
-      ],
-      "1. Yarı Sonucu": [
-        {
-          "secenek": "1",
-          "oran": "3.37"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.02"
-        },
-        {
-          "secenek": "2",
-          "oran": "2.20"
-        },
-        {
-          "secenek": "1",
-          "oran": "3.57"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.22"
-        },
-        {
-          "secenek": "2",
-          "oran": "2.40"
-        }
-      ],
-      "2. Yarı Sonucu": [
-        {
-          "secenek": "1",
-          "oran": "3.02"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.38"
-        },
-        {
-          "secenek": "2",
-          "oran": "2.02"
-        },
-        {
-          "secenek": "1",
-          "oran": "3.22"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.58"
-        },
-        {
-          "secenek": "2",
-          "oran": "2.22"
-        }
-      ],
-      "Tek/Çift": [
-        {
-          "secenek": "Tek",
-          "oran": "1.64"
-        },
-        {
-          "secenek": "Çift",
-          "oran": "1.57"
-        },
-        {
-          "secenek": "Tek",
-          "oran": "1.84"
-        },
-        {
-          "secenek": "Çift",
-          "oran": "1.77"
-        }
-      ],
-      "Karşılıklı Gol": [
-        {
-          "secenek": "Var",
-          "oran": "1.37"
-        },
-        {
-          "secenek": "Yok",
-          "oran": "1.92"
-        },
-        {
-          "secenek": "Var",
-          "oran": "1.57"
-        },
-        {
-          "secenek": "Yok",
-          "oran": "2.12"
-        }
-      ],
-      "Hnd. MS (1:0)": [
-        {
-          "secenek": "+1h",
-          "oran": "1.49"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.39"
-        },
-        {
-          "secenek": "2",
-          "oran": "2.92"
-        },
-        {
-          "secenek": "+1h",
-          "oran": "1.69"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.59"
-        },
-        {
-          "secenek": "2",
-          "oran": "3.12"
-        }
-      ],
-      "1. Yarı Deplasman 0,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.71"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.52"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.91"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.72"
-        }
-      ],
-      "Ev Sahibi 1,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.26"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.20"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.46"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.40"
-        }
-      ],
-      "Deplasman 1,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.63"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.58"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.83"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.78"
-        }
-      ],
-      "1. Yarı Karşılıklı Gol": [
-        {
-          "secenek": "Var",
-          "oran": "3.25"
-        },
-        {
-          "secenek": "Yok",
-          "oran": "1.06"
-        },
-        {
-          "secenek": "Var",
-          "oran": "3.45"
-        },
-        {
-          "secenek": "Yok",
-          "oran": "1.26"
-        }
-      ],
-      "1. Yarı Ev Sahibi 0,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.40"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.88"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.60"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.08"
         }
       ]
     },
@@ -7510,26 +7363,31 @@
       "sortOrder": 0,
       "mstUtc": 1798106400000,
       "competitionId": "7af85xa75vozt2l4hzi6ryts7",
-      "periodId": 16,
+      "periodId": 10,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
+      "lastUpdated": 1798109500000,
+      "status": "state",
+      "state": "live",
+      "substate": "halfTime",
       "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
+        "home": "3",
+        "away": "0",
+        "ht": {
+          "home": 3,
+          "away": 0
+        },
         "agg": null,
         "pen": null
       },
-      "statusBoxContent": null,
+      "statusBoxContent": "İY",
       "winner": null,
       "advancingTeam": null,
       "redCards": {
         "home": 0,
         "away": 0
-      }
+      },
+      "iddaaCode": 3452280,
+      "liveBetting": true
     },
     {
       "id": "c3169ekf8pn7fh3ptmgjgpc7o",
@@ -7554,7 +7412,7 @@
       "competitionId": "7af85xa75vozt2l4hzi6ryts7",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7571,7 +7429,9 @@
       "redCards": {
         "home": 0,
         "away": 0
-      }
+      },
+      "iddaaCode": 3452265,
+      "liveBetting": true
     },
     {
       "id": "c298jjenko6hrcmecv897y7mc",
@@ -7596,7 +7456,7 @@
       "competitionId": "7af85xa75vozt2l4hzi6ryts7",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7613,7 +7473,9 @@
       "redCards": {
         "home": 0,
         "away": 0
-      }
+      },
+      "iddaaCode": 3484268,
+      "liveBetting": true
     },
     {
       "id": "c4lcl3n6ti9sgsbk2fkigqxw4",
@@ -7638,7 +7500,7 @@
       "competitionId": "7af85xa75vozt2l4hzi6ryts7",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7655,7 +7517,9 @@
       "redCards": {
         "home": 0,
         "away": 0
-      }
+      },
+      "iddaaCode": 3452289,
+      "liveBetting": true
     },
     {
       "id": "c3t64qofej7uxl67xhp8coaac",
@@ -7680,7 +7544,7 @@
       "competitionId": "7af85xa75vozt2l4hzi6ryts7",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7697,7 +7561,9 @@
       "redCards": {
         "home": 0,
         "away": 0
-      }
+      },
+      "iddaaCode": 3452283,
+      "liveBetting": true
     },
     {
       "id": "bq8gxjqppxlv94m0dizv3k55g",
@@ -7722,7 +7588,7 @@
       "competitionId": "3btdfgw79qiz3jmyfudovtbu2",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7766,7 +7632,7 @@
       "competitionId": "3btdfgw79qiz3jmyfudovtbu2",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7810,7 +7676,7 @@
       "competitionId": "3btdfgw79qiz3jmyfudovtbu2",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7854,7 +7720,7 @@
       "competitionId": "8k1xcsyvxapl4jlsluh3eomre",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7898,7 +7764,7 @@
       "competitionId": "8k1xcsyvxapl4jlsluh3eomre",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7942,7 +7808,7 @@
       "competitionId": "8k1xcsyvxapl4jlsluh3eomre",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7986,7 +7852,7 @@
       "competitionId": "1eruend45vd20g9hbrpiggs5u",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8030,7 +7896,7 @@
       "competitionId": "f39uq10c8xhg5e6rwwcf6lhgc",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8074,7 +7940,7 @@
       "competitionId": "f39uq10c8xhg5e6rwwcf6lhgc",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8118,7 +7984,7 @@
       "competitionId": "1zcp6rnjil25rnsv1ttcz3dhx",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8137,7 +8003,7 @@
         "away": 0
       },
       "iddaaCode": 3400667,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "98duxwt4r1005z06uod2fh79w",
@@ -8162,7 +8028,7 @@
       "competitionId": "1zcp6rnjil25rnsv1ttcz3dhx",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8181,7 +8047,7 @@
         "away": 0
       },
       "iddaaCode": 3400663,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "macko17955875749884630407",
@@ -8206,7 +8072,7 @@
       "competitionId": "macko16413686295837732868",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8248,7 +8114,7 @@
       "competitionId": "iu1vi94p4p28oozl1h9bvplr",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8267,7 +8133,7 @@
         "away": 0
       },
       "iddaaCode": 3402748,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "bikkadgfgxj7vdbr5msnq3f9w",
@@ -8292,7 +8158,7 @@
       "competitionId": "iu1vi94p4p28oozl1h9bvplr",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8311,7 +8177,7 @@
         "away": 0
       },
       "iddaaCode": 3402749,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "7e00cd83icjnf2erj23lsgw0k",
@@ -8336,7 +8202,7 @@
       "competitionId": "145hkd59i6foieuwr4mwi6wlq",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8355,7 +8221,7 @@
         "away": 0
       },
       "iddaaCode": 3402754,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "bd5luxoaa0cxslfaatv4gfeac",
@@ -8380,7 +8246,7 @@
       "competitionId": "2r2ay9s8cr8pv2p5mq7b9hvpq",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8399,7 +8265,7 @@
         "away": 0
       },
       "iddaaCode": 3468364,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "89r7dyd3c10zysp0k2m6ku61g",
@@ -8424,7 +8290,7 @@
       "competitionId": "2r2ay9s8cr8pv2p5mq7b9hvpq",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8443,7 +8309,7 @@
         "away": 0
       },
       "iddaaCode": 3468359,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "2b1l9km2jaxluq4ltnu32p8no",
@@ -8466,21 +8332,24 @@
       "sortOrder": 30,
       "mstUtc": 1798101000000,
       "competitionId": "117yqo02rs8dykkxpm274w3bd",
-      "periodId": 16,
+      "periodId": 14,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
+      "lastUpdated": 1798109500000,
+      "status": "state",
+      "state": "post",
+      "substate": "fullTime",
       "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
+        "home": "4",
+        "away": "0",
+        "ht": {
+          "home": 0,
+          "away": 0
+        },
         "agg": null,
         "pen": null
       },
-      "statusBoxContent": null,
-      "winner": null,
+      "statusBoxContent": "MS",
+      "winner": "home",
       "advancingTeam": null,
       "redCards": {
         "home": 0,
@@ -8512,7 +8381,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8531,7 +8400,7 @@
         "away": 0
       },
       "iddaaCode": 3402732,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "5gx9j5hq3hsdowrnbiu3tlel0",
@@ -8556,7 +8425,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8575,7 +8444,7 @@
         "away": 0
       },
       "iddaaCode": 3402731,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "5h90y5y9g1zja8vz3xddgsjkk",
@@ -8600,7 +8469,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8619,7 +8488,7 @@
         "away": 0
       },
       "iddaaCode": 3402733,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "5hwntu7j9l2av571tghw42dqs",
@@ -8644,7 +8513,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8663,7 +8532,7 @@
         "away": 0
       },
       "iddaaCode": 3402735,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "5hkw9icvgtyc66h0mxmnxx8gk",
@@ -8688,7 +8557,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8707,133 +8576,7 @@
         "away": 0
       },
       "iddaaCode": 3402734,
-      "liveBetting": false
-    },
-    {
-      "id": "3fzehn6j2mz3wpitsq1gtkoic",
-      "rbId": null,
-      "matchName": "Al Wasl U23 vs Ajman U23",
-      "homeTeam": {
-        "id": "bwmnktqji2rrc976h1qf38zro",
-        "name": "Al Wasl U23",
-        "slug": "al-wasl-u23"
-      },
-      "awayTeam": {
-        "id": "ai8ucn8gxn1x5mz0a5ls3isyc",
-        "name": "Ajman U23",
-        "slug": "ajman-u23"
-      },
-      "matchSlug": "al-wasl-u23-vs-ajman-u23",
-      "seriesId": null,
-      "stageId": 94516,
-      "formatId": null,
-      "sortOrder": 37,
-      "mstUtc": 1798116600000,
-      "competitionId": "eh23n2rqhcdg7mpo3a7ec78yx",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "3ewzryw8kaesohpty8qsr5xxw",
-      "rbId": null,
-      "matchName": "Bani Yas U23 vs Kalba U23",
-      "homeTeam": {
-        "id": "3o6xmalecupxxqlv5ylj3yz9w",
-        "name": "Bani Yas U23",
-        "slug": "bani-yas-u23"
-      },
-      "awayTeam": {
-        "id": "9opdwah4a84s1g26yvi0zji8k",
-        "name": "Kalba U23",
-        "slug": "kalba-u23"
-      },
-      "matchSlug": "bani-yas-u23-vs-kalba-u23",
-      "seriesId": null,
-      "stageId": 94516,
-      "formatId": null,
-      "sortOrder": 38,
-      "mstUtc": 1798116600000,
-      "competitionId": "eh23n2rqhcdg7mpo3a7ec78yx",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "3f6ocdbhm2zcm5sekjykp1wyc",
-      "rbId": null,
-      "matchName": "Dubai United U23 vs Hatta U23",
-      "homeTeam": {
-        "id": "439dew2aacc0wwywiyslw2qdw",
-        "name": "Dubai United U23",
-        "slug": "dubai-united-u23"
-      },
-      "awayTeam": {
-        "id": "9j32s0w1bjrs0na1kmxy6gdg4",
-        "name": "Hatta U23",
-        "slug": "hatta-u23"
-      },
-      "matchSlug": "dubai-united-u23-vs-hatta-u23",
-      "seriesId": null,
-      "stageId": 94516,
-      "formatId": null,
-      "sortOrder": 39,
-      "mstUtc": 1798116600000,
-      "competitionId": "eh23n2rqhcdg7mpo3a7ec78yx",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
+      "liveBetting": true
     },
     {
       "id": "u7wwv30qjuu8a2i85gqdasyc",
@@ -8853,12 +8596,12 @@
       "seriesId": null,
       "stageId": 95899,
       "formatId": null,
-      "sortOrder": 40,
+      "sortOrder": 38,
       "mstUtc": 1798117200000,
       "competitionId": "duuc1qczfnawwncru1ly6o66",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8877,7 +8620,7 @@
         "away": 0
       },
       "iddaaCode": 3478534,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "v4pjroakgcr4zfmlrwau9hck",
@@ -8897,12 +8640,12 @@
       "seriesId": null,
       "stageId": 95899,
       "formatId": null,
-      "sortOrder": 41,
+      "sortOrder": 39,
       "mstUtc": 1798126200000,
       "competitionId": "duuc1qczfnawwncru1ly6o66",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8921,7 +8664,7 @@
         "away": 0
       },
       "iddaaCode": 3478537,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "vqgquaidyl46dsi4ilpzjklw",
@@ -8941,12 +8684,12 @@
       "seriesId": null,
       "stageId": 95899,
       "formatId": null,
-      "sortOrder": 42,
+      "sortOrder": 40,
       "mstUtc": 1798126200000,
       "competitionId": "duuc1qczfnawwncru1ly6o66",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8965,7 +8708,7 @@
         "away": 0
       },
       "iddaaCode": 3478536,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "9yxdk9ek6y41acf76wj8mncpg",
@@ -8985,12 +8728,12 @@
       "seriesId": null,
       "stageId": 92623,
       "formatId": null,
-      "sortOrder": 44,
+      "sortOrder": 42,
       "mstUtc": 1798117200000,
       "competitionId": "3nwcjuff6go8bs35fsnyq7h79",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9027,12 +8770,12 @@
       "seriesId": null,
       "stageId": 92623,
       "formatId": null,
-      "sortOrder": 45,
+      "sortOrder": 43,
       "mstUtc": 1798128000000,
       "competitionId": "3nwcjuff6go8bs35fsnyq7h79",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9069,12 +8812,12 @@
       "seriesId": null,
       "stageId": 95406,
       "formatId": null,
-      "sortOrder": 46,
+      "sortOrder": 44,
       "mstUtc": 1798070400000,
       "competitionId": "6lrwyoy74oz0t5udrnmuyql6a",
       "periodId": 14,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "state",
       "state": "post",
       "substate": "fullTime",
@@ -9116,12 +8859,12 @@
       "seriesId": null,
       "stageId": 95406,
       "formatId": null,
-      "sortOrder": 47,
+      "sortOrder": 45,
       "mstUtc": 1798142400000,
       "competitionId": "6lrwyoy74oz0t5udrnmuyql6a",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9160,12 +8903,12 @@
       "seriesId": null,
       "stageId": 95406,
       "formatId": null,
-      "sortOrder": 49,
+      "sortOrder": 47,
       "mstUtc": 1798142400000,
       "competitionId": "6lrwyoy74oz0t5udrnmuyql6a",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9204,12 +8947,12 @@
       "seriesId": null,
       "stageId": 95406,
       "formatId": null,
-      "sortOrder": 50,
+      "sortOrder": 48,
       "mstUtc": 1798142400000,
       "competitionId": "6lrwyoy74oz0t5udrnmuyql6a",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9248,12 +8991,12 @@
       "seriesId": null,
       "stageId": 95406,
       "formatId": null,
-      "sortOrder": 48,
+      "sortOrder": 46,
       "mstUtc": 1798142400000,
       "competitionId": "6lrwyoy74oz0t5udrnmuyql6a",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9290,12 +9033,12 @@
       "seriesId": null,
       "stageId": 95354,
       "formatId": null,
-      "sortOrder": 51,
+      "sortOrder": 50,
       "mstUtc": 1798131600000,
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9332,12 +9075,12 @@
       "seriesId": null,
       "stageId": 95354,
       "formatId": null,
-      "sortOrder": 52,
+      "sortOrder": 51,
       "mstUtc": 1798131600000,
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9374,12 +9117,12 @@
       "seriesId": null,
       "stageId": 95354,
       "formatId": null,
-      "sortOrder": 53,
+      "sortOrder": 52,
       "mstUtc": 1798131600000,
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9416,12 +9159,12 @@
       "seriesId": null,
       "stageId": 95354,
       "formatId": null,
-      "sortOrder": 54,
+      "sortOrder": 53,
       "mstUtc": 1798131600000,
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9458,12 +9201,12 @@
       "seriesId": null,
       "stageId": 95354,
       "formatId": null,
-      "sortOrder": 55,
+      "sortOrder": 54,
       "mstUtc": 1798131600000,
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9500,12 +9243,12 @@
       "seriesId": 100000743,
       "stageId": 100000770,
       "formatId": null,
-      "sortOrder": 18,
+      "sortOrder": 17,
       "mstUtc": 1798110000000,
       "competitionId": "macko16413686295837732868",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9542,24 +9285,27 @@
       "seriesId": null,
       "stageId": 92642,
       "formatId": null,
-      "sortOrder": 68,
+      "sortOrder": 67,
       "mstUtc": 1798101000000,
       "competitionId": "9729m7q80fqr4xnwjdwf2neac",
-      "periodId": 16,
+      "periodId": 14,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
+      "lastUpdated": 1798109500000,
+      "status": "state",
+      "state": "post",
+      "substate": "fullTime",
       "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
+        "home": "2",
+        "away": "5",
+        "ht": {
+          "home": 1,
+          "away": 3
+        },
         "agg": null,
         "pen": null
       },
-      "statusBoxContent": null,
-      "winner": null,
+      "statusBoxContent": "MS",
+      "winner": "away",
       "advancingTeam": null,
       "redCards": {
         "home": 0,
@@ -9569,7 +9315,7 @@
     {
       "id": "ldl5scoazh94h6t570iftkwk",
       "rbId": null,
-      "matchName": "Kasetsart U21 vs Prachuap",
+      "matchName": "Kasetsart U21 vs Prachuap U21",
       "homeTeam": {
         "id": "6km8upbkf7wfgr30ds9h9q7mc",
         "name": "Kasetsart U21",
@@ -9577,30 +9323,33 @@
       },
       "awayTeam": {
         "id": "b1nr2ti6ui68rpeykcsinb9xw",
-        "name": "Prachuap",
-        "slug": "prachuap"
+        "name": "Prachuap U21",
+        "slug": "prachuap-u21"
       },
-      "matchSlug": "kasetsart-u21-vs-prachuap",
+      "matchSlug": "kasetsart-u21-vs-prachuap-u21",
       "seriesId": null,
       "stageId": 92642,
       "formatId": null,
-      "sortOrder": 69,
+      "sortOrder": 68,
       "mstUtc": 1798106400000,
       "competitionId": "9729m7q80fqr4xnwjdwf2neac",
-      "periodId": 16,
+      "periodId": 10,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
+      "lastUpdated": 1798109500000,
+      "status": "state",
+      "state": "live",
+      "substate": "halfTime",
       "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
+        "home": "1",
+        "away": "0",
+        "ht": {
+          "home": 1,
+          "away": 0
+        },
         "agg": null,
         "pen": null
       },
-      "statusBoxContent": null,
+      "statusBoxContent": "İY",
       "winner": null,
       "advancingTeam": null,
       "redCards": {
@@ -9626,12 +9375,12 @@
       "seriesId": 100000743,
       "stageId": 100000770,
       "formatId": null,
-      "sortOrder": 17,
-      "mstUtc": 1798110000000,
+      "sortOrder": 22,
+      "mstUtc": 1798113600000,
       "competitionId": "macko16413686295837732868",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9668,12 +9417,12 @@
       "seriesId": 100000743,
       "stageId": 100000770,
       "formatId": null,
-      "sortOrder": 19,
+      "sortOrder": 18,
       "mstUtc": 1798110000000,
       "competitionId": "macko16413686295837732868",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9710,12 +9459,12 @@
       "seriesId": 100000743,
       "stageId": 100000770,
       "formatId": null,
-      "sortOrder": 20,
+      "sortOrder": 19,
       "mstUtc": 1798110000000,
       "competitionId": "macko16413686295837732868",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9752,12 +9501,12 @@
       "seriesId": 100000743,
       "stageId": 100000770,
       "formatId": null,
-      "sortOrder": 21,
+      "sortOrder": 20,
       "mstUtc": 1798110000000,
       "competitionId": "macko16413686295837732868",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9794,12 +9543,12 @@
       "seriesId": 100000743,
       "stageId": 100000770,
       "formatId": null,
-      "sortOrder": 22,
+      "sortOrder": 21,
       "mstUtc": 1798110000000,
       "competitionId": "macko16413686295837732868",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9836,12 +9585,12 @@
       "seriesId": null,
       "stageId": 95134,
       "formatId": null,
-      "sortOrder": 64,
+      "sortOrder": 63,
       "mstUtc": 1798128000000,
       "competitionId": "55wk5bkpezt6g1idk4yl7rpaj",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9878,12 +9627,12 @@
       "seriesId": null,
       "stageId": 96702,
       "formatId": null,
-      "sortOrder": 59,
+      "sortOrder": 58,
       "mstUtc": 1798120800000,
       "competitionId": "47ab9wtg48ksd11exck2122js",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9920,12 +9669,12 @@
       "seriesId": null,
       "stageId": 94461,
       "formatId": null,
-      "sortOrder": 56,
+      "sortOrder": 55,
       "mstUtc": 1798128000000,
       "competitionId": "2z9rz5s0wn8de1nnrvxzddf2w",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9944,7 +9693,7 @@
         "away": 0
       },
       "iddaaCode": 3411883,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "24jj6v6p8rog4qaxm71oiblzo",
@@ -9964,12 +9713,12 @@
       "seriesId": null,
       "stageId": 95134,
       "formatId": null,
-      "sortOrder": 65,
+      "sortOrder": 64,
       "mstUtc": 1798128000000,
       "competitionId": "55wk5bkpezt6g1idk4yl7rpaj",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -10011,7 +9760,7 @@
       "competitionId": "f4jc2cc5nq7flaoptpi5ua4k4",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -10050,12 +9799,12 @@
       "seriesId": null,
       "stageId": 96705,
       "formatId": null,
-      "sortOrder": 61,
+      "sortOrder": 60,
       "mstUtc": 1798131600000,
       "competitionId": "255lni1lapp38q1ce7pdkvkdl",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -10092,12 +9841,12 @@
       "seriesId": null,
       "stageId": 96705,
       "formatId": null,
-      "sortOrder": 62,
+      "sortOrder": 61,
       "mstUtc": 1798135200000,
       "competitionId": "255lni1lapp38q1ce7pdkvkdl",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -10137,16 +9886,19 @@
       "sortOrder": 23,
       "mstUtc": 1798102800000,
       "competitionId": "macko16413686295837732868",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
+      "periodId": 2,
+      "periodStart": 1798106800000,
+      "lastUpdated": 1798109500000,
+      "status": "minutes",
+      "state": "live",
       "substate": "none",
       "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
+        "home": "1",
+        "away": "3",
+        "ht": {
+          "home": 0,
+          "away": 0
+        },
         "agg": null,
         "pen": null
       },
@@ -10176,17 +9928,17 @@
       "seriesId": null,
       "stageId": 94419,
       "formatId": null,
-      "sortOrder": 43,
+      "sortOrder": 41,
       "mstUtc": 1798077600000,
       "competitionId": "civf31q1inxohs4a03y8reetf",
-      "periodId": 2,
-      "periodStart": 1798081558000,
-      "lastUpdated": 1798081678000,
-      "status": "minutes",
-      "state": "live",
-      "substate": "none",
+      "periodId": 14,
+      "periodStart": null,
+      "lastUpdated": 1798109500000,
+      "status": "state",
+      "state": "post",
+      "substate": "fullTime",
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0",
         "ht": {
           "home": 0,
@@ -10195,8 +9947,8 @@
         "agg": null,
         "pen": null
       },
-      "statusBoxContent": null,
-      "winner": null,
+      "statusBoxContent": "MS",
+      "winner": "home",
       "advancingTeam": null,
       "redCards": {
         "home": 0,
@@ -10223,12 +9975,12 @@
       "seriesId": null,
       "stageId": 94461,
       "formatId": null,
-      "sortOrder": 57,
+      "sortOrder": 56,
       "mstUtc": 1798129800000,
       "competitionId": "2z9rz5s0wn8de1nnrvxzddf2w",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -10247,7 +9999,7 @@
         "away": 0
       },
       "iddaaCode": 3411885,
-      "liveBetting": false
+      "liveBetting": true
     },
     {
       "id": "dst3lndre8be511tqxia3wges",
@@ -10267,12 +10019,12 @@
       "seriesId": null,
       "stageId": 96628,
       "formatId": null,
-      "sortOrder": 58,
+      "sortOrder": 57,
       "mstUtc": 1798110000000,
       "competitionId": "4ad9sdnscsipc990sp5l5n1wq",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -10309,12 +10061,12 @@
       "seriesId": null,
       "stageId": 96702,
       "formatId": null,
-      "sortOrder": 60,
+      "sortOrder": 59,
       "mstUtc": 1798135200000,
       "competitionId": "47ab9wtg48ksd11exck2122js",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -10351,12 +10103,12 @@
       "seriesId": null,
       "stageId": 96706,
       "formatId": null,
-      "sortOrder": 63,
+      "sortOrder": 62,
       "mstUtc": 1798133400000,
       "competitionId": "255lni1lapp38q1ce7pdkvkdl",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -10393,12 +10145,12 @@
       "seriesId": null,
       "stageId": 96291,
       "formatId": null,
-      "sortOrder": 66,
+      "sortOrder": 65,
       "mstUtc": 1798128000000,
       "competitionId": "9rh1w6v2524luqs6gdkasyxso",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -10435,12 +10187,12 @@
       "seriesId": 29282,
       "stageId": 93611,
       "formatId": null,
-      "sortOrder": 67,
+      "sortOrder": 66,
       "mstUtc": 1798113300000,
       "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -10459,133 +10211,7 @@
         "away": 0
       },
       "iddaaCode": 3402747,
-      "liveBetting": false
-    },
-    {
-      "id": "cbbblamhagfdu3me1dwfj9s7o",
-      "rbId": null,
-      "matchName": "Northern City vs Wa Power",
-      "homeTeam": {
-        "id": "2vkbxqaqlicor21384k5kox78",
-        "name": "Northern City",
-        "slug": "northern-city"
-      },
-      "awayTeam": {
-        "id": "4wauivc7tscz37hx92suk3tw4",
-        "name": "Wa Power",
-        "slug": "wa-power"
-      },
-      "matchSlug": "northern-city-vs-wa-power",
-      "seriesId": 29618,
-      "stageId": 95844,
-      "formatId": null,
-      "sortOrder": 70,
-      "mstUtc": 1798156800000,
-      "competitionId": "1m4sxndpm5lnnc09qn84cu2vo",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "dv3wa7nv3tyk643ictvot9slw",
-      "rbId": null,
-      "matchName": "Attram de Visser vs Home Stars",
-      "homeTeam": {
-        "id": "4gux6it2p44yrpppaf38gg2ui",
-        "name": "Attram de Visser",
-        "slug": "attram-de-visser"
-      },
-      "awayTeam": {
-        "id": "cydw9g93acmlep166fbxgl990",
-        "name": "Home Stars",
-        "slug": "home-stars"
-      },
-      "matchSlug": "attram-de-visser-vs-home-stars",
-      "seriesId": null,
-      "stageId": 95846,
-      "formatId": null,
-      "sortOrder": 71,
-      "mstUtc": 1798156800000,
-      "competitionId": "1m4sxndpm5lnnc09qn84cu2vo",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "duk15tv593ygihuzb0651oob8",
-      "rbId": null,
-      "matchName": "Golden Kicks vs Accra Lions",
-      "homeTeam": {
-        "id": "6vns8j4qe2s0ehs4yxhikzlzo",
-        "name": "Golden Kicks",
-        "slug": "golden-kicks"
-      },
-      "awayTeam": {
-        "id": "2amqotr36osj10ralnitblmvo",
-        "name": "Accra Lions",
-        "slug": "accra-lions"
-      },
-      "matchSlug": "golden-kicks-vs-accra-lions",
-      "seriesId": null,
-      "stageId": 95846,
-      "formatId": null,
-      "sortOrder": 72,
-      "mstUtc": 1798156800000,
-      "competitionId": "1m4sxndpm5lnnc09qn84cu2vo",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798081678000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
+      "liveBetting": true
     },
     {
       "id": "5ikb94ajeqxtz8n8pmqqnu8lw",
@@ -10610,7 +10236,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798081678000,
+      "lastUpdated": 1798109500000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -10630,9 +10256,713 @@
       },
       "iddaaCode": 3407050,
       "liveBetting": false
+    },
+    {
+      "id": "hr2rhztvu0o13keowp63sro4",
+      "rbId": null,
+      "matchName": "Shenavarsazi vs Ario",
+      "homeTeam": {
+        "id": "2nelr203f9z2sna2w8w80ndw4",
+        "name": "Shenavarsazi",
+        "slug": "shenavarsazi"
+      },
+      "awayTeam": {
+        "id": "dchlskf0q86cqjjhz9mq3j40k",
+        "name": "Ario",
+        "slug": "ario"
+      },
+      "matchSlug": "shenavarsazi-vs-ario",
+      "seriesId": null,
+      "stageId": 96957,
+      "formatId": null,
+      "sortOrder": 37,
+      "mstUtc": 1798116300000,
+      "competitionId": "abs7n2ae3oydilk0tgmpnsj89",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798109500000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3409890,
+      "liveBetting": false
+    },
+    {
+      "id": "5oh7gjejv461s9gpuu45kpmhg",
+      "rbId": null,
+      "matchName": "Dodoma vs Young Africans",
+      "homeTeam": {
+        "id": "5i4eaccsx6bo4zvbtm3h30fmc",
+        "name": "Dodoma",
+        "slug": "dodoma"
+      },
+      "awayTeam": {
+        "id": "es0todg3ftqeg5ml6lfq55rof",
+        "name": "Young Africans",
+        "slug": "young-africans"
+      },
+      "matchSlug": "dodoma-vs-young-africans",
+      "seriesId": null,
+      "stageId": 96813,
+      "formatId": null,
+      "sortOrder": 49,
+      "mstUtc": 1798133400000,
+      "competitionId": "9z5643nd06afqu01ea2wt8y4g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798109500000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3492114,
+      "liveBetting": true
     }
   ],
   "mackolikOdds": {
+    "98owqcemixai0ekwb2cdj5yqc": {
+      "Maç Sonucu": [
+        {
+          "secenek": "1",
+          "oran": "1.74"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.79"
+        },
+        {
+          "secenek": "2",
+          "oran": "3.17"
+        },
+        {
+          "secenek": "1",
+          "oran": "1.94"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.99"
+        },
+        {
+          "secenek": "2",
+          "oran": "3.37"
+        }
+      ],
+      "Çifte Şans": [
+        {
+          "secenek": "1-X",
+          "oran": "1.08"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.13"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.45"
+        },
+        {
+          "secenek": "1-X",
+          "oran": "1.28"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.33"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.65"
+        }
+      ],
+      "2,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.44"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.80"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.64"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.00"
+        }
+      ],
+      "1. Yarı 0,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "2.26"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.24"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.46"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.44"
+        }
+      ],
+      "1. Yarı Çifte Şans": [
+        {
+          "secenek": "1-2",
+          "oran": "1.41"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.22"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.61"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.42"
+        }
+      ],
+      "1. Yarı Sonucu": [
+        {
+          "secenek": "1",
+          "oran": "2.32"
+        },
+        {
+          "secenek": "X",
+          "oran": "1.82"
+        },
+        {
+          "secenek": "2",
+          "oran": "3.79"
+        },
+        {
+          "secenek": "1",
+          "oran": "2.52"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.02"
+        },
+        {
+          "secenek": "2",
+          "oran": "3.99"
+        }
+      ],
+      "2. Yarı Sonucu": [
+        {
+          "secenek": "1",
+          "oran": "2.11"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.12"
+        },
+        {
+          "secenek": "2",
+          "oran": "3.31"
+        },
+        {
+          "secenek": "1",
+          "oran": "2.31"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.32"
+        },
+        {
+          "secenek": "2",
+          "oran": "3.51"
+        }
+      ],
+      "Tek/Çift": [
+        {
+          "secenek": "Tek",
+          "oran": "1.66"
+        },
+        {
+          "secenek": "Çift",
+          "oran": "1.54"
+        },
+        {
+          "secenek": "Tek",
+          "oran": "1.86"
+        },
+        {
+          "secenek": "Çift",
+          "oran": "1.74"
+        }
+      ],
+      "Karşılıklı Gol": [
+        {
+          "secenek": "Var",
+          "oran": "1.63"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.58"
+        },
+        {
+          "secenek": "Var",
+          "oran": "1.83"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.78"
+        }
+      ],
+      "Hnd. MS (0:1)": [
+        {
+          "secenek": "1",
+          "oran": "3.22"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.19"
+        },
+        {
+          "secenek": "+1h",
+          "oran": "1.47"
+        },
+        {
+          "secenek": "1",
+          "oran": "3.42"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.39"
+        },
+        {
+          "secenek": "+1h",
+          "oran": "1.67"
+        }
+      ],
+      "1. Yarı Deplasman 0,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.26"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.21"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.46"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.41"
+        }
+      ],
+      "Ev Sahibi 1,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.41"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.87"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.61"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.07"
+        }
+      ],
+      "Deplasman 0,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "2.13"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.29"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.33"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.49"
+        }
+      ],
+      "1. Yarı Karşılıklı Gol": [
+        {
+          "secenek": "Var",
+          "oran": "4.12"
+        },
+        {
+          "secenek": "Var",
+          "oran": "4.32"
+        }
+      ],
+      "1. Yarı Ev Sahibi 0,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.53"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.68"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.73"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.88"
+        }
+      ]
+    },
+    "bi7p9eo9xepmexcqysoj56yok": {
+      "Maç Sonucu": [
+        {
+          "secenek": "1",
+          "oran": "3.45"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.38"
+        },
+        {
+          "secenek": "2",
+          "oran": "1.51"
+        },
+        {
+          "secenek": "1",
+          "oran": "3.65"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.58"
+        },
+        {
+          "secenek": "2",
+          "oran": "1.71"
+        }
+      ],
+      "Çifte Şans": [
+        {
+          "secenek": "1-X",
+          "oran": "1.65"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.06"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.05"
+        },
+        {
+          "secenek": "1-X",
+          "oran": "1.85"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.26"
+        },
+        {
+          "secenek": "X-2",
+          "oran": "1.25"
+        }
+      ],
+      "2,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.91"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.38"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.11"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.58"
+        }
+      ],
+      "1. Yarı 1,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.34"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.99"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.54"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.19"
+        }
+      ],
+      "1. Yarı Çifte Şans": [
+        {
+          "secenek": "1-X",
+          "oran": "1.33"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.29"
+        },
+        {
+          "secenek": "1-X",
+          "oran": "1.53"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.49"
+        }
+      ],
+      "1. Yarı Sonucu": [
+        {
+          "secenek": "1",
+          "oran": "3.83"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.09"
+        },
+        {
+          "secenek": "2",
+          "oran": "1.96"
+        },
+        {
+          "secenek": "1",
+          "oran": "4.03"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.29"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.16"
+        }
+      ],
+      "2. Yarı Sonucu": [
+        {
+          "secenek": "1",
+          "oran": "3.43"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.45"
+        },
+        {
+          "secenek": "2",
+          "oran": "1.83"
+        },
+        {
+          "secenek": "1",
+          "oran": "3.63"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.65"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.03"
+        }
+      ],
+      "Tek/Çift": [
+        {
+          "secenek": "Tek",
+          "oran": "1.63"
+        },
+        {
+          "secenek": "Çift",
+          "oran": "1.58"
+        },
+        {
+          "secenek": "Tek",
+          "oran": "1.83"
+        },
+        {
+          "secenek": "Çift",
+          "oran": "1.78"
+        }
+      ],
+      "Karşılıklı Gol": [
+        {
+          "secenek": "Var",
+          "oran": "1.38"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.91"
+        },
+        {
+          "secenek": "Var",
+          "oran": "1.58"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "2.11"
+        }
+      ],
+      "Hnd. MS (1:0)": [
+        {
+          "secenek": "+1h",
+          "oran": "1.69"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.29"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.44"
+        },
+        {
+          "secenek": "+1h",
+          "oran": "1.89"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.49"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.64"
+        }
+      ],
+      "1. Yarı Deplasman 0,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.84"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.41"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.04"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.61"
+        }
+      ],
+      "Ev Sahibi 1,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.21"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.38"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.41"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.58"
+        }
+      ],
+      "Deplasman 1,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.82"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.43"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.02"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.63"
+        }
+      ],
+      "1. Yarı Karşılıklı Gol": [
+        {
+          "secenek": "Var",
+          "oran": "3.22"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.06"
+        },
+        {
+          "secenek": "Var",
+          "oran": "3.42"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.26"
+        }
+      ],
+      "1. Yarı Ev Sahibi 0,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.35"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.97"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.55"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.17"
+        }
+      ]
+    },
     "aixa83tc9km4ub5d7lg0qmpsk": {
       "Maç Sonucu": [
         {
@@ -11890,310 +12220,6 @@
         {
           "secenek": "Üst",
           "oran": "2.55"
-        }
-      ]
-    },
-    "98owqcemixai0ekwb2cdj5yqc": {
-      "Maç Sonucu": [
-        {
-          "secenek": "1",
-          "oran": "1.74"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.86"
-        },
-        {
-          "secenek": "2",
-          "oran": "3.08"
-        },
-        {
-          "secenek": "1",
-          "oran": "1.94"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.06"
-        },
-        {
-          "secenek": "2",
-          "oran": "3.28"
-        }
-      ],
-      "Çifte Şans": [
-        {
-          "secenek": "1-X",
-          "oran": "1.10"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.12"
-        },
-        {
-          "secenek": "X-2",
-          "oran": "1.45"
-        },
-        {
-          "secenek": "1-X",
-          "oran": "1.30"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.32"
-        },
-        {
-          "secenek": "X-2",
-          "oran": "1.65"
-        }
-      ],
-      "2,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.44"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.80"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.64"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.00"
-        }
-      ],
-      "1. Yarı 0,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "2.26"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.24"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "2.46"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.44"
-        }
-      ],
-      "1. Yarı Çifte Şans": [
-        {
-          "secenek": "1-2",
-          "oran": "1.41"
-        },
-        {
-          "secenek": "X-2",
-          "oran": "1.21"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.61"
-        },
-        {
-          "secenek": "X-2",
-          "oran": "1.41"
-        }
-      ],
-      "1. Yarı Sonucu": [
-        {
-          "secenek": "1",
-          "oran": "2.34"
-        },
-        {
-          "secenek": "X",
-          "oran": "1.81"
-        },
-        {
-          "secenek": "2",
-          "oran": "3.75"
-        },
-        {
-          "secenek": "1",
-          "oran": "2.54"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.01"
-        },
-        {
-          "secenek": "2",
-          "oran": "3.95"
-        }
-      ],
-      "2. Yarı Sonucu": [
-        {
-          "secenek": "1",
-          "oran": "2.11"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.14"
-        },
-        {
-          "secenek": "2",
-          "oran": "3.26"
-        },
-        {
-          "secenek": "1",
-          "oran": "2.31"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.34"
-        },
-        {
-          "secenek": "2",
-          "oran": "3.46"
-        }
-      ],
-      "Tek/Çift": [
-        {
-          "secenek": "Tek",
-          "oran": "1.65"
-        },
-        {
-          "secenek": "Çift",
-          "oran": "1.56"
-        },
-        {
-          "secenek": "Tek",
-          "oran": "1.85"
-        },
-        {
-          "secenek": "Çift",
-          "oran": "1.76"
-        }
-      ],
-      "Karşılıklı Gol": [
-        {
-          "secenek": "Var",
-          "oran": "1.64"
-        },
-        {
-          "secenek": "Yok",
-          "oran": "1.57"
-        },
-        {
-          "secenek": "Var",
-          "oran": "1.84"
-        },
-        {
-          "secenek": "Yok",
-          "oran": "1.77"
-        }
-      ],
-      "Hnd. MS (0:1)": [
-        {
-          "secenek": "1",
-          "oran": "3.24"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.16"
-        },
-        {
-          "secenek": "+1h",
-          "oran": "1.47"
-        },
-        {
-          "secenek": "1",
-          "oran": "3.44"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.36"
-        },
-        {
-          "secenek": "+1h",
-          "oran": "1.67"
-        }
-      ],
-      "1. Yarı Deplasman 0,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.26"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.20"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.46"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.40"
-        }
-      ],
-      "Ev Sahibi 1,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.40"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.88"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.60"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.08"
-        }
-      ],
-      "Deplasman 0,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "2.14"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.29"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "2.34"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.49"
-        }
-      ],
-      "1. Yarı Karşılıklı Gol": [
-        {
-          "secenek": "Var",
-          "oran": "4.13"
-        },
-        {
-          "secenek": "Var",
-          "oran": "4.33"
-        }
-      ],
-      "1. Yarı Ev Sahibi 0,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.52"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.70"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.72"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.90"
         }
       ]
     },
@@ -13702,326 +13728,6 @@
         {
           "secenek": "Üst",
           "oran": "1.49"
-        }
-      ]
-    },
-    "bi7p9eo9xepmexcqysoj56yok": {
-      "Maç Sonucu": [
-        {
-          "secenek": "1",
-          "oran": "2.90"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.16"
-        },
-        {
-          "secenek": "2",
-          "oran": "1.71"
-        },
-        {
-          "secenek": "1",
-          "oran": "3.10"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.36"
-        },
-        {
-          "secenek": "2",
-          "oran": "1.91"
-        }
-      ],
-      "Çifte Şans": [
-        {
-          "secenek": "1-X",
-          "oran": "1.47"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.09"
-        },
-        {
-          "secenek": "X-2",
-          "oran": "1.11"
-        },
-        {
-          "secenek": "1-X",
-          "oran": "1.67"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.29"
-        },
-        {
-          "secenek": "X-2",
-          "oran": "1.31"
-        }
-      ],
-      "2,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.83"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.43"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "2.03"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.63"
-        }
-      ],
-      "1. Yarı 1,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.31"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.07"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.51"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.27"
-        }
-      ],
-      "1. Yarı Çifte Şans": [
-        {
-          "secenek": "1-X",
-          "oran": "1.25"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.31"
-        },
-        {
-          "secenek": "X-2",
-          "oran": "1.07"
-        },
-        {
-          "secenek": "1-X",
-          "oran": "1.45"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.51"
-        },
-        {
-          "secenek": "X-2",
-          "oran": "1.27"
-        }
-      ],
-      "1. Yarı Sonucu": [
-        {
-          "secenek": "1",
-          "oran": "3.37"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.02"
-        },
-        {
-          "secenek": "2",
-          "oran": "2.20"
-        },
-        {
-          "secenek": "1",
-          "oran": "3.57"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.22"
-        },
-        {
-          "secenek": "2",
-          "oran": "2.40"
-        }
-      ],
-      "2. Yarı Sonucu": [
-        {
-          "secenek": "1",
-          "oran": "3.02"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.38"
-        },
-        {
-          "secenek": "2",
-          "oran": "2.02"
-        },
-        {
-          "secenek": "1",
-          "oran": "3.22"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.58"
-        },
-        {
-          "secenek": "2",
-          "oran": "2.22"
-        }
-      ],
-      "Tek/Çift": [
-        {
-          "secenek": "Tek",
-          "oran": "1.64"
-        },
-        {
-          "secenek": "Çift",
-          "oran": "1.57"
-        },
-        {
-          "secenek": "Tek",
-          "oran": "1.84"
-        },
-        {
-          "secenek": "Çift",
-          "oran": "1.77"
-        }
-      ],
-      "Karşılıklı Gol": [
-        {
-          "secenek": "Var",
-          "oran": "1.37"
-        },
-        {
-          "secenek": "Yok",
-          "oran": "1.92"
-        },
-        {
-          "secenek": "Var",
-          "oran": "1.57"
-        },
-        {
-          "secenek": "Yok",
-          "oran": "2.12"
-        }
-      ],
-      "Hnd. MS (1:0)": [
-        {
-          "secenek": "+1h",
-          "oran": "1.49"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.39"
-        },
-        {
-          "secenek": "2",
-          "oran": "2.92"
-        },
-        {
-          "secenek": "+1h",
-          "oran": "1.69"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.59"
-        },
-        {
-          "secenek": "2",
-          "oran": "3.12"
-        }
-      ],
-      "1. Yarı Deplasman 0,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.71"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.52"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.91"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.72"
-        }
-      ],
-      "Ev Sahibi 1,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.26"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.20"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.46"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.40"
-        }
-      ],
-      "Deplasman 1,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.63"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.58"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.83"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.78"
-        }
-      ],
-      "1. Yarı Karşılıklı Gol": [
-        {
-          "secenek": "Var",
-          "oran": "3.25"
-        },
-        {
-          "secenek": "Yok",
-          "oran": "1.06"
-        },
-        {
-          "secenek": "Var",
-          "oran": "3.45"
-        },
-        {
-          "secenek": "Yok",
-          "oran": "1.26"
-        }
-      ],
-      "1. Yarı Ev Sahibi 0,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.40"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.88"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.60"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.08"
         }
       ]
     },
