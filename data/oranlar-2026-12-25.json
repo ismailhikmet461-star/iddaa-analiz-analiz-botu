@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "source": "Mackolik",
-  "updatedAt": "2026-12-24T20:39:53.862013+03:00",
+  "updatedAt": "2026-12-25T01:45:30.218649+03:00",
   "matches": [
     {
       "id": "br0aq8fzeb2kn4dex97ckktg4",
@@ -26,7 +26,7 @@
       "competitionId": "3btdfgw79qiz3jmyfudovtbu2",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -70,7 +70,7 @@
       "competitionId": "3btdfgw79qiz3jmyfudovtbu2",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -114,7 +114,7 @@
       "competitionId": "3btdfgw79qiz3jmyfudovtbu2",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -158,7 +158,7 @@
       "competitionId": "1eruend45vd20g9hbrpiggs5u",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -177,50 +177,6 @@
         "away": 0
       },
       "iddaaCode": 3478560,
-      "liveBetting": true
-    },
-    {
-      "id": "9zpzqkawezeqm5fg78jxwaa6s",
-      "rbId": null,
-      "matchName": "USM Alger vs MC Alger",
-      "homeTeam": {
-        "id": "8yto6v12sv1yrpg8ad5eaq62c",
-        "name": "USM Alger",
-        "slug": "usm-alger"
-      },
-      "awayTeam": {
-        "id": "3hjibr4pt10o0ifk7tbl7si6i",
-        "name": "MC Alger",
-        "slug": "mc-alger"
-      },
-      "matchSlug": "usm-alger-vs-mc-alger",
-      "seriesId": null,
-      "stageId": 96131,
-      "formatId": null,
-      "sortOrder": 4,
-      "mstUtc": 1798218000000,
-      "competitionId": "57nu0wygurzkp6fuy5hhrtaa2",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3458872,
       "liveBetting": true
     },
     {
@@ -246,7 +202,7 @@
       "competitionId": "f39uq10c8xhg5e6rwwcf6lhgc",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -290,7 +246,7 @@
       "competitionId": "f39uq10c8xhg5e6rwwcf6lhgc",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -309,94 +265,6 @@
         "away": 0
       },
       "iddaaCode": 3407191,
-      "liveBetting": true
-    },
-    {
-      "id": "72y8vdqozcgnpv62uu1tvph5g",
-      "rbId": null,
-      "matchName": "Bizertin vs Progres SE",
-      "homeTeam": {
-        "id": "5hmybs0j0a1p9lf1019ff6h06",
-        "name": "Bizertin",
-        "slug": "bizertin"
-      },
-      "awayTeam": {
-        "id": "9h6b0x2q2pon2kcm65pjz73ry",
-        "name": "Progres SE",
-        "slug": "progres-se"
-      },
-      "matchSlug": "bizertin-vs-progres-se",
-      "seriesId": null,
-      "stageId": 95401,
-      "formatId": null,
-      "sortOrder": 7,
-      "mstUtc": 1798203600000,
-      "competitionId": "f4jc2cc5nq7flaoptpi5ua4k4",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3468356,
-      "liveBetting": true
-    },
-    {
-      "id": "73k1zx9e90q23zs278z6mjj84",
-      "rbId": null,
-      "matchName": "Stade Tunisien vs Omrane",
-      "homeTeam": {
-        "id": "404ybbsambuyx0gajvre3kzj6",
-        "name": "Stade Tunisien",
-        "slug": "stade-tunisien"
-      },
-      "awayTeam": {
-        "id": "64yzt1whjqx5l3lhqi6yyhkv",
-        "name": "Omrane",
-        "slug": "omrane"
-      },
-      "matchSlug": "stade-tunisien-vs-omrane",
-      "seriesId": null,
-      "stageId": 95401,
-      "formatId": null,
-      "sortOrder": 8,
-      "mstUtc": 1798203600000,
-      "competitionId": "f4jc2cc5nq7flaoptpi5ua4k4",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3468372,
       "liveBetting": true
     },
     {
@@ -422,7 +290,7 @@
       "competitionId": "82wo38rqeizxlfjjhfjy4rx7u",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -466,7 +334,7 @@
       "competitionId": "82wo38rqeizxlfjjhfjy4rx7u",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -486,216 +354,6 @@
       },
       "iddaaCode": 3411876,
       "liveBetting": true
-    },
-    {
-      "id": "macko17906687650669467299",
-      "rbId": null,
-      "matchName": "Anibalspor vs Körfez G.B.",
-      "homeTeam": {
-        "id": "macko17904149857899656988",
-        "name": "Anibalspor",
-        "slug": "anibalspor"
-      },
-      "awayTeam": {
-        "id": "macko17271759113702114101",
-        "name": "Körfez G.B.",
-        "slug": "k%C3%B6rfez-gb"
-      },
-      "matchSlug": "anibalspor-vs-k%C3%B6rfez-gb",
-      "seriesId": 100000745,
-      "stageId": 100000770,
-      "formatId": null,
-      "sortOrder": 11,
-      "mstUtc": 1798215300000,
-      "competitionId": "macko16413686295837732868",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "macko17906687632568123505",
-      "rbId": null,
-      "matchName": "İhsaniyespor vs Yavuzspor",
-      "homeTeam": {
-        "id": "macko17572332498857766437",
-        "name": "İhsaniyespor",
-        "slug": "ihsaniyespor"
-      },
-      "awayTeam": {
-        "id": "macko17904150879598180926",
-        "name": "Yavuzspor",
-        "slug": "yavuzspor"
-      },
-      "matchSlug": "ihsaniyespor-vs-yavuzspor",
-      "seriesId": 100000745,
-      "stageId": 100000770,
-      "formatId": null,
-      "sortOrder": 12,
-      "mstUtc": 1798215300000,
-      "competitionId": "macko16413686295837732868",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "macko17906687644877420614",
-      "rbId": null,
-      "matchName": "Kullar 1975 vs Karatepe GB",
-      "homeTeam": {
-        "id": "cisd6xai3nsm7yj88wdk1zka2",
-        "name": "Kullar 1975",
-        "slug": "kullar-1975"
-      },
-      "awayTeam": {
-        "id": "macko17671072188866850718",
-        "name": "Karatepe GB",
-        "slug": "karatepe-gb"
-      },
-      "matchSlug": "kullar-1975-vs-karatepe-gb",
-      "seriesId": 100000745,
-      "stageId": 100000770,
-      "formatId": null,
-      "sortOrder": 13,
-      "mstUtc": 1798215300000,
-      "competitionId": "macko16413686295837732868",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "macko17948525638159588979",
-      "rbId": null,
-      "matchName": "Şemdinli SF vs Yüksekova BFSK",
-      "homeTeam": {
-        "id": "macko17618946835124350102",
-        "name": "Şemdinli SF",
-        "slug": "%C5%9Femdinli-sf"
-      },
-      "awayTeam": {
-        "id": "macko17425533894573683849",
-        "name": "Yüksekova BFSK",
-        "slug": "y%C3%BCksekova-bfsk"
-      },
-      "matchSlug": "%C5%9Femdinli-sf-vs-y%C3%BCksekova-bfsk",
-      "seriesId": 100000785,
-      "stageId": 100000770,
-      "formatId": null,
-      "sortOrder": 14,
-      "mstUtc": 1798187400000,
-      "competitionId": "macko16413686295837732868",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "macko17954161028276511991",
-      "rbId": null,
-      "matchName": "Karataş Halkgücü vs Aslan GSK",
-      "homeTeam": {
-        "id": "macko1793261658058431345",
-        "name": "Karataş Halkgücü",
-        "slug": "karata%C5%9F-halkg%C3%BCc%C3%BC"
-      },
-      "awayTeam": {
-        "id": "macko17625334141716204042",
-        "name": "Aslan GSK",
-        "slug": "aslan-gsk"
-      },
-      "matchSlug": "karata%C5%9F-halkg%C3%BCc%C3%BC-vs-aslan-gsk",
-      "seriesId": 100000861,
-      "stageId": 100000770,
-      "formatId": null,
-      "sortOrder": 16,
-      "mstUtc": 1798216200000,
-      "competitionId": "macko16413686295837732868",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
     },
     {
       "id": "8cft5bqkaqo7cyh5ksozryxp0",
@@ -720,7 +378,7 @@
       "competitionId": "cv3tuitw3ho3v0opjjxpn83b9",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -764,7 +422,7 @@
       "competitionId": "cv3tuitw3ho3v0opjjxpn83b9",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -808,7 +466,7 @@
       "competitionId": "145hkd59i6foieuwr4mwi6wlq",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -827,662 +485,6 @@
         "away": 0
       },
       "iddaaCode": 3402753,
-      "liveBetting": false
-    },
-    {
-      "id": "8cgnek60kca3ecqy84htdw8wk",
-      "rbId": null,
-      "matchName": "CA Batna vs Beni Thour",
-      "homeTeam": {
-        "id": "4bsiyrx3wyqmaox8quqbb1x5q",
-        "name": "CA Batna",
-        "slug": "ca-batna"
-      },
-      "awayTeam": {
-        "id": "esqu01v8i2uefxzxrp5q13ug5",
-        "name": "Beni Thour",
-        "slug": "beni-thour"
-      },
-      "matchSlug": "ca-batna-vs-beni-thour",
-      "seriesId": null,
-      "stageId": 94729,
-      "formatId": null,
-      "sortOrder": 20,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485755,
-      "liveBetting": false
-    },
-    {
-      "id": "8cwzl22ot4vs16udvhcv9wnx0",
-      "rbId": null,
-      "matchName": "Chaouia vs Azazga",
-      "homeTeam": {
-        "id": "9crmcq8nl7fdjbqbfp3r3brkw",
-        "name": "Chaouia",
-        "slug": "chaouia"
-      },
-      "awayTeam": {
-        "id": "4ljwkub75q0fllms9epzol0wr",
-        "name": "Azazga",
-        "slug": "azazga"
-      },
-      "matchSlug": "chaouia-vs-azazga",
-      "seriesId": null,
-      "stageId": 94729,
-      "formatId": null,
-      "sortOrder": 21,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485809,
-      "liveBetting": false
-    },
-    {
-      "id": "8d541pz8rlltoqszjpzvjkems",
-      "rbId": null,
-      "matchName": "JS Djijel vs MO Bejaia",
-      "homeTeam": {
-        "id": "a0g89a09po6urln296078xsrf",
-        "name": "JS Djijel",
-        "slug": "js-djijel"
-      },
-      "awayTeam": {
-        "id": "c35c5sqkvk8fw74w9nszafsz3",
-        "name": "MO Bejaia",
-        "slug": "mo-bejaia"
-      },
-      "matchSlug": "js-djijel-vs-mo-bejaia",
-      "seriesId": null,
-      "stageId": 94729,
-      "formatId": null,
-      "sortOrder": 22,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485824,
-      "liveBetting": false
-    },
-    {
-      "id": "8dlc9ydqmtuscvbcm7xpjuwb8",
-      "rbId": null,
-      "matchName": "JSM Skikda vs MO Constantine",
-      "homeTeam": {
-        "id": "4ywcw2tioaj6sk5kze8z053yh",
-        "name": "JSM Skikda",
-        "slug": "jsm-skikda"
-      },
-      "awayTeam": {
-        "id": "du0ra07vqvcyu6mydkxgh1hzs",
-        "name": "MO Constantine",
-        "slug": "mo-constantine"
-      },
-      "matchSlug": "jsm-skikda-vs-mo-constantine",
-      "seriesId": null,
-      "stageId": 94729,
-      "formatId": null,
-      "sortOrder": 23,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485826,
-      "liveBetting": false
-    },
-    {
-      "id": "8c8ar4c56u828tiz57kmggbh0",
-      "rbId": null,
-      "matchName": "Khroub vs NRBBO",
-      "homeTeam": {
-        "id": "az0hyd23kar3hgu8ckk6lvgvp",
-        "name": "Khroub",
-        "slug": "khroub"
-      },
-      "awayTeam": {
-        "id": "bol4qcb1ll7uvl0bb8lq5x8gk",
-        "name": "NRBBO",
-        "slug": "nrbbo"
-      },
-      "matchSlug": "khroub-vs-nrbbo",
-      "seriesId": null,
-      "stageId": 94729,
-      "formatId": null,
-      "sortOrder": 24,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "8dd74pf5xbskk6eiltjurv3f8",
-      "rbId": null,
-      "matchName": "Paradou AC vs NC Magra",
-      "homeTeam": {
-        "id": "9bvywjkxdag5aye9rvzedglat",
-        "name": "Paradou AC",
-        "slug": "paradou-ac"
-      },
-      "awayTeam": {
-        "id": "1fesdg0ui2p6sr4d65vzsc9yk",
-        "name": "NC Magra",
-        "slug": "nc-magra"
-      },
-      "matchSlug": "paradou-ac-vs-nc-magra",
-      "seriesId": null,
-      "stageId": 94729,
-      "formatId": null,
-      "sortOrder": 25,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485770,
-      "liveBetting": false
-    },
-    {
-      "id": "8cotgciwusxpofmi3fw9hg8wk",
-      "rbId": null,
-      "matchName": "Teleghma vs IRB",
-      "homeTeam": {
-        "id": "9s7g2w0oixnmg2am45iapjre2",
-        "name": "Teleghma",
-        "slug": "teleghma"
-      },
-      "awayTeam": {
-        "id": "f3gc7cbkbeww4ue7d2gn8a149",
-        "name": "IRB",
-        "slug": "irb"
-      },
-      "matchSlug": "teleghma-vs-irb",
-      "seriesId": null,
-      "stageId": 94729,
-      "formatId": null,
-      "sortOrder": 26,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485830,
-      "liveBetting": false
-    },
-    {
-      "id": "8dtgkjkyq2haonis5fx3jl72s",
-      "rbId": null,
-      "matchName": "USM Annaba vs MSP Batna",
-      "homeTeam": {
-        "id": "9fkngh6ufh6cukite9hkh6ory",
-        "name": "USM Annaba",
-        "slug": "usm-annaba"
-      },
-      "awayTeam": {
-        "id": "535n6p2iguowliivh06hr9eg3",
-        "name": "MSP Batna",
-        "slug": "msp-batna"
-      },
-      "matchSlug": "usm-annaba-vs-msp-batna",
-      "seriesId": null,
-      "stageId": 94729,
-      "formatId": null,
-      "sortOrder": 27,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485779,
-      "liveBetting": false
-    },
-    {
-      "id": "2qt2t7tgetsd1u7x5o9kk86c4",
-      "rbId": null,
-      "matchName": "Blida vs Bayadh",
-      "homeTeam": {
-        "id": "a88w9dpfzwaroe7qc210bh123",
-        "name": "Blida",
-        "slug": "blida"
-      },
-      "awayTeam": {
-        "id": "dgl9lic4lzyo6pgy0y0r7rb97",
-        "name": "Bayadh",
-        "slug": "bayadh"
-      },
-      "matchSlug": "blida-vs-bayadh",
-      "seriesId": null,
-      "stageId": 94732,
-      "formatId": null,
-      "sortOrder": 28,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485758,
-      "liveBetting": false
-    },
-    {
-      "id": "2rgictm7n9siqoam8e13kf1n8",
-      "rbId": null,
-      "matchName": "ESM Kolea vs JSM Tiaret",
-      "homeTeam": {
-        "id": "3bh0usjz4ixnijr6jd4f8yrpx",
-        "name": "ESM Kolea",
-        "slug": "esm-kolea"
-      },
-      "awayTeam": {
-        "id": "bqum03bd6yiajzxovtjdzio69",
-        "name": "JSM Tiaret",
-        "slug": "jsm-tiaret"
-      },
-      "matchSlug": "esm-kolea-vs-jsm-tiaret",
-      "seriesId": null,
-      "stageId": 94732,
-      "formatId": null,
-      "sortOrder": 29,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485749,
-      "liveBetting": false
-    },
-    {
-      "id": "2r0zmg0rkmuagfr2batdi5ct0",
-      "rbId": null,
-      "matchName": "IRBSBM vs Kouba",
-      "homeTeam": {
-        "id": "1k0vq1es77s4mspo83z1m1wr8",
-        "name": "IRBSBM",
-        "slug": "irbsbm"
-      },
-      "awayTeam": {
-        "id": "nuso1ny6lzgzcdc3lcpodf2m",
-        "name": "Kouba",
-        "slug": "kouba"
-      },
-      "matchSlug": "irbsbm-vs-kouba",
-      "seriesId": null,
-      "stageId": 94732,
-      "formatId": null,
-      "sortOrder": 30,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485828,
-      "liveBetting": false
-    },
-    {
-      "id": "2rvy5lto19ah5zrqemnxqk5ck",
-      "rbId": null,
-      "matchName": "Mascara vs JRBT",
-      "homeTeam": {
-        "id": "7x8gy9mrhr7r7ufm3lq574n68",
-        "name": "Mascara",
-        "slug": "mascara"
-      },
-      "awayTeam": {
-        "id": "bxsf9lv71z7pcxno2edypdzis",
-        "name": "JRBT",
-        "slug": "jrbt"
-      },
-      "matchSlug": "mascara-vs-jrbt",
-      "seriesId": null,
-      "stageId": 94732,
-      "formatId": null,
-      "sortOrder": 31,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485765,
-      "liveBetting": false
-    },
-    {
-      "id": "2r8poh1enq2cpj9kjmz673zmc",
-      "rbId": null,
-      "matchName": "Mostaganem vs RC Arba",
-      "homeTeam": {
-        "id": "14nfjsmolgicy9t1d1llp6j4h",
-        "name": "Mostaganem",
-        "slug": "mostaganem"
-      },
-      "awayTeam": {
-        "id": "cozbbmeblgtzmja6vv1e39qkl",
-        "name": "RC Arba",
-        "slug": "rc-arba"
-      },
-      "matchSlug": "mostaganem-vs-rc-arba",
-      "seriesId": null,
-      "stageId": 94732,
-      "formatId": null,
-      "sortOrder": 32,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485768,
-      "liveBetting": false
-    },
-    {
-      "id": "2roaf418992h1eiomr1hemuj8",
-      "rbId": null,
-      "matchName": "NA Hussein Dey vs ASM Oran",
-      "homeTeam": {
-        "id": "5hj19xtl2am71d6izl2bml9jc",
-        "name": "NA Hussein Dey",
-        "slug": "na-hussein-dey"
-      },
-      "awayTeam": {
-        "id": "e4v7ucvaljh4ntuyeff38lbub",
-        "name": "ASM Oran",
-        "slug": "asm-oran"
-      },
-      "matchSlug": "na-hussein-dey-vs-asm-oran",
-      "seriesId": null,
-      "stageId": 94732,
-      "formatId": null,
-      "sortOrder": 33,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "2s3ldgs3v9lym2hakttzyxkwk",
-      "rbId": null,
-      "matchName": "WA Tlemcen vs WA Mostaganem",
-      "homeTeam": {
-        "id": "4gy2z7c9mcvz7lf5bvolag22n",
-        "name": "WA Tlemcen",
-        "slug": "wa-tlemcen"
-      },
-      "awayTeam": {
-        "id": "atjl7a38azr292fmc0yxvs1jr",
-        "name": "WA Mostaganem",
-        "slug": "wa-mostaganem"
-      },
-      "matchSlug": "wa-tlemcen-vs-wa-mostaganem",
-      "seriesId": null,
-      "stageId": 94732,
-      "formatId": null,
-      "sortOrder": 34,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485800,
       "liveBetting": false
     },
     {
@@ -1508,7 +510,7 @@
       "competitionId": "aho73e5udydy96iun3tkzdzsi",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1552,7 +554,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1596,7 +598,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1640,7 +642,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1684,7 +686,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1728,7 +730,7 @@
       "competitionId": "eh23n2rqhcdg7mpo3a7ec78yx",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1770,7 +772,7 @@
       "competitionId": "eh23n2rqhcdg7mpo3a7ec78yx",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1812,7 +814,7 @@
       "competitionId": "duuc1qczfnawwncru1ly6o66",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1831,50 +833,6 @@
         "away": 0
       },
       "iddaaCode": 3478545,
-      "liveBetting": false
-    },
-    {
-      "id": "2byjyf82kpbb1knf6360niiok",
-      "rbId": null,
-      "matchName": "Gaz Al-Shamal vs Naft",
-      "homeTeam": {
-        "id": "52pfye27rkif6crnr4zsw6cr8",
-        "name": "Gaz Al-Shamal",
-        "slug": "gaz-al-shamal"
-      },
-      "awayTeam": {
-        "id": "5lat9h2cc55gvpsbpvkc87c32",
-        "name": "Naft",
-        "slug": "naft"
-      },
-      "matchSlug": "gaz-al-shamal-vs-naft",
-      "seriesId": null,
-      "stageId": 95899,
-      "formatId": null,
-      "sortOrder": 43,
-      "mstUtc": 1798201800000,
-      "competitionId": "duuc1qczfnawwncru1ly6o66",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3478548,
       "liveBetting": false
     },
     {
@@ -1900,7 +858,7 @@
       "competitionId": "duuc1qczfnawwncru1ly6o66",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1944,7 +902,7 @@
       "competitionId": "duuc1qczfnawwncru1ly6o66",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -1988,7 +946,7 @@
       "competitionId": "3nwcjuff6go8bs35fsnyq7h79",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2030,7 +988,7 @@
       "competitionId": "7gkb19b2t5kq70h0xhymop44t",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2074,7 +1032,7 @@
       "competitionId": "7gkb19b2t5kq70h0xhymop44t",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2118,7 +1076,7 @@
       "competitionId": "3c8633feplm71zs185iyado3t",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2160,7 +1118,7 @@
       "competitionId": "3c8633feplm71zs185iyado3t",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2202,7 +1160,7 @@
       "competitionId": "3c8633feplm71zs185iyado3t",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2244,7 +1202,7 @@
       "competitionId": "bt24epydr1s8zc2x5xb0n9noc",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2288,91 +1246,7 @@
       "competitionId": "b39mogwg0trj2pv5lll63z8dq",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "3xmue44ywh2r92514glt4k6j8",
-      "rbId": null,
-      "matchName": "AC Douane vs ASC Police",
-      "homeTeam": {
-        "id": "81jie1dd1lcqkckgckgvj9s7o",
-        "name": "AC Douane",
-        "slug": "ac-douane"
-      },
-      "awayTeam": {
-        "id": "bge56obituxmpqlr2yj216jdu",
-        "name": "ASC Police",
-        "slug": "asc-police"
-      },
-      "matchSlug": "ac-douane-vs-asc-police",
-      "seriesId": null,
-      "stageId": 95337,
-      "formatId": null,
-      "sortOrder": 54,
-      "mstUtc": 1798218000000,
-      "competitionId": "bd105ypde78dpxxxmsyc8ggaf",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "3xxwpu93327g7i82689dbuuqc",
-      "rbId": null,
-      "matchName": "Gendrim vs King's",
-      "homeTeam": {
-        "id": "4uoeznnxos5wzk2nujs477ggk",
-        "name": "Gendrim",
-        "slug": "gendrim"
-      },
-      "awayTeam": {
-        "id": "a3f15r0878qzla45ncrif1d7p",
-        "name": "King's",
-        "slug": "kings"
-      },
-      "matchSlug": "gendrim-vs-kings",
-      "seriesId": null,
-      "stageId": 95337,
-      "formatId": null,
-      "sortOrder": 55,
-      "mstUtc": 1798228200000,
-      "competitionId": "bd105ypde78dpxxxmsyc8ggaf",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2414,7 +1288,7 @@
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2456,7 +1330,7 @@
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2498,7 +1372,7 @@
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2540,7 +1414,7 @@
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2582,7 +1456,7 @@
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2624,7 +1498,7 @@
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2666,7 +1540,7 @@
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2684,6 +1558,706 @@
         "home": 0,
         "away": 0
       }
+    },
+    {
+      "id": "9zpzqkawezeqm5fg78jxwaa6s",
+      "rbId": null,
+      "matchName": "USM Alger vs MC Alger",
+      "homeTeam": {
+        "id": "8yto6v12sv1yrpg8ad5eaq62c",
+        "name": "USM Alger",
+        "slug": "usm-alger"
+      },
+      "awayTeam": {
+        "id": "3hjibr4pt10o0ifk7tbl7si6i",
+        "name": "MC Alger",
+        "slug": "mc-alger"
+      },
+      "matchSlug": "usm-alger-vs-mc-alger",
+      "seriesId": null,
+      "stageId": 96131,
+      "formatId": null,
+      "sortOrder": 4,
+      "mstUtc": 1798218000000,
+      "competitionId": "57nu0wygurzkp6fuy5hhrtaa2",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3458872,
+      "liveBetting": true
+    },
+    {
+      "id": "8cgnek60kca3ecqy84htdw8wk",
+      "rbId": null,
+      "matchName": "CA Batna vs Beni Thour",
+      "homeTeam": {
+        "id": "4bsiyrx3wyqmaox8quqbb1x5q",
+        "name": "CA Batna",
+        "slug": "ca-batna"
+      },
+      "awayTeam": {
+        "id": "esqu01v8i2uefxzxrp5q13ug5",
+        "name": "Beni Thour",
+        "slug": "beni-thour"
+      },
+      "matchSlug": "ca-batna-vs-beni-thour",
+      "seriesId": null,
+      "stageId": 94729,
+      "formatId": null,
+      "sortOrder": 20,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485755,
+      "liveBetting": false
+    },
+    {
+      "id": "8cwzl22ot4vs16udvhcv9wnx0",
+      "rbId": null,
+      "matchName": "Chaouia vs Azazga",
+      "homeTeam": {
+        "id": "9crmcq8nl7fdjbqbfp3r3brkw",
+        "name": "Chaouia",
+        "slug": "chaouia"
+      },
+      "awayTeam": {
+        "id": "4ljwkub75q0fllms9epzol0wr",
+        "name": "Azazga",
+        "slug": "azazga"
+      },
+      "matchSlug": "chaouia-vs-azazga",
+      "seriesId": null,
+      "stageId": 94729,
+      "formatId": null,
+      "sortOrder": 21,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485809,
+      "liveBetting": false
+    },
+    {
+      "id": "8d541pz8rlltoqszjpzvjkems",
+      "rbId": null,
+      "matchName": "JS Djijel vs MO Bejaia",
+      "homeTeam": {
+        "id": "a0g89a09po6urln296078xsrf",
+        "name": "JS Djijel",
+        "slug": "js-djijel"
+      },
+      "awayTeam": {
+        "id": "c35c5sqkvk8fw74w9nszafsz3",
+        "name": "MO Bejaia",
+        "slug": "mo-bejaia"
+      },
+      "matchSlug": "js-djijel-vs-mo-bejaia",
+      "seriesId": null,
+      "stageId": 94729,
+      "formatId": null,
+      "sortOrder": 22,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485824,
+      "liveBetting": false
+    },
+    {
+      "id": "8dlc9ydqmtuscvbcm7xpjuwb8",
+      "rbId": null,
+      "matchName": "JSM Skikda vs MO Constantine",
+      "homeTeam": {
+        "id": "4ywcw2tioaj6sk5kze8z053yh",
+        "name": "JSM Skikda",
+        "slug": "jsm-skikda"
+      },
+      "awayTeam": {
+        "id": "du0ra07vqvcyu6mydkxgh1hzs",
+        "name": "MO Constantine",
+        "slug": "mo-constantine"
+      },
+      "matchSlug": "jsm-skikda-vs-mo-constantine",
+      "seriesId": null,
+      "stageId": 94729,
+      "formatId": null,
+      "sortOrder": 23,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485826,
+      "liveBetting": false
+    },
+    {
+      "id": "8c8ar4c56u828tiz57kmggbh0",
+      "rbId": null,
+      "matchName": "Khroub vs NRBBO",
+      "homeTeam": {
+        "id": "az0hyd23kar3hgu8ckk6lvgvp",
+        "name": "Khroub",
+        "slug": "khroub"
+      },
+      "awayTeam": {
+        "id": "bol4qcb1ll7uvl0bb8lq5x8gk",
+        "name": "NRBBO",
+        "slug": "nrbbo"
+      },
+      "matchSlug": "khroub-vs-nrbbo",
+      "seriesId": null,
+      "stageId": 94729,
+      "formatId": null,
+      "sortOrder": 24,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8dd74pf5xbskk6eiltjurv3f8",
+      "rbId": null,
+      "matchName": "Paradou AC vs NC Magra",
+      "homeTeam": {
+        "id": "9bvywjkxdag5aye9rvzedglat",
+        "name": "Paradou AC",
+        "slug": "paradou-ac"
+      },
+      "awayTeam": {
+        "id": "1fesdg0ui2p6sr4d65vzsc9yk",
+        "name": "NC Magra",
+        "slug": "nc-magra"
+      },
+      "matchSlug": "paradou-ac-vs-nc-magra",
+      "seriesId": null,
+      "stageId": 94729,
+      "formatId": null,
+      "sortOrder": 25,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485770,
+      "liveBetting": false
+    },
+    {
+      "id": "8cotgciwusxpofmi3fw9hg8wk",
+      "rbId": null,
+      "matchName": "Teleghma vs IRB",
+      "homeTeam": {
+        "id": "9s7g2w0oixnmg2am45iapjre2",
+        "name": "Teleghma",
+        "slug": "teleghma"
+      },
+      "awayTeam": {
+        "id": "f3gc7cbkbeww4ue7d2gn8a149",
+        "name": "IRB",
+        "slug": "irb"
+      },
+      "matchSlug": "teleghma-vs-irb",
+      "seriesId": null,
+      "stageId": 94729,
+      "formatId": null,
+      "sortOrder": 26,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485830,
+      "liveBetting": false
+    },
+    {
+      "id": "8dtgkjkyq2haonis5fx3jl72s",
+      "rbId": null,
+      "matchName": "USM Annaba vs MSP Batna",
+      "homeTeam": {
+        "id": "9fkngh6ufh6cukite9hkh6ory",
+        "name": "USM Annaba",
+        "slug": "usm-annaba"
+      },
+      "awayTeam": {
+        "id": "535n6p2iguowliivh06hr9eg3",
+        "name": "MSP Batna",
+        "slug": "msp-batna"
+      },
+      "matchSlug": "usm-annaba-vs-msp-batna",
+      "seriesId": null,
+      "stageId": 94729,
+      "formatId": null,
+      "sortOrder": 27,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485779,
+      "liveBetting": false
+    },
+    {
+      "id": "2qt2t7tgetsd1u7x5o9kk86c4",
+      "rbId": null,
+      "matchName": "Blida vs Bayadh",
+      "homeTeam": {
+        "id": "a88w9dpfzwaroe7qc210bh123",
+        "name": "Blida",
+        "slug": "blida"
+      },
+      "awayTeam": {
+        "id": "dgl9lic4lzyo6pgy0y0r7rb97",
+        "name": "Bayadh",
+        "slug": "bayadh"
+      },
+      "matchSlug": "blida-vs-bayadh",
+      "seriesId": null,
+      "stageId": 94732,
+      "formatId": null,
+      "sortOrder": 28,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485758,
+      "liveBetting": false
+    },
+    {
+      "id": "2rgictm7n9siqoam8e13kf1n8",
+      "rbId": null,
+      "matchName": "ESM Kolea vs JSM Tiaret",
+      "homeTeam": {
+        "id": "3bh0usjz4ixnijr6jd4f8yrpx",
+        "name": "ESM Kolea",
+        "slug": "esm-kolea"
+      },
+      "awayTeam": {
+        "id": "bqum03bd6yiajzxovtjdzio69",
+        "name": "JSM Tiaret",
+        "slug": "jsm-tiaret"
+      },
+      "matchSlug": "esm-kolea-vs-jsm-tiaret",
+      "seriesId": null,
+      "stageId": 94732,
+      "formatId": null,
+      "sortOrder": 29,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485749,
+      "liveBetting": false
+    },
+    {
+      "id": "2r0zmg0rkmuagfr2batdi5ct0",
+      "rbId": null,
+      "matchName": "IRBSBM vs Kouba",
+      "homeTeam": {
+        "id": "1k0vq1es77s4mspo83z1m1wr8",
+        "name": "IRBSBM",
+        "slug": "irbsbm"
+      },
+      "awayTeam": {
+        "id": "nuso1ny6lzgzcdc3lcpodf2m",
+        "name": "Kouba",
+        "slug": "kouba"
+      },
+      "matchSlug": "irbsbm-vs-kouba",
+      "seriesId": null,
+      "stageId": 94732,
+      "formatId": null,
+      "sortOrder": 30,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485828,
+      "liveBetting": false
+    },
+    {
+      "id": "2rvy5lto19ah5zrqemnxqk5ck",
+      "rbId": null,
+      "matchName": "Mascara vs JRBT",
+      "homeTeam": {
+        "id": "7x8gy9mrhr7r7ufm3lq574n68",
+        "name": "Mascara",
+        "slug": "mascara"
+      },
+      "awayTeam": {
+        "id": "bxsf9lv71z7pcxno2edypdzis",
+        "name": "JRBT",
+        "slug": "jrbt"
+      },
+      "matchSlug": "mascara-vs-jrbt",
+      "seriesId": null,
+      "stageId": 94732,
+      "formatId": null,
+      "sortOrder": 31,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485765,
+      "liveBetting": false
+    },
+    {
+      "id": "2r8poh1enq2cpj9kjmz673zmc",
+      "rbId": null,
+      "matchName": "Mostaganem vs RC Arba",
+      "homeTeam": {
+        "id": "14nfjsmolgicy9t1d1llp6j4h",
+        "name": "Mostaganem",
+        "slug": "mostaganem"
+      },
+      "awayTeam": {
+        "id": "cozbbmeblgtzmja6vv1e39qkl",
+        "name": "RC Arba",
+        "slug": "rc-arba"
+      },
+      "matchSlug": "mostaganem-vs-rc-arba",
+      "seriesId": null,
+      "stageId": 94732,
+      "formatId": null,
+      "sortOrder": 32,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485768,
+      "liveBetting": false
+    },
+    {
+      "id": "2roaf418992h1eiomr1hemuj8",
+      "rbId": null,
+      "matchName": "NA Hussein Dey vs ASM Oran",
+      "homeTeam": {
+        "id": "5hj19xtl2am71d6izl2bml9jc",
+        "name": "NA Hussein Dey",
+        "slug": "na-hussein-dey"
+      },
+      "awayTeam": {
+        "id": "e4v7ucvaljh4ntuyeff38lbub",
+        "name": "ASM Oran",
+        "slug": "asm-oran"
+      },
+      "matchSlug": "na-hussein-dey-vs-asm-oran",
+      "seriesId": null,
+      "stageId": 94732,
+      "formatId": null,
+      "sortOrder": 33,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2s3ldgs3v9lym2hakttzyxkwk",
+      "rbId": null,
+      "matchName": "WA Tlemcen vs WA Mostaganem",
+      "homeTeam": {
+        "id": "4gy2z7c9mcvz7lf5bvolag22n",
+        "name": "WA Tlemcen",
+        "slug": "wa-tlemcen"
+      },
+      "awayTeam": {
+        "id": "atjl7a38azr292fmc0yxvs1jr",
+        "name": "WA Mostaganem",
+        "slug": "wa-mostaganem"
+      },
+      "matchSlug": "wa-tlemcen-vs-wa-mostaganem",
+      "seriesId": null,
+      "stageId": 94732,
+      "formatId": null,
+      "sortOrder": 34,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485800,
+      "liveBetting": false
     },
     {
       "id": "6whhy0m9feqgm28c6zmke2uqc",
@@ -2708,7 +2282,7 @@
       "competitionId": "t2th5fajt23vbdfzhnd6gbbe",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2728,6 +2302,514 @@
       },
       "iddaaCode": 3216003,
       "liveBetting": false
+    },
+    {
+      "id": "6b0878z0g2fz6hsvxn0ll4q38",
+      "rbId": null,
+      "matchName": "Nujeidat Ahmed vs Ironi Karmiel",
+      "homeTeam": {
+        "id": "4kcgvj4iwmazk7lgvlliqfmne",
+        "name": "Nujeidat Ahmed",
+        "slug": "nujeidat-ahmed"
+      },
+      "awayTeam": {
+        "id": "6kjq0i1am8kqmzcdb3mvgc9as",
+        "name": "Ironi Karmiel",
+        "slug": "ironi-karmiel"
+      },
+      "matchSlug": "nujeidat-ahmed-vs-ironi-karmiel",
+      "seriesId": null,
+      "stageId": 96701,
+      "formatId": null,
+      "sortOrder": 74,
+      "mstUtc": 1798196400000,
+      "competitionId": "47ab9wtg48ksd11exck2122js",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "dz2vaifo392i6sbbzztp2jkt0",
+      "rbId": null,
+      "matchName": "H Marmorek vs FC Jerusalem",
+      "homeTeam": {
+        "id": "4b3etmq21os12vnstrvim2jbz",
+        "name": "H Marmorek",
+        "slug": "h-marmorek"
+      },
+      "awayTeam": {
+        "id": "bbja4jh4krbna76110ib92q6s",
+        "name": "FC Jerusalem",
+        "slug": "fc-jerusalem"
+      },
+      "matchSlug": "h-marmorek-vs-fc-jerusalem",
+      "seriesId": null,
+      "stageId": 96702,
+      "formatId": null,
+      "sortOrder": 75,
+      "mstUtc": 1798192800000,
+      "competitionId": "47ab9wtg48ksd11exck2122js",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "dytm1llreqjwk5ad9rjstt0r8",
+      "rbId": null,
+      "matchName": "Holon Yermiy. vs Beit Shemesh",
+      "homeTeam": {
+        "id": "8tziswu2u1cvefc8c84p6w2x",
+        "name": "Holon Yermiy.",
+        "slug": "holon-yermiy"
+      },
+      "awayTeam": {
+        "id": "33xz9bn81o1wm29ixlh5u6vfq",
+        "name": "Beit Shemesh",
+        "slug": "beit-shemesh"
+      },
+      "matchSlug": "holon-yermiy-vs-beit-shemesh",
+      "seriesId": null,
+      "stageId": 96702,
+      "formatId": null,
+      "sortOrder": 76,
+      "mstUtc": 1798195200000,
+      "competitionId": "47ab9wtg48ksd11exck2122js",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "72y8vdqozcgnpv62uu1tvph5g",
+      "rbId": null,
+      "matchName": "Bizertin vs Progres SE",
+      "homeTeam": {
+        "id": "5hmybs0j0a1p9lf1019ff6h06",
+        "name": "Bizertin",
+        "slug": "bizertin"
+      },
+      "awayTeam": {
+        "id": "9h6b0x2q2pon2kcm65pjz73ry",
+        "name": "Progres SE",
+        "slug": "progres-se"
+      },
+      "matchSlug": "bizertin-vs-progres-se",
+      "seriesId": null,
+      "stageId": 95401,
+      "formatId": null,
+      "sortOrder": 7,
+      "mstUtc": 1798203600000,
+      "competitionId": "f4jc2cc5nq7flaoptpi5ua4k4",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3468356,
+      "liveBetting": true
+    },
+    {
+      "id": "73k1zx9e90q23zs278z6mjj84",
+      "rbId": null,
+      "matchName": "Stade Tunisien vs Omrane",
+      "homeTeam": {
+        "id": "404ybbsambuyx0gajvre3kzj6",
+        "name": "Stade Tunisien",
+        "slug": "stade-tunisien"
+      },
+      "awayTeam": {
+        "id": "64yzt1whjqx5l3lhqi6yyhkv",
+        "name": "Omrane",
+        "slug": "omrane"
+      },
+      "matchSlug": "stade-tunisien-vs-omrane",
+      "seriesId": null,
+      "stageId": 95401,
+      "formatId": null,
+      "sortOrder": 8,
+      "mstUtc": 1798203600000,
+      "competitionId": "f4jc2cc5nq7flaoptpi5ua4k4",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3468372,
+      "liveBetting": true
+    },
+    {
+      "id": "macko17948525638159588979",
+      "rbId": null,
+      "matchName": "Şemdinli SF vs Yüksekova BFSK",
+      "homeTeam": {
+        "id": "macko17618946835124350102",
+        "name": "Şemdinli SF",
+        "slug": "%C5%9Femdinli-sf"
+      },
+      "awayTeam": {
+        "id": "macko17425533894573683849",
+        "name": "Yüksekova BFSK",
+        "slug": "y%C3%BCksekova-bfsk"
+      },
+      "matchSlug": "%C5%9Femdinli-sf-vs-y%C3%BCksekova-bfsk",
+      "seriesId": 100000785,
+      "stageId": 100000770,
+      "formatId": null,
+      "sortOrder": 14,
+      "mstUtc": 1798187400000,
+      "competitionId": "macko16413686295837732868",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "macko17954161028276511991",
+      "rbId": null,
+      "matchName": "Karataş Halkgücü vs Aslan GSK",
+      "homeTeam": {
+        "id": "macko1793261658058431345",
+        "name": "Karataş Halkgücü",
+        "slug": "karata%C5%9F-halkg%C3%BCc%C3%BC"
+      },
+      "awayTeam": {
+        "id": "macko17625334141716204042",
+        "name": "Aslan GSK",
+        "slug": "aslan-gsk"
+      },
+      "matchSlug": "karata%C5%9F-halkg%C3%BCc%C3%BC-vs-aslan-gsk",
+      "seriesId": 100000861,
+      "stageId": 100000770,
+      "formatId": null,
+      "sortOrder": 16,
+      "mstUtc": 1798216200000,
+      "competitionId": "macko16413686295837732868",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "macko17906687650669467299",
+      "rbId": null,
+      "matchName": "Anibalspor vs Körfez G.B.",
+      "homeTeam": {
+        "id": "macko17904149857899656988",
+        "name": "Anibalspor",
+        "slug": "anibalspor"
+      },
+      "awayTeam": {
+        "id": "macko17271759113702114101",
+        "name": "Körfez G.B.",
+        "slug": "k%C3%B6rfez-gb"
+      },
+      "matchSlug": "anibalspor-vs-k%C3%B6rfez-gb",
+      "seriesId": 100000745,
+      "stageId": 100000770,
+      "formatId": null,
+      "sortOrder": 11,
+      "mstUtc": 1798215300000,
+      "competitionId": "macko16413686295837732868",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "macko17906687632568123505",
+      "rbId": null,
+      "matchName": "İhsaniyespor vs Yavuzspor",
+      "homeTeam": {
+        "id": "macko17572332498857766437",
+        "name": "İhsaniyespor",
+        "slug": "ihsaniyespor"
+      },
+      "awayTeam": {
+        "id": "macko17904150879598180926",
+        "name": "Yavuzspor",
+        "slug": "yavuzspor"
+      },
+      "matchSlug": "ihsaniyespor-vs-yavuzspor",
+      "seriesId": 100000745,
+      "stageId": 100000770,
+      "formatId": null,
+      "sortOrder": 12,
+      "mstUtc": 1798215300000,
+      "competitionId": "macko16413686295837732868",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "macko17906687644877420614",
+      "rbId": null,
+      "matchName": "Kullar 1975 vs Karatepe GB",
+      "homeTeam": {
+        "id": "cisd6xai3nsm7yj88wdk1zka2",
+        "name": "Kullar 1975",
+        "slug": "kullar-1975"
+      },
+      "awayTeam": {
+        "id": "macko17671072188866850718",
+        "name": "Karatepe GB",
+        "slug": "karatepe-gb"
+      },
+      "matchSlug": "kullar-1975-vs-karatepe-gb",
+      "seriesId": 100000745,
+      "stageId": 100000770,
+      "formatId": null,
+      "sortOrder": 13,
+      "mstUtc": 1798215300000,
+      "competitionId": "macko16413686295837732868",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "3xmue44ywh2r92514glt4k6j8",
+      "rbId": null,
+      "matchName": "AC Douane vs ASC Police",
+      "homeTeam": {
+        "id": "81jie1dd1lcqkckgckgvj9s7o",
+        "name": "AC Douane",
+        "slug": "ac-douane"
+      },
+      "awayTeam": {
+        "id": "bge56obituxmpqlr2yj216jdu",
+        "name": "ASC Police",
+        "slug": "asc-police"
+      },
+      "matchSlug": "ac-douane-vs-asc-police",
+      "seriesId": null,
+      "stageId": 95337,
+      "formatId": null,
+      "sortOrder": 54,
+      "mstUtc": 1798218000000,
+      "competitionId": "bd105ypde78dpxxxmsyc8ggaf",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "3xxwpu93327g7i82689dbuuqc",
+      "rbId": null,
+      "matchName": "Gendrim vs King's",
+      "homeTeam": {
+        "id": "4uoeznnxos5wzk2nujs477ggk",
+        "name": "Gendrim",
+        "slug": "gendrim"
+      },
+      "awayTeam": {
+        "id": "a3f15r0878qzla45ncrif1d7p",
+        "name": "King's",
+        "slug": "kings"
+      },
+      "matchSlug": "gendrim-vs-kings",
+      "seriesId": null,
+      "stageId": 95337,
+      "formatId": null,
+      "sortOrder": 55,
+      "mstUtc": 1798228200000,
+      "competitionId": "bd105ypde78dpxxxmsyc8ggaf",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": "2ic91g843q199e8bh4w2asdn8",
@@ -2752,7 +2834,7 @@
       "competitionId": "2z9rz5s0wn8de1nnrvxzddf2w",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2796,7 +2878,7 @@
       "competitionId": "2z9rz5s0wn8de1nnrvxzddf2w",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2840,7 +2922,7 @@
       "competitionId": "8bm607o4vil0gecmivce2ny1g",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2882,7 +2964,7 @@
       "competitionId": "8bm607o4vil0gecmivce2ny1g",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2924,7 +3006,7 @@
       "competitionId": "8bm607o4vil0gecmivce2ny1g",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -2966,7 +3048,7 @@
       "competitionId": "8bm607o4vil0gecmivce2ny1g",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -3008,7 +3090,7 @@
       "competitionId": "8bm607o4vil0gecmivce2ny1g",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -3050,7 +3132,7 @@
       "competitionId": "1m4sxndpm5lnnc09qn84cu2vo",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -3092,7 +3174,7 @@
       "competitionId": "1m4sxndpm5lnnc09qn84cu2vo",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -3134,7 +3216,7 @@
       "competitionId": "47ab9wtg48ksd11exck2122js",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -3154,29 +3236,29 @@
       }
     },
     {
-      "id": "6b0878z0g2fz6hsvxn0ll4q38",
+      "id": "2byjyf82kpbb1knf6360niiok",
       "rbId": null,
-      "matchName": "Nujeidat Ahmed vs Ironi Karmiel",
+      "matchName": "Gaz Al-Shamal vs Naft",
       "homeTeam": {
-        "id": "4kcgvj4iwmazk7lgvlliqfmne",
-        "name": "Nujeidat Ahmed",
-        "slug": "nujeidat-ahmed"
+        "id": "52pfye27rkif6crnr4zsw6cr8",
+        "name": "Gaz Al-Shamal",
+        "slug": "gaz-al-shamal"
       },
       "awayTeam": {
-        "id": "6kjq0i1am8kqmzcdb3mvgc9as",
-        "name": "Ironi Karmiel",
-        "slug": "ironi-karmiel"
+        "id": "5lat9h2cc55gvpsbpvkc87c32",
+        "name": "Naft",
+        "slug": "naft"
       },
-      "matchSlug": "nujeidat-ahmed-vs-ironi-karmiel",
+      "matchSlug": "gaz-al-shamal-vs-naft",
       "seriesId": null,
-      "stageId": 96701,
+      "stageId": 95899,
       "formatId": null,
-      "sortOrder": 74,
-      "mstUtc": 1798196400000,
-      "competitionId": "47ab9wtg48ksd11exck2122js",
+      "sortOrder": 43,
+      "mstUtc": 1798201800000,
+      "competitionId": "duuc1qczfnawwncru1ly6o66",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -3193,91 +3275,9 @@
       "redCards": {
         "home": 0,
         "away": 0
-      }
-    },
-    {
-      "id": "dz2vaifo392i6sbbzztp2jkt0",
-      "rbId": null,
-      "matchName": "H Marmorek vs FC Jerusalem",
-      "homeTeam": {
-        "id": "4b3etmq21os12vnstrvim2jbz",
-        "name": "H Marmorek",
-        "slug": "h-marmorek"
       },
-      "awayTeam": {
-        "id": "bbja4jh4krbna76110ib92q6s",
-        "name": "FC Jerusalem",
-        "slug": "fc-jerusalem"
-      },
-      "matchSlug": "h-marmorek-vs-fc-jerusalem",
-      "seriesId": null,
-      "stageId": 96702,
-      "formatId": null,
-      "sortOrder": 75,
-      "mstUtc": 1798192800000,
-      "competitionId": "47ab9wtg48ksd11exck2122js",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "dytm1llreqjwk5ad9rjstt0r8",
-      "rbId": null,
-      "matchName": "Holon Yermiy. vs Beit Shemesh",
-      "homeTeam": {
-        "id": "8tziswu2u1cvefc8c84p6w2x",
-        "name": "Holon Yermiy.",
-        "slug": "holon-yermiy"
-      },
-      "awayTeam": {
-        "id": "33xz9bn81o1wm29ixlh5u6vfq",
-        "name": "Beit Shemesh",
-        "slug": "beit-shemesh"
-      },
-      "matchSlug": "holon-yermiy-vs-beit-shemesh",
-      "seriesId": null,
-      "stageId": 96702,
-      "formatId": null,
-      "sortOrder": 76,
-      "mstUtc": 1798195200000,
-      "competitionId": "47ab9wtg48ksd11exck2122js",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
+      "iddaaCode": 3478548,
+      "liveBetting": false
     },
     {
       "id": "5ig5nitq5bqnj830loa4woiz8",
@@ -3302,7 +3302,7 @@
       "competitionId": "255lni1lapp38q1ce7pdkvkdl",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -3344,7 +3344,49 @@
       "competitionId": "255lni1lapp38q1ce7pdkvkdl",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "macko17948525642622982496",
+      "rbId": null,
+      "matchName": "Üzümkıranspor vs Hakkari G.B.",
+      "homeTeam": {
+        "id": "macko17425536529151025723",
+        "name": "Üzümkıranspor",
+        "slug": "%C3%BCz%C3%BCmk%C4%B1ranspor"
+      },
+      "awayTeam": {
+        "id": "macko17618941651783961086",
+        "name": "Hakkari G.B.",
+        "slug": "hakkari-gb"
+      },
+      "matchSlug": "%C3%BCz%C3%BCmk%C4%B1ranspor-vs-hakkari-gb",
+      "seriesId": 100000785,
+      "stageId": 100000770,
+      "formatId": null,
+      "sortOrder": 15,
+      "mstUtc": 1798194600000,
+      "competitionId": "macko16413686295837732868",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -3386,7 +3428,7 @@
       "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -3430,7 +3472,7 @@
       "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -3474,7 +3516,7 @@
       "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -3493,50 +3535,6 @@
         "away": 0
       },
       "iddaaCode": 3407149,
-      "liveBetting": false
-    },
-    {
-      "id": "2uh2avf94xgaejdzq5sloy13o",
-      "rbId": null,
-      "matchName": "Baish vs Safa",
-      "homeTeam": {
-        "id": "5y0oyev1z4c97n50ox5e54cno",
-        "name": "Baish",
-        "slug": "baish"
-      },
-      "awayTeam": {
-        "id": "evzrozq2rvxdjg1k1pk2sncrd",
-        "name": "Safa",
-        "slug": "safa"
-      },
-      "matchSlug": "baish-vs-safa",
-      "seriesId": 29282,
-      "stageId": 93611,
-      "formatId": null,
-      "sortOrder": 83,
-      "mstUtc": 1798215600000,
-      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3407150,
       "liveBetting": false
     },
     {
@@ -3562,7 +3560,7 @@
       "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -3584,29 +3582,29 @@
       "liveBetting": false
     },
     {
-      "id": "macko17948525642622982496",
+      "id": "2uh2avf94xgaejdzq5sloy13o",
       "rbId": null,
-      "matchName": "Üzümkıranspor vs Hakkari G.B.",
+      "matchName": "Baish vs Safa",
       "homeTeam": {
-        "id": "macko17425536529151025723",
-        "name": "Üzümkıranspor",
-        "slug": "%C3%BCz%C3%BCmk%C4%B1ranspor"
+        "id": "5y0oyev1z4c97n50ox5e54cno",
+        "name": "Baish",
+        "slug": "baish"
       },
       "awayTeam": {
-        "id": "macko17618941651783961086",
-        "name": "Hakkari G.B.",
-        "slug": "hakkari-gb"
+        "id": "evzrozq2rvxdjg1k1pk2sncrd",
+        "name": "Safa",
+        "slug": "safa"
       },
-      "matchSlug": "%C3%BCz%C3%BCmk%C4%B1ranspor-vs-hakkari-gb",
-      "seriesId": 100000785,
-      "stageId": 100000770,
+      "matchSlug": "baish-vs-safa",
+      "seriesId": 29282,
+      "stageId": 93611,
       "formatId": null,
-      "sortOrder": 15,
-      "mstUtc": 1798194600000,
-      "competitionId": "macko16413686295837732868",
+      "sortOrder": 83,
+      "mstUtc": 1798215600000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -3623,10 +3621,174 @@
       "redCards": {
         "home": 0,
         "away": 0
-      }
+      },
+      "iddaaCode": 3407150,
+      "liveBetting": false
     }
   ],
   "odds": {
+    "5i8h3gxupz8jy1pjgtz10kn4k": {
+      "Maç Sonucu": [
+        {
+          "secenek": "1",
+          "oran": "6.35"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.05"
+        },
+        {
+          "secenek": "2",
+          "oran": "1.31"
+        },
+        {
+          "secenek": "1",
+          "oran": "6.55"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.25"
+        },
+        {
+          "secenek": "2",
+          "oran": "1.51"
+        }
+      ],
+      "Çifte Şans": [
+        {
+          "secenek": "1-X",
+          "oran": "1.94"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.08"
+        },
+        {
+          "secenek": "1-X",
+          "oran": "2.14"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.28"
+        }
+      ],
+      "1,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "2.09"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.30"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.29"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.50"
+        }
+      ],
+      "Tek/Çift": [
+        {
+          "secenek": "Tek",
+          "oran": "1.65"
+        },
+        {
+          "secenek": "Çift",
+          "oran": "1.56"
+        },
+        {
+          "secenek": "Tek",
+          "oran": "1.85"
+        },
+        {
+          "secenek": "Çift",
+          "oran": "1.76"
+        }
+      ],
+      "Karşılıklı Gol": [
+        {
+          "secenek": "Var",
+          "oran": "2.32"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.23"
+        },
+        {
+          "secenek": "Var",
+          "oran": "2.52"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.43"
+        }
+      ],
+      "Hnd. MS (1:0)": [
+        {
+          "secenek": "+1h",
+          "oran": "2.04"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.73"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.22"
+        },
+        {
+          "secenek": "+1h",
+          "oran": "2.24"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.93"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.42"
+        }
+      ],
+      "Ev Sahibi 0,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.39"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.90"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.59"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.10"
+        }
+      ],
+      "Deplasman 1,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.51"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.71"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.71"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.91"
+        }
+      ]
+    },
     "dbznt4s9qclio9ii191jd2yvo": {
       "Maç Sonucu": [
         {
@@ -5098,168 +5260,6 @@
         {
           "secenek": "Üst",
           "oran": "1.47"
-        }
-      ]
-    },
-    "5i8h3gxupz8jy1pjgtz10kn4k": {
-      "Maç Sonucu": [
-        {
-          "secenek": "1",
-          "oran": "6.35"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.05"
-        },
-        {
-          "secenek": "2",
-          "oran": "1.31"
-        },
-        {
-          "secenek": "1",
-          "oran": "6.55"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.25"
-        },
-        {
-          "secenek": "2",
-          "oran": "1.51"
-        }
-      ],
-      "Çifte Şans": [
-        {
-          "secenek": "1-X",
-          "oran": "1.94"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.08"
-        },
-        {
-          "secenek": "1-X",
-          "oran": "2.14"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.28"
-        }
-      ],
-      "1,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "2.09"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.30"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "2.29"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.50"
-        }
-      ],
-      "Tek/Çift": [
-        {
-          "secenek": "Tek",
-          "oran": "1.65"
-        },
-        {
-          "secenek": "Çift",
-          "oran": "1.56"
-        },
-        {
-          "secenek": "Tek",
-          "oran": "1.85"
-        },
-        {
-          "secenek": "Çift",
-          "oran": "1.76"
-        }
-      ],
-      "Karşılıklı Gol": [
-        {
-          "secenek": "Var",
-          "oran": "2.32"
-        },
-        {
-          "secenek": "Yok",
-          "oran": "1.23"
-        },
-        {
-          "secenek": "Var",
-          "oran": "2.52"
-        },
-        {
-          "secenek": "Yok",
-          "oran": "1.43"
-        }
-      ],
-      "Hnd. MS (1:0)": [
-        {
-          "secenek": "+1h",
-          "oran": "2.04"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.73"
-        },
-        {
-          "secenek": "2",
-          "oran": "2.22"
-        },
-        {
-          "secenek": "+1h",
-          "oran": "2.24"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.93"
-        },
-        {
-          "secenek": "2",
-          "oran": "2.42"
-        }
-      ],
-      "Ev Sahibi 0,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.39"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.90"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.59"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.10"
-        }
-      ],
-      "Deplasman 1,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.51"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.71"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.71"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.91"
         }
       ]
     },
@@ -5620,7 +5620,7 @@
       "competitionId": "3btdfgw79qiz3jmyfudovtbu2",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -5664,7 +5664,7 @@
       "competitionId": "3btdfgw79qiz3jmyfudovtbu2",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -5708,7 +5708,7 @@
       "competitionId": "3btdfgw79qiz3jmyfudovtbu2",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -5752,7 +5752,7 @@
       "competitionId": "1eruend45vd20g9hbrpiggs5u",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -5771,50 +5771,6 @@
         "away": 0
       },
       "iddaaCode": 3478560,
-      "liveBetting": true
-    },
-    {
-      "id": "9zpzqkawezeqm5fg78jxwaa6s",
-      "rbId": null,
-      "matchName": "USM Alger vs MC Alger",
-      "homeTeam": {
-        "id": "8yto6v12sv1yrpg8ad5eaq62c",
-        "name": "USM Alger",
-        "slug": "usm-alger"
-      },
-      "awayTeam": {
-        "id": "3hjibr4pt10o0ifk7tbl7si6i",
-        "name": "MC Alger",
-        "slug": "mc-alger"
-      },
-      "matchSlug": "usm-alger-vs-mc-alger",
-      "seriesId": null,
-      "stageId": 96131,
-      "formatId": null,
-      "sortOrder": 4,
-      "mstUtc": 1798218000000,
-      "competitionId": "57nu0wygurzkp6fuy5hhrtaa2",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3458872,
       "liveBetting": true
     },
     {
@@ -5840,7 +5796,7 @@
       "competitionId": "f39uq10c8xhg5e6rwwcf6lhgc",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -5884,7 +5840,7 @@
       "competitionId": "f39uq10c8xhg5e6rwwcf6lhgc",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -5903,94 +5859,6 @@
         "away": 0
       },
       "iddaaCode": 3407191,
-      "liveBetting": true
-    },
-    {
-      "id": "72y8vdqozcgnpv62uu1tvph5g",
-      "rbId": null,
-      "matchName": "Bizertin vs Progres SE",
-      "homeTeam": {
-        "id": "5hmybs0j0a1p9lf1019ff6h06",
-        "name": "Bizertin",
-        "slug": "bizertin"
-      },
-      "awayTeam": {
-        "id": "9h6b0x2q2pon2kcm65pjz73ry",
-        "name": "Progres SE",
-        "slug": "progres-se"
-      },
-      "matchSlug": "bizertin-vs-progres-se",
-      "seriesId": null,
-      "stageId": 95401,
-      "formatId": null,
-      "sortOrder": 7,
-      "mstUtc": 1798203600000,
-      "competitionId": "f4jc2cc5nq7flaoptpi5ua4k4",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3468356,
-      "liveBetting": true
-    },
-    {
-      "id": "73k1zx9e90q23zs278z6mjj84",
-      "rbId": null,
-      "matchName": "Stade Tunisien vs Omrane",
-      "homeTeam": {
-        "id": "404ybbsambuyx0gajvre3kzj6",
-        "name": "Stade Tunisien",
-        "slug": "stade-tunisien"
-      },
-      "awayTeam": {
-        "id": "64yzt1whjqx5l3lhqi6yyhkv",
-        "name": "Omrane",
-        "slug": "omrane"
-      },
-      "matchSlug": "stade-tunisien-vs-omrane",
-      "seriesId": null,
-      "stageId": 95401,
-      "formatId": null,
-      "sortOrder": 8,
-      "mstUtc": 1798203600000,
-      "competitionId": "f4jc2cc5nq7flaoptpi5ua4k4",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3468372,
       "liveBetting": true
     },
     {
@@ -6016,7 +5884,7 @@
       "competitionId": "82wo38rqeizxlfjjhfjy4rx7u",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -6060,7 +5928,7 @@
       "competitionId": "82wo38rqeizxlfjjhfjy4rx7u",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -6080,216 +5948,6 @@
       },
       "iddaaCode": 3411876,
       "liveBetting": true
-    },
-    {
-      "id": "macko17906687650669467299",
-      "rbId": null,
-      "matchName": "Anibalspor vs Körfez G.B.",
-      "homeTeam": {
-        "id": "macko17904149857899656988",
-        "name": "Anibalspor",
-        "slug": "anibalspor"
-      },
-      "awayTeam": {
-        "id": "macko17271759113702114101",
-        "name": "Körfez G.B.",
-        "slug": "k%C3%B6rfez-gb"
-      },
-      "matchSlug": "anibalspor-vs-k%C3%B6rfez-gb",
-      "seriesId": 100000745,
-      "stageId": 100000770,
-      "formatId": null,
-      "sortOrder": 11,
-      "mstUtc": 1798215300000,
-      "competitionId": "macko16413686295837732868",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "macko17906687632568123505",
-      "rbId": null,
-      "matchName": "İhsaniyespor vs Yavuzspor",
-      "homeTeam": {
-        "id": "macko17572332498857766437",
-        "name": "İhsaniyespor",
-        "slug": "ihsaniyespor"
-      },
-      "awayTeam": {
-        "id": "macko17904150879598180926",
-        "name": "Yavuzspor",
-        "slug": "yavuzspor"
-      },
-      "matchSlug": "ihsaniyespor-vs-yavuzspor",
-      "seriesId": 100000745,
-      "stageId": 100000770,
-      "formatId": null,
-      "sortOrder": 12,
-      "mstUtc": 1798215300000,
-      "competitionId": "macko16413686295837732868",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "macko17906687644877420614",
-      "rbId": null,
-      "matchName": "Kullar 1975 vs Karatepe GB",
-      "homeTeam": {
-        "id": "cisd6xai3nsm7yj88wdk1zka2",
-        "name": "Kullar 1975",
-        "slug": "kullar-1975"
-      },
-      "awayTeam": {
-        "id": "macko17671072188866850718",
-        "name": "Karatepe GB",
-        "slug": "karatepe-gb"
-      },
-      "matchSlug": "kullar-1975-vs-karatepe-gb",
-      "seriesId": 100000745,
-      "stageId": 100000770,
-      "formatId": null,
-      "sortOrder": 13,
-      "mstUtc": 1798215300000,
-      "competitionId": "macko16413686295837732868",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "macko17948525638159588979",
-      "rbId": null,
-      "matchName": "Şemdinli SF vs Yüksekova BFSK",
-      "homeTeam": {
-        "id": "macko17618946835124350102",
-        "name": "Şemdinli SF",
-        "slug": "%C5%9Femdinli-sf"
-      },
-      "awayTeam": {
-        "id": "macko17425533894573683849",
-        "name": "Yüksekova BFSK",
-        "slug": "y%C3%BCksekova-bfsk"
-      },
-      "matchSlug": "%C5%9Femdinli-sf-vs-y%C3%BCksekova-bfsk",
-      "seriesId": 100000785,
-      "stageId": 100000770,
-      "formatId": null,
-      "sortOrder": 14,
-      "mstUtc": 1798187400000,
-      "competitionId": "macko16413686295837732868",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "macko17954161028276511991",
-      "rbId": null,
-      "matchName": "Karataş Halkgücü vs Aslan GSK",
-      "homeTeam": {
-        "id": "macko1793261658058431345",
-        "name": "Karataş Halkgücü",
-        "slug": "karata%C5%9F-halkg%C3%BCc%C3%BC"
-      },
-      "awayTeam": {
-        "id": "macko17625334141716204042",
-        "name": "Aslan GSK",
-        "slug": "aslan-gsk"
-      },
-      "matchSlug": "karata%C5%9F-halkg%C3%BCc%C3%BC-vs-aslan-gsk",
-      "seriesId": 100000861,
-      "stageId": 100000770,
-      "formatId": null,
-      "sortOrder": 16,
-      "mstUtc": 1798216200000,
-      "competitionId": "macko16413686295837732868",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
     },
     {
       "id": "8cft5bqkaqo7cyh5ksozryxp0",
@@ -6314,7 +5972,7 @@
       "competitionId": "cv3tuitw3ho3v0opjjxpn83b9",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -6358,7 +6016,7 @@
       "competitionId": "cv3tuitw3ho3v0opjjxpn83b9",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -6402,7 +6060,7 @@
       "competitionId": "145hkd59i6foieuwr4mwi6wlq",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -6421,662 +6079,6 @@
         "away": 0
       },
       "iddaaCode": 3402753,
-      "liveBetting": false
-    },
-    {
-      "id": "8cgnek60kca3ecqy84htdw8wk",
-      "rbId": null,
-      "matchName": "CA Batna vs Beni Thour",
-      "homeTeam": {
-        "id": "4bsiyrx3wyqmaox8quqbb1x5q",
-        "name": "CA Batna",
-        "slug": "ca-batna"
-      },
-      "awayTeam": {
-        "id": "esqu01v8i2uefxzxrp5q13ug5",
-        "name": "Beni Thour",
-        "slug": "beni-thour"
-      },
-      "matchSlug": "ca-batna-vs-beni-thour",
-      "seriesId": null,
-      "stageId": 94729,
-      "formatId": null,
-      "sortOrder": 20,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485755,
-      "liveBetting": false
-    },
-    {
-      "id": "8cwzl22ot4vs16udvhcv9wnx0",
-      "rbId": null,
-      "matchName": "Chaouia vs Azazga",
-      "homeTeam": {
-        "id": "9crmcq8nl7fdjbqbfp3r3brkw",
-        "name": "Chaouia",
-        "slug": "chaouia"
-      },
-      "awayTeam": {
-        "id": "4ljwkub75q0fllms9epzol0wr",
-        "name": "Azazga",
-        "slug": "azazga"
-      },
-      "matchSlug": "chaouia-vs-azazga",
-      "seriesId": null,
-      "stageId": 94729,
-      "formatId": null,
-      "sortOrder": 21,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485809,
-      "liveBetting": false
-    },
-    {
-      "id": "8d541pz8rlltoqszjpzvjkems",
-      "rbId": null,
-      "matchName": "JS Djijel vs MO Bejaia",
-      "homeTeam": {
-        "id": "a0g89a09po6urln296078xsrf",
-        "name": "JS Djijel",
-        "slug": "js-djijel"
-      },
-      "awayTeam": {
-        "id": "c35c5sqkvk8fw74w9nszafsz3",
-        "name": "MO Bejaia",
-        "slug": "mo-bejaia"
-      },
-      "matchSlug": "js-djijel-vs-mo-bejaia",
-      "seriesId": null,
-      "stageId": 94729,
-      "formatId": null,
-      "sortOrder": 22,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485824,
-      "liveBetting": false
-    },
-    {
-      "id": "8dlc9ydqmtuscvbcm7xpjuwb8",
-      "rbId": null,
-      "matchName": "JSM Skikda vs MO Constantine",
-      "homeTeam": {
-        "id": "4ywcw2tioaj6sk5kze8z053yh",
-        "name": "JSM Skikda",
-        "slug": "jsm-skikda"
-      },
-      "awayTeam": {
-        "id": "du0ra07vqvcyu6mydkxgh1hzs",
-        "name": "MO Constantine",
-        "slug": "mo-constantine"
-      },
-      "matchSlug": "jsm-skikda-vs-mo-constantine",
-      "seriesId": null,
-      "stageId": 94729,
-      "formatId": null,
-      "sortOrder": 23,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485826,
-      "liveBetting": false
-    },
-    {
-      "id": "8c8ar4c56u828tiz57kmggbh0",
-      "rbId": null,
-      "matchName": "Khroub vs NRBBO",
-      "homeTeam": {
-        "id": "az0hyd23kar3hgu8ckk6lvgvp",
-        "name": "Khroub",
-        "slug": "khroub"
-      },
-      "awayTeam": {
-        "id": "bol4qcb1ll7uvl0bb8lq5x8gk",
-        "name": "NRBBO",
-        "slug": "nrbbo"
-      },
-      "matchSlug": "khroub-vs-nrbbo",
-      "seriesId": null,
-      "stageId": 94729,
-      "formatId": null,
-      "sortOrder": 24,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "8dd74pf5xbskk6eiltjurv3f8",
-      "rbId": null,
-      "matchName": "Paradou AC vs NC Magra",
-      "homeTeam": {
-        "id": "9bvywjkxdag5aye9rvzedglat",
-        "name": "Paradou AC",
-        "slug": "paradou-ac"
-      },
-      "awayTeam": {
-        "id": "1fesdg0ui2p6sr4d65vzsc9yk",
-        "name": "NC Magra",
-        "slug": "nc-magra"
-      },
-      "matchSlug": "paradou-ac-vs-nc-magra",
-      "seriesId": null,
-      "stageId": 94729,
-      "formatId": null,
-      "sortOrder": 25,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485770,
-      "liveBetting": false
-    },
-    {
-      "id": "8cotgciwusxpofmi3fw9hg8wk",
-      "rbId": null,
-      "matchName": "Teleghma vs IRB",
-      "homeTeam": {
-        "id": "9s7g2w0oixnmg2am45iapjre2",
-        "name": "Teleghma",
-        "slug": "teleghma"
-      },
-      "awayTeam": {
-        "id": "f3gc7cbkbeww4ue7d2gn8a149",
-        "name": "IRB",
-        "slug": "irb"
-      },
-      "matchSlug": "teleghma-vs-irb",
-      "seriesId": null,
-      "stageId": 94729,
-      "formatId": null,
-      "sortOrder": 26,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485830,
-      "liveBetting": false
-    },
-    {
-      "id": "8dtgkjkyq2haonis5fx3jl72s",
-      "rbId": null,
-      "matchName": "USM Annaba vs MSP Batna",
-      "homeTeam": {
-        "id": "9fkngh6ufh6cukite9hkh6ory",
-        "name": "USM Annaba",
-        "slug": "usm-annaba"
-      },
-      "awayTeam": {
-        "id": "535n6p2iguowliivh06hr9eg3",
-        "name": "MSP Batna",
-        "slug": "msp-batna"
-      },
-      "matchSlug": "usm-annaba-vs-msp-batna",
-      "seriesId": null,
-      "stageId": 94729,
-      "formatId": null,
-      "sortOrder": 27,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485779,
-      "liveBetting": false
-    },
-    {
-      "id": "2qt2t7tgetsd1u7x5o9kk86c4",
-      "rbId": null,
-      "matchName": "Blida vs Bayadh",
-      "homeTeam": {
-        "id": "a88w9dpfzwaroe7qc210bh123",
-        "name": "Blida",
-        "slug": "blida"
-      },
-      "awayTeam": {
-        "id": "dgl9lic4lzyo6pgy0y0r7rb97",
-        "name": "Bayadh",
-        "slug": "bayadh"
-      },
-      "matchSlug": "blida-vs-bayadh",
-      "seriesId": null,
-      "stageId": 94732,
-      "formatId": null,
-      "sortOrder": 28,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485758,
-      "liveBetting": false
-    },
-    {
-      "id": "2rgictm7n9siqoam8e13kf1n8",
-      "rbId": null,
-      "matchName": "ESM Kolea vs JSM Tiaret",
-      "homeTeam": {
-        "id": "3bh0usjz4ixnijr6jd4f8yrpx",
-        "name": "ESM Kolea",
-        "slug": "esm-kolea"
-      },
-      "awayTeam": {
-        "id": "bqum03bd6yiajzxovtjdzio69",
-        "name": "JSM Tiaret",
-        "slug": "jsm-tiaret"
-      },
-      "matchSlug": "esm-kolea-vs-jsm-tiaret",
-      "seriesId": null,
-      "stageId": 94732,
-      "formatId": null,
-      "sortOrder": 29,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485749,
-      "liveBetting": false
-    },
-    {
-      "id": "2r0zmg0rkmuagfr2batdi5ct0",
-      "rbId": null,
-      "matchName": "IRBSBM vs Kouba",
-      "homeTeam": {
-        "id": "1k0vq1es77s4mspo83z1m1wr8",
-        "name": "IRBSBM",
-        "slug": "irbsbm"
-      },
-      "awayTeam": {
-        "id": "nuso1ny6lzgzcdc3lcpodf2m",
-        "name": "Kouba",
-        "slug": "kouba"
-      },
-      "matchSlug": "irbsbm-vs-kouba",
-      "seriesId": null,
-      "stageId": 94732,
-      "formatId": null,
-      "sortOrder": 30,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485828,
-      "liveBetting": false
-    },
-    {
-      "id": "2rvy5lto19ah5zrqemnxqk5ck",
-      "rbId": null,
-      "matchName": "Mascara vs JRBT",
-      "homeTeam": {
-        "id": "7x8gy9mrhr7r7ufm3lq574n68",
-        "name": "Mascara",
-        "slug": "mascara"
-      },
-      "awayTeam": {
-        "id": "bxsf9lv71z7pcxno2edypdzis",
-        "name": "JRBT",
-        "slug": "jrbt"
-      },
-      "matchSlug": "mascara-vs-jrbt",
-      "seriesId": null,
-      "stageId": 94732,
-      "formatId": null,
-      "sortOrder": 31,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485765,
-      "liveBetting": false
-    },
-    {
-      "id": "2r8poh1enq2cpj9kjmz673zmc",
-      "rbId": null,
-      "matchName": "Mostaganem vs RC Arba",
-      "homeTeam": {
-        "id": "14nfjsmolgicy9t1d1llp6j4h",
-        "name": "Mostaganem",
-        "slug": "mostaganem"
-      },
-      "awayTeam": {
-        "id": "cozbbmeblgtzmja6vv1e39qkl",
-        "name": "RC Arba",
-        "slug": "rc-arba"
-      },
-      "matchSlug": "mostaganem-vs-rc-arba",
-      "seriesId": null,
-      "stageId": 94732,
-      "formatId": null,
-      "sortOrder": 32,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485768,
-      "liveBetting": false
-    },
-    {
-      "id": "2roaf418992h1eiomr1hemuj8",
-      "rbId": null,
-      "matchName": "NA Hussein Dey vs ASM Oran",
-      "homeTeam": {
-        "id": "5hj19xtl2am71d6izl2bml9jc",
-        "name": "NA Hussein Dey",
-        "slug": "na-hussein-dey"
-      },
-      "awayTeam": {
-        "id": "e4v7ucvaljh4ntuyeff38lbub",
-        "name": "ASM Oran",
-        "slug": "asm-oran"
-      },
-      "matchSlug": "na-hussein-dey-vs-asm-oran",
-      "seriesId": null,
-      "stageId": 94732,
-      "formatId": null,
-      "sortOrder": 33,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "2s3ldgs3v9lym2hakttzyxkwk",
-      "rbId": null,
-      "matchName": "WA Tlemcen vs WA Mostaganem",
-      "homeTeam": {
-        "id": "4gy2z7c9mcvz7lf5bvolag22n",
-        "name": "WA Tlemcen",
-        "slug": "wa-tlemcen"
-      },
-      "awayTeam": {
-        "id": "atjl7a38azr292fmc0yxvs1jr",
-        "name": "WA Mostaganem",
-        "slug": "wa-mostaganem"
-      },
-      "matchSlug": "wa-tlemcen-vs-wa-mostaganem",
-      "seriesId": null,
-      "stageId": 94732,
-      "formatId": null,
-      "sortOrder": 34,
-      "mstUtc": 1798207200000,
-      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3485800,
       "liveBetting": false
     },
     {
@@ -7102,7 +6104,7 @@
       "competitionId": "aho73e5udydy96iun3tkzdzsi",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7146,7 +6148,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7190,7 +6192,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7234,7 +6236,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7278,7 +6280,7 @@
       "competitionId": "dy8zaksw5e9nwrs1p5ss4o1nu",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7322,7 +6324,7 @@
       "competitionId": "eh23n2rqhcdg7mpo3a7ec78yx",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7364,7 +6366,7 @@
       "competitionId": "eh23n2rqhcdg7mpo3a7ec78yx",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7406,7 +6408,7 @@
       "competitionId": "duuc1qczfnawwncru1ly6o66",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7425,50 +6427,6 @@
         "away": 0
       },
       "iddaaCode": 3478545,
-      "liveBetting": false
-    },
-    {
-      "id": "2byjyf82kpbb1knf6360niiok",
-      "rbId": null,
-      "matchName": "Gaz Al-Shamal vs Naft",
-      "homeTeam": {
-        "id": "52pfye27rkif6crnr4zsw6cr8",
-        "name": "Gaz Al-Shamal",
-        "slug": "gaz-al-shamal"
-      },
-      "awayTeam": {
-        "id": "5lat9h2cc55gvpsbpvkc87c32",
-        "name": "Naft",
-        "slug": "naft"
-      },
-      "matchSlug": "gaz-al-shamal-vs-naft",
-      "seriesId": null,
-      "stageId": 95899,
-      "formatId": null,
-      "sortOrder": 43,
-      "mstUtc": 1798201800000,
-      "competitionId": "duuc1qczfnawwncru1ly6o66",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3478548,
       "liveBetting": false
     },
     {
@@ -7494,7 +6452,7 @@
       "competitionId": "duuc1qczfnawwncru1ly6o66",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7538,7 +6496,7 @@
       "competitionId": "duuc1qczfnawwncru1ly6o66",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7582,7 +6540,7 @@
       "competitionId": "3nwcjuff6go8bs35fsnyq7h79",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7624,7 +6582,7 @@
       "competitionId": "7gkb19b2t5kq70h0xhymop44t",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7668,7 +6626,7 @@
       "competitionId": "7gkb19b2t5kq70h0xhymop44t",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7712,7 +6670,7 @@
       "competitionId": "3c8633feplm71zs185iyado3t",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7754,7 +6712,7 @@
       "competitionId": "3c8633feplm71zs185iyado3t",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7796,7 +6754,7 @@
       "competitionId": "3c8633feplm71zs185iyado3t",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7838,7 +6796,7 @@
       "competitionId": "bt24epydr1s8zc2x5xb0n9noc",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -7882,91 +6840,7 @@
       "competitionId": "b39mogwg0trj2pv5lll63z8dq",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "3xmue44ywh2r92514glt4k6j8",
-      "rbId": null,
-      "matchName": "AC Douane vs ASC Police",
-      "homeTeam": {
-        "id": "81jie1dd1lcqkckgckgvj9s7o",
-        "name": "AC Douane",
-        "slug": "ac-douane"
-      },
-      "awayTeam": {
-        "id": "bge56obituxmpqlr2yj216jdu",
-        "name": "ASC Police",
-        "slug": "asc-police"
-      },
-      "matchSlug": "ac-douane-vs-asc-police",
-      "seriesId": null,
-      "stageId": 95337,
-      "formatId": null,
-      "sortOrder": 54,
-      "mstUtc": 1798218000000,
-      "competitionId": "bd105ypde78dpxxxmsyc8ggaf",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "3xxwpu93327g7i82689dbuuqc",
-      "rbId": null,
-      "matchName": "Gendrim vs King's",
-      "homeTeam": {
-        "id": "4uoeznnxos5wzk2nujs477ggk",
-        "name": "Gendrim",
-        "slug": "gendrim"
-      },
-      "awayTeam": {
-        "id": "a3f15r0878qzla45ncrif1d7p",
-        "name": "King's",
-        "slug": "kings"
-      },
-      "matchSlug": "gendrim-vs-kings",
-      "seriesId": null,
-      "stageId": 95337,
-      "formatId": null,
-      "sortOrder": 55,
-      "mstUtc": 1798228200000,
-      "competitionId": "bd105ypde78dpxxxmsyc8ggaf",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8008,7 +6882,7 @@
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8050,7 +6924,7 @@
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8092,7 +6966,7 @@
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8134,7 +7008,7 @@
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8176,7 +7050,7 @@
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8218,7 +7092,7 @@
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8260,7 +7134,7 @@
       "competitionId": "481owj46t50pkw9k6qz1c4jm6",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8278,6 +7152,706 @@
         "home": 0,
         "away": 0
       }
+    },
+    {
+      "id": "9zpzqkawezeqm5fg78jxwaa6s",
+      "rbId": null,
+      "matchName": "USM Alger vs MC Alger",
+      "homeTeam": {
+        "id": "8yto6v12sv1yrpg8ad5eaq62c",
+        "name": "USM Alger",
+        "slug": "usm-alger"
+      },
+      "awayTeam": {
+        "id": "3hjibr4pt10o0ifk7tbl7si6i",
+        "name": "MC Alger",
+        "slug": "mc-alger"
+      },
+      "matchSlug": "usm-alger-vs-mc-alger",
+      "seriesId": null,
+      "stageId": 96131,
+      "formatId": null,
+      "sortOrder": 4,
+      "mstUtc": 1798218000000,
+      "competitionId": "57nu0wygurzkp6fuy5hhrtaa2",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3458872,
+      "liveBetting": true
+    },
+    {
+      "id": "8cgnek60kca3ecqy84htdw8wk",
+      "rbId": null,
+      "matchName": "CA Batna vs Beni Thour",
+      "homeTeam": {
+        "id": "4bsiyrx3wyqmaox8quqbb1x5q",
+        "name": "CA Batna",
+        "slug": "ca-batna"
+      },
+      "awayTeam": {
+        "id": "esqu01v8i2uefxzxrp5q13ug5",
+        "name": "Beni Thour",
+        "slug": "beni-thour"
+      },
+      "matchSlug": "ca-batna-vs-beni-thour",
+      "seriesId": null,
+      "stageId": 94729,
+      "formatId": null,
+      "sortOrder": 20,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485755,
+      "liveBetting": false
+    },
+    {
+      "id": "8cwzl22ot4vs16udvhcv9wnx0",
+      "rbId": null,
+      "matchName": "Chaouia vs Azazga",
+      "homeTeam": {
+        "id": "9crmcq8nl7fdjbqbfp3r3brkw",
+        "name": "Chaouia",
+        "slug": "chaouia"
+      },
+      "awayTeam": {
+        "id": "4ljwkub75q0fllms9epzol0wr",
+        "name": "Azazga",
+        "slug": "azazga"
+      },
+      "matchSlug": "chaouia-vs-azazga",
+      "seriesId": null,
+      "stageId": 94729,
+      "formatId": null,
+      "sortOrder": 21,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485809,
+      "liveBetting": false
+    },
+    {
+      "id": "8d541pz8rlltoqszjpzvjkems",
+      "rbId": null,
+      "matchName": "JS Djijel vs MO Bejaia",
+      "homeTeam": {
+        "id": "a0g89a09po6urln296078xsrf",
+        "name": "JS Djijel",
+        "slug": "js-djijel"
+      },
+      "awayTeam": {
+        "id": "c35c5sqkvk8fw74w9nszafsz3",
+        "name": "MO Bejaia",
+        "slug": "mo-bejaia"
+      },
+      "matchSlug": "js-djijel-vs-mo-bejaia",
+      "seriesId": null,
+      "stageId": 94729,
+      "formatId": null,
+      "sortOrder": 22,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485824,
+      "liveBetting": false
+    },
+    {
+      "id": "8dlc9ydqmtuscvbcm7xpjuwb8",
+      "rbId": null,
+      "matchName": "JSM Skikda vs MO Constantine",
+      "homeTeam": {
+        "id": "4ywcw2tioaj6sk5kze8z053yh",
+        "name": "JSM Skikda",
+        "slug": "jsm-skikda"
+      },
+      "awayTeam": {
+        "id": "du0ra07vqvcyu6mydkxgh1hzs",
+        "name": "MO Constantine",
+        "slug": "mo-constantine"
+      },
+      "matchSlug": "jsm-skikda-vs-mo-constantine",
+      "seriesId": null,
+      "stageId": 94729,
+      "formatId": null,
+      "sortOrder": 23,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485826,
+      "liveBetting": false
+    },
+    {
+      "id": "8c8ar4c56u828tiz57kmggbh0",
+      "rbId": null,
+      "matchName": "Khroub vs NRBBO",
+      "homeTeam": {
+        "id": "az0hyd23kar3hgu8ckk6lvgvp",
+        "name": "Khroub",
+        "slug": "khroub"
+      },
+      "awayTeam": {
+        "id": "bol4qcb1ll7uvl0bb8lq5x8gk",
+        "name": "NRBBO",
+        "slug": "nrbbo"
+      },
+      "matchSlug": "khroub-vs-nrbbo",
+      "seriesId": null,
+      "stageId": 94729,
+      "formatId": null,
+      "sortOrder": 24,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8dd74pf5xbskk6eiltjurv3f8",
+      "rbId": null,
+      "matchName": "Paradou AC vs NC Magra",
+      "homeTeam": {
+        "id": "9bvywjkxdag5aye9rvzedglat",
+        "name": "Paradou AC",
+        "slug": "paradou-ac"
+      },
+      "awayTeam": {
+        "id": "1fesdg0ui2p6sr4d65vzsc9yk",
+        "name": "NC Magra",
+        "slug": "nc-magra"
+      },
+      "matchSlug": "paradou-ac-vs-nc-magra",
+      "seriesId": null,
+      "stageId": 94729,
+      "formatId": null,
+      "sortOrder": 25,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485770,
+      "liveBetting": false
+    },
+    {
+      "id": "8cotgciwusxpofmi3fw9hg8wk",
+      "rbId": null,
+      "matchName": "Teleghma vs IRB",
+      "homeTeam": {
+        "id": "9s7g2w0oixnmg2am45iapjre2",
+        "name": "Teleghma",
+        "slug": "teleghma"
+      },
+      "awayTeam": {
+        "id": "f3gc7cbkbeww4ue7d2gn8a149",
+        "name": "IRB",
+        "slug": "irb"
+      },
+      "matchSlug": "teleghma-vs-irb",
+      "seriesId": null,
+      "stageId": 94729,
+      "formatId": null,
+      "sortOrder": 26,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485830,
+      "liveBetting": false
+    },
+    {
+      "id": "8dtgkjkyq2haonis5fx3jl72s",
+      "rbId": null,
+      "matchName": "USM Annaba vs MSP Batna",
+      "homeTeam": {
+        "id": "9fkngh6ufh6cukite9hkh6ory",
+        "name": "USM Annaba",
+        "slug": "usm-annaba"
+      },
+      "awayTeam": {
+        "id": "535n6p2iguowliivh06hr9eg3",
+        "name": "MSP Batna",
+        "slug": "msp-batna"
+      },
+      "matchSlug": "usm-annaba-vs-msp-batna",
+      "seriesId": null,
+      "stageId": 94729,
+      "formatId": null,
+      "sortOrder": 27,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485779,
+      "liveBetting": false
+    },
+    {
+      "id": "2qt2t7tgetsd1u7x5o9kk86c4",
+      "rbId": null,
+      "matchName": "Blida vs Bayadh",
+      "homeTeam": {
+        "id": "a88w9dpfzwaroe7qc210bh123",
+        "name": "Blida",
+        "slug": "blida"
+      },
+      "awayTeam": {
+        "id": "dgl9lic4lzyo6pgy0y0r7rb97",
+        "name": "Bayadh",
+        "slug": "bayadh"
+      },
+      "matchSlug": "blida-vs-bayadh",
+      "seriesId": null,
+      "stageId": 94732,
+      "formatId": null,
+      "sortOrder": 28,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485758,
+      "liveBetting": false
+    },
+    {
+      "id": "2rgictm7n9siqoam8e13kf1n8",
+      "rbId": null,
+      "matchName": "ESM Kolea vs JSM Tiaret",
+      "homeTeam": {
+        "id": "3bh0usjz4ixnijr6jd4f8yrpx",
+        "name": "ESM Kolea",
+        "slug": "esm-kolea"
+      },
+      "awayTeam": {
+        "id": "bqum03bd6yiajzxovtjdzio69",
+        "name": "JSM Tiaret",
+        "slug": "jsm-tiaret"
+      },
+      "matchSlug": "esm-kolea-vs-jsm-tiaret",
+      "seriesId": null,
+      "stageId": 94732,
+      "formatId": null,
+      "sortOrder": 29,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485749,
+      "liveBetting": false
+    },
+    {
+      "id": "2r0zmg0rkmuagfr2batdi5ct0",
+      "rbId": null,
+      "matchName": "IRBSBM vs Kouba",
+      "homeTeam": {
+        "id": "1k0vq1es77s4mspo83z1m1wr8",
+        "name": "IRBSBM",
+        "slug": "irbsbm"
+      },
+      "awayTeam": {
+        "id": "nuso1ny6lzgzcdc3lcpodf2m",
+        "name": "Kouba",
+        "slug": "kouba"
+      },
+      "matchSlug": "irbsbm-vs-kouba",
+      "seriesId": null,
+      "stageId": 94732,
+      "formatId": null,
+      "sortOrder": 30,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485828,
+      "liveBetting": false
+    },
+    {
+      "id": "2rvy5lto19ah5zrqemnxqk5ck",
+      "rbId": null,
+      "matchName": "Mascara vs JRBT",
+      "homeTeam": {
+        "id": "7x8gy9mrhr7r7ufm3lq574n68",
+        "name": "Mascara",
+        "slug": "mascara"
+      },
+      "awayTeam": {
+        "id": "bxsf9lv71z7pcxno2edypdzis",
+        "name": "JRBT",
+        "slug": "jrbt"
+      },
+      "matchSlug": "mascara-vs-jrbt",
+      "seriesId": null,
+      "stageId": 94732,
+      "formatId": null,
+      "sortOrder": 31,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485765,
+      "liveBetting": false
+    },
+    {
+      "id": "2r8poh1enq2cpj9kjmz673zmc",
+      "rbId": null,
+      "matchName": "Mostaganem vs RC Arba",
+      "homeTeam": {
+        "id": "14nfjsmolgicy9t1d1llp6j4h",
+        "name": "Mostaganem",
+        "slug": "mostaganem"
+      },
+      "awayTeam": {
+        "id": "cozbbmeblgtzmja6vv1e39qkl",
+        "name": "RC Arba",
+        "slug": "rc-arba"
+      },
+      "matchSlug": "mostaganem-vs-rc-arba",
+      "seriesId": null,
+      "stageId": 94732,
+      "formatId": null,
+      "sortOrder": 32,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485768,
+      "liveBetting": false
+    },
+    {
+      "id": "2roaf418992h1eiomr1hemuj8",
+      "rbId": null,
+      "matchName": "NA Hussein Dey vs ASM Oran",
+      "homeTeam": {
+        "id": "5hj19xtl2am71d6izl2bml9jc",
+        "name": "NA Hussein Dey",
+        "slug": "na-hussein-dey"
+      },
+      "awayTeam": {
+        "id": "e4v7ucvaljh4ntuyeff38lbub",
+        "name": "ASM Oran",
+        "slug": "asm-oran"
+      },
+      "matchSlug": "na-hussein-dey-vs-asm-oran",
+      "seriesId": null,
+      "stageId": 94732,
+      "formatId": null,
+      "sortOrder": 33,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2s3ldgs3v9lym2hakttzyxkwk",
+      "rbId": null,
+      "matchName": "WA Tlemcen vs WA Mostaganem",
+      "homeTeam": {
+        "id": "4gy2z7c9mcvz7lf5bvolag22n",
+        "name": "WA Tlemcen",
+        "slug": "wa-tlemcen"
+      },
+      "awayTeam": {
+        "id": "atjl7a38azr292fmc0yxvs1jr",
+        "name": "WA Mostaganem",
+        "slug": "wa-mostaganem"
+      },
+      "matchSlug": "wa-tlemcen-vs-wa-mostaganem",
+      "seriesId": null,
+      "stageId": 94732,
+      "formatId": null,
+      "sortOrder": 34,
+      "mstUtc": 1798207200000,
+      "competitionId": "9hh6n2f84k31zmlcxyvmc1w2y",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3485800,
+      "liveBetting": false
     },
     {
       "id": "6whhy0m9feqgm28c6zmke2uqc",
@@ -8302,7 +7876,7 @@
       "competitionId": "t2th5fajt23vbdfzhnd6gbbe",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8322,6 +7896,514 @@
       },
       "iddaaCode": 3216003,
       "liveBetting": false
+    },
+    {
+      "id": "6b0878z0g2fz6hsvxn0ll4q38",
+      "rbId": null,
+      "matchName": "Nujeidat Ahmed vs Ironi Karmiel",
+      "homeTeam": {
+        "id": "4kcgvj4iwmazk7lgvlliqfmne",
+        "name": "Nujeidat Ahmed",
+        "slug": "nujeidat-ahmed"
+      },
+      "awayTeam": {
+        "id": "6kjq0i1am8kqmzcdb3mvgc9as",
+        "name": "Ironi Karmiel",
+        "slug": "ironi-karmiel"
+      },
+      "matchSlug": "nujeidat-ahmed-vs-ironi-karmiel",
+      "seriesId": null,
+      "stageId": 96701,
+      "formatId": null,
+      "sortOrder": 74,
+      "mstUtc": 1798196400000,
+      "competitionId": "47ab9wtg48ksd11exck2122js",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "dz2vaifo392i6sbbzztp2jkt0",
+      "rbId": null,
+      "matchName": "H Marmorek vs FC Jerusalem",
+      "homeTeam": {
+        "id": "4b3etmq21os12vnstrvim2jbz",
+        "name": "H Marmorek",
+        "slug": "h-marmorek"
+      },
+      "awayTeam": {
+        "id": "bbja4jh4krbna76110ib92q6s",
+        "name": "FC Jerusalem",
+        "slug": "fc-jerusalem"
+      },
+      "matchSlug": "h-marmorek-vs-fc-jerusalem",
+      "seriesId": null,
+      "stageId": 96702,
+      "formatId": null,
+      "sortOrder": 75,
+      "mstUtc": 1798192800000,
+      "competitionId": "47ab9wtg48ksd11exck2122js",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "dytm1llreqjwk5ad9rjstt0r8",
+      "rbId": null,
+      "matchName": "Holon Yermiy. vs Beit Shemesh",
+      "homeTeam": {
+        "id": "8tziswu2u1cvefc8c84p6w2x",
+        "name": "Holon Yermiy.",
+        "slug": "holon-yermiy"
+      },
+      "awayTeam": {
+        "id": "33xz9bn81o1wm29ixlh5u6vfq",
+        "name": "Beit Shemesh",
+        "slug": "beit-shemesh"
+      },
+      "matchSlug": "holon-yermiy-vs-beit-shemesh",
+      "seriesId": null,
+      "stageId": 96702,
+      "formatId": null,
+      "sortOrder": 76,
+      "mstUtc": 1798195200000,
+      "competitionId": "47ab9wtg48ksd11exck2122js",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "72y8vdqozcgnpv62uu1tvph5g",
+      "rbId": null,
+      "matchName": "Bizertin vs Progres SE",
+      "homeTeam": {
+        "id": "5hmybs0j0a1p9lf1019ff6h06",
+        "name": "Bizertin",
+        "slug": "bizertin"
+      },
+      "awayTeam": {
+        "id": "9h6b0x2q2pon2kcm65pjz73ry",
+        "name": "Progres SE",
+        "slug": "progres-se"
+      },
+      "matchSlug": "bizertin-vs-progres-se",
+      "seriesId": null,
+      "stageId": 95401,
+      "formatId": null,
+      "sortOrder": 7,
+      "mstUtc": 1798203600000,
+      "competitionId": "f4jc2cc5nq7flaoptpi5ua4k4",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3468356,
+      "liveBetting": true
+    },
+    {
+      "id": "73k1zx9e90q23zs278z6mjj84",
+      "rbId": null,
+      "matchName": "Stade Tunisien vs Omrane",
+      "homeTeam": {
+        "id": "404ybbsambuyx0gajvre3kzj6",
+        "name": "Stade Tunisien",
+        "slug": "stade-tunisien"
+      },
+      "awayTeam": {
+        "id": "64yzt1whjqx5l3lhqi6yyhkv",
+        "name": "Omrane",
+        "slug": "omrane"
+      },
+      "matchSlug": "stade-tunisien-vs-omrane",
+      "seriesId": null,
+      "stageId": 95401,
+      "formatId": null,
+      "sortOrder": 8,
+      "mstUtc": 1798203600000,
+      "competitionId": "f4jc2cc5nq7flaoptpi5ua4k4",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3468372,
+      "liveBetting": true
+    },
+    {
+      "id": "macko17948525638159588979",
+      "rbId": null,
+      "matchName": "Şemdinli SF vs Yüksekova BFSK",
+      "homeTeam": {
+        "id": "macko17618946835124350102",
+        "name": "Şemdinli SF",
+        "slug": "%C5%9Femdinli-sf"
+      },
+      "awayTeam": {
+        "id": "macko17425533894573683849",
+        "name": "Yüksekova BFSK",
+        "slug": "y%C3%BCksekova-bfsk"
+      },
+      "matchSlug": "%C5%9Femdinli-sf-vs-y%C3%BCksekova-bfsk",
+      "seriesId": 100000785,
+      "stageId": 100000770,
+      "formatId": null,
+      "sortOrder": 14,
+      "mstUtc": 1798187400000,
+      "competitionId": "macko16413686295837732868",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "macko17954161028276511991",
+      "rbId": null,
+      "matchName": "Karataş Halkgücü vs Aslan GSK",
+      "homeTeam": {
+        "id": "macko1793261658058431345",
+        "name": "Karataş Halkgücü",
+        "slug": "karata%C5%9F-halkg%C3%BCc%C3%BC"
+      },
+      "awayTeam": {
+        "id": "macko17625334141716204042",
+        "name": "Aslan GSK",
+        "slug": "aslan-gsk"
+      },
+      "matchSlug": "karata%C5%9F-halkg%C3%BCc%C3%BC-vs-aslan-gsk",
+      "seriesId": 100000861,
+      "stageId": 100000770,
+      "formatId": null,
+      "sortOrder": 16,
+      "mstUtc": 1798216200000,
+      "competitionId": "macko16413686295837732868",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "macko17906687650669467299",
+      "rbId": null,
+      "matchName": "Anibalspor vs Körfez G.B.",
+      "homeTeam": {
+        "id": "macko17904149857899656988",
+        "name": "Anibalspor",
+        "slug": "anibalspor"
+      },
+      "awayTeam": {
+        "id": "macko17271759113702114101",
+        "name": "Körfez G.B.",
+        "slug": "k%C3%B6rfez-gb"
+      },
+      "matchSlug": "anibalspor-vs-k%C3%B6rfez-gb",
+      "seriesId": 100000745,
+      "stageId": 100000770,
+      "formatId": null,
+      "sortOrder": 11,
+      "mstUtc": 1798215300000,
+      "competitionId": "macko16413686295837732868",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "macko17906687632568123505",
+      "rbId": null,
+      "matchName": "İhsaniyespor vs Yavuzspor",
+      "homeTeam": {
+        "id": "macko17572332498857766437",
+        "name": "İhsaniyespor",
+        "slug": "ihsaniyespor"
+      },
+      "awayTeam": {
+        "id": "macko17904150879598180926",
+        "name": "Yavuzspor",
+        "slug": "yavuzspor"
+      },
+      "matchSlug": "ihsaniyespor-vs-yavuzspor",
+      "seriesId": 100000745,
+      "stageId": 100000770,
+      "formatId": null,
+      "sortOrder": 12,
+      "mstUtc": 1798215300000,
+      "competitionId": "macko16413686295837732868",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "macko17906687644877420614",
+      "rbId": null,
+      "matchName": "Kullar 1975 vs Karatepe GB",
+      "homeTeam": {
+        "id": "cisd6xai3nsm7yj88wdk1zka2",
+        "name": "Kullar 1975",
+        "slug": "kullar-1975"
+      },
+      "awayTeam": {
+        "id": "macko17671072188866850718",
+        "name": "Karatepe GB",
+        "slug": "karatepe-gb"
+      },
+      "matchSlug": "kullar-1975-vs-karatepe-gb",
+      "seriesId": 100000745,
+      "stageId": 100000770,
+      "formatId": null,
+      "sortOrder": 13,
+      "mstUtc": 1798215300000,
+      "competitionId": "macko16413686295837732868",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "3xmue44ywh2r92514glt4k6j8",
+      "rbId": null,
+      "matchName": "AC Douane vs ASC Police",
+      "homeTeam": {
+        "id": "81jie1dd1lcqkckgckgvj9s7o",
+        "name": "AC Douane",
+        "slug": "ac-douane"
+      },
+      "awayTeam": {
+        "id": "bge56obituxmpqlr2yj216jdu",
+        "name": "ASC Police",
+        "slug": "asc-police"
+      },
+      "matchSlug": "ac-douane-vs-asc-police",
+      "seriesId": null,
+      "stageId": 95337,
+      "formatId": null,
+      "sortOrder": 54,
+      "mstUtc": 1798218000000,
+      "competitionId": "bd105ypde78dpxxxmsyc8ggaf",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "3xxwpu93327g7i82689dbuuqc",
+      "rbId": null,
+      "matchName": "Gendrim vs King's",
+      "homeTeam": {
+        "id": "4uoeznnxos5wzk2nujs477ggk",
+        "name": "Gendrim",
+        "slug": "gendrim"
+      },
+      "awayTeam": {
+        "id": "a3f15r0878qzla45ncrif1d7p",
+        "name": "King's",
+        "slug": "kings"
+      },
+      "matchSlug": "gendrim-vs-kings",
+      "seriesId": null,
+      "stageId": 95337,
+      "formatId": null,
+      "sortOrder": 55,
+      "mstUtc": 1798228200000,
+      "competitionId": "bd105ypde78dpxxxmsyc8ggaf",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
     },
     {
       "id": "2ic91g843q199e8bh4w2asdn8",
@@ -8346,7 +8428,7 @@
       "competitionId": "2z9rz5s0wn8de1nnrvxzddf2w",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8390,7 +8472,7 @@
       "competitionId": "2z9rz5s0wn8de1nnrvxzddf2w",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8434,7 +8516,7 @@
       "competitionId": "8bm607o4vil0gecmivce2ny1g",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8476,7 +8558,7 @@
       "competitionId": "8bm607o4vil0gecmivce2ny1g",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8518,7 +8600,7 @@
       "competitionId": "8bm607o4vil0gecmivce2ny1g",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8560,7 +8642,7 @@
       "competitionId": "8bm607o4vil0gecmivce2ny1g",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8602,7 +8684,7 @@
       "competitionId": "8bm607o4vil0gecmivce2ny1g",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8644,7 +8726,7 @@
       "competitionId": "1m4sxndpm5lnnc09qn84cu2vo",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8686,7 +8768,7 @@
       "competitionId": "1m4sxndpm5lnnc09qn84cu2vo",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8728,7 +8810,7 @@
       "competitionId": "47ab9wtg48ksd11exck2122js",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8748,29 +8830,29 @@
       }
     },
     {
-      "id": "6b0878z0g2fz6hsvxn0ll4q38",
+      "id": "2byjyf82kpbb1knf6360niiok",
       "rbId": null,
-      "matchName": "Nujeidat Ahmed vs Ironi Karmiel",
+      "matchName": "Gaz Al-Shamal vs Naft",
       "homeTeam": {
-        "id": "4kcgvj4iwmazk7lgvlliqfmne",
-        "name": "Nujeidat Ahmed",
-        "slug": "nujeidat-ahmed"
+        "id": "52pfye27rkif6crnr4zsw6cr8",
+        "name": "Gaz Al-Shamal",
+        "slug": "gaz-al-shamal"
       },
       "awayTeam": {
-        "id": "6kjq0i1am8kqmzcdb3mvgc9as",
-        "name": "Ironi Karmiel",
-        "slug": "ironi-karmiel"
+        "id": "5lat9h2cc55gvpsbpvkc87c32",
+        "name": "Naft",
+        "slug": "naft"
       },
-      "matchSlug": "nujeidat-ahmed-vs-ironi-karmiel",
+      "matchSlug": "gaz-al-shamal-vs-naft",
       "seriesId": null,
-      "stageId": 96701,
+      "stageId": 95899,
       "formatId": null,
-      "sortOrder": 74,
-      "mstUtc": 1798196400000,
-      "competitionId": "47ab9wtg48ksd11exck2122js",
+      "sortOrder": 43,
+      "mstUtc": 1798201800000,
+      "competitionId": "duuc1qczfnawwncru1ly6o66",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8787,91 +8869,9 @@
       "redCards": {
         "home": 0,
         "away": 0
-      }
-    },
-    {
-      "id": "dz2vaifo392i6sbbzztp2jkt0",
-      "rbId": null,
-      "matchName": "H Marmorek vs FC Jerusalem",
-      "homeTeam": {
-        "id": "4b3etmq21os12vnstrvim2jbz",
-        "name": "H Marmorek",
-        "slug": "h-marmorek"
       },
-      "awayTeam": {
-        "id": "bbja4jh4krbna76110ib92q6s",
-        "name": "FC Jerusalem",
-        "slug": "fc-jerusalem"
-      },
-      "matchSlug": "h-marmorek-vs-fc-jerusalem",
-      "seriesId": null,
-      "stageId": 96702,
-      "formatId": null,
-      "sortOrder": 75,
-      "mstUtc": 1798192800000,
-      "competitionId": "47ab9wtg48ksd11exck2122js",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": "dytm1llreqjwk5ad9rjstt0r8",
-      "rbId": null,
-      "matchName": "Holon Yermiy. vs Beit Shemesh",
-      "homeTeam": {
-        "id": "8tziswu2u1cvefc8c84p6w2x",
-        "name": "Holon Yermiy.",
-        "slug": "holon-yermiy"
-      },
-      "awayTeam": {
-        "id": "33xz9bn81o1wm29ixlh5u6vfq",
-        "name": "Beit Shemesh",
-        "slug": "beit-shemesh"
-      },
-      "matchSlug": "holon-yermiy-vs-beit-shemesh",
-      "seriesId": null,
-      "stageId": 96702,
-      "formatId": null,
-      "sortOrder": 76,
-      "mstUtc": 1798195200000,
-      "competitionId": "47ab9wtg48ksd11exck2122js",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      }
+      "iddaaCode": 3478548,
+      "liveBetting": false
     },
     {
       "id": "5ig5nitq5bqnj830loa4woiz8",
@@ -8896,7 +8896,7 @@
       "competitionId": "255lni1lapp38q1ce7pdkvkdl",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8938,7 +8938,49 @@
       "competitionId": "255lni1lapp38q1ce7pdkvkdl",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "macko17948525642622982496",
+      "rbId": null,
+      "matchName": "Üzümkıranspor vs Hakkari G.B.",
+      "homeTeam": {
+        "id": "macko17425536529151025723",
+        "name": "Üzümkıranspor",
+        "slug": "%C3%BCz%C3%BCmk%C4%B1ranspor"
+      },
+      "awayTeam": {
+        "id": "macko17618941651783961086",
+        "name": "Hakkari G.B.",
+        "slug": "hakkari-gb"
+      },
+      "matchSlug": "%C3%BCz%C3%BCmk%C4%B1ranspor-vs-hakkari-gb",
+      "seriesId": 100000785,
+      "stageId": 100000770,
+      "formatId": null,
+      "sortOrder": 15,
+      "mstUtc": 1798194600000,
+      "competitionId": "macko16413686295837732868",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -8980,7 +9022,7 @@
       "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9024,7 +9066,7 @@
       "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9068,7 +9110,7 @@
       "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9087,50 +9129,6 @@
         "away": 0
       },
       "iddaaCode": 3407149,
-      "liveBetting": false
-    },
-    {
-      "id": "2uh2avf94xgaejdzq5sloy13o",
-      "rbId": null,
-      "matchName": "Baish vs Safa",
-      "homeTeam": {
-        "id": "5y0oyev1z4c97n50ox5e54cno",
-        "name": "Baish",
-        "slug": "baish"
-      },
-      "awayTeam": {
-        "id": "evzrozq2rvxdjg1k1pk2sncrd",
-        "name": "Safa",
-        "slug": "safa"
-      },
-      "matchSlug": "baish-vs-safa",
-      "seriesId": 29282,
-      "stageId": 93611,
-      "formatId": null,
-      "sortOrder": 83,
-      "mstUtc": 1798215600000,
-      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
-      "periodId": 16,
-      "periodStart": null,
-      "lastUpdated": 1798133904000,
-      "status": "timestamp",
-      "state": "pre",
-      "substate": "none",
-      "score": {
-        "home": "",
-        "away": "",
-        "ht": null,
-        "agg": null,
-        "pen": null
-      },
-      "statusBoxContent": null,
-      "winner": null,
-      "advancingTeam": null,
-      "redCards": {
-        "home": 0,
-        "away": 0
-      },
-      "iddaaCode": 3407150,
       "liveBetting": false
     },
     {
@@ -9156,7 +9154,7 @@
       "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9178,29 +9176,29 @@
       "liveBetting": false
     },
     {
-      "id": "macko17948525642622982496",
+      "id": "2uh2avf94xgaejdzq5sloy13o",
       "rbId": null,
-      "matchName": "Üzümkıranspor vs Hakkari G.B.",
+      "matchName": "Baish vs Safa",
       "homeTeam": {
-        "id": "macko17425536529151025723",
-        "name": "Üzümkıranspor",
-        "slug": "%C3%BCz%C3%BCmk%C4%B1ranspor"
+        "id": "5y0oyev1z4c97n50ox5e54cno",
+        "name": "Baish",
+        "slug": "baish"
       },
       "awayTeam": {
-        "id": "macko17618941651783961086",
-        "name": "Hakkari G.B.",
-        "slug": "hakkari-gb"
+        "id": "evzrozq2rvxdjg1k1pk2sncrd",
+        "name": "Safa",
+        "slug": "safa"
       },
-      "matchSlug": "%C3%BCz%C3%BCmk%C4%B1ranspor-vs-hakkari-gb",
-      "seriesId": 100000785,
-      "stageId": 100000770,
+      "matchSlug": "baish-vs-safa",
+      "seriesId": 29282,
+      "stageId": 93611,
       "formatId": null,
-      "sortOrder": 15,
-      "mstUtc": 1798194600000,
-      "competitionId": "macko16413686295837732868",
+      "sortOrder": 83,
+      "mstUtc": 1798215600000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
       "periodId": 16,
       "periodStart": null,
-      "lastUpdated": 1798133904000,
+      "lastUpdated": 1798152238000,
       "status": "timestamp",
       "state": "pre",
       "substate": "none",
@@ -9217,10 +9215,174 @@
       "redCards": {
         "home": 0,
         "away": 0
-      }
+      },
+      "iddaaCode": 3407150,
+      "liveBetting": false
     }
   ],
   "mackolikOdds": {
+    "5i8h3gxupz8jy1pjgtz10kn4k": {
+      "Maç Sonucu": [
+        {
+          "secenek": "1",
+          "oran": "6.35"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.05"
+        },
+        {
+          "secenek": "2",
+          "oran": "1.31"
+        },
+        {
+          "secenek": "1",
+          "oran": "6.55"
+        },
+        {
+          "secenek": "X",
+          "oran": "3.25"
+        },
+        {
+          "secenek": "2",
+          "oran": "1.51"
+        }
+      ],
+      "Çifte Şans": [
+        {
+          "secenek": "1-X",
+          "oran": "1.94"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.08"
+        },
+        {
+          "secenek": "1-X",
+          "oran": "2.14"
+        },
+        {
+          "secenek": "1-2",
+          "oran": "1.28"
+        }
+      ],
+      "1,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "2.09"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.30"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "2.29"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.50"
+        }
+      ],
+      "Tek/Çift": [
+        {
+          "secenek": "Tek",
+          "oran": "1.65"
+        },
+        {
+          "secenek": "Çift",
+          "oran": "1.56"
+        },
+        {
+          "secenek": "Tek",
+          "oran": "1.85"
+        },
+        {
+          "secenek": "Çift",
+          "oran": "1.76"
+        }
+      ],
+      "Karşılıklı Gol": [
+        {
+          "secenek": "Var",
+          "oran": "2.32"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.23"
+        },
+        {
+          "secenek": "Var",
+          "oran": "2.52"
+        },
+        {
+          "secenek": "Yok",
+          "oran": "1.43"
+        }
+      ],
+      "Hnd. MS (1:0)": [
+        {
+          "secenek": "+1h",
+          "oran": "2.04"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.73"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.22"
+        },
+        {
+          "secenek": "+1h",
+          "oran": "2.24"
+        },
+        {
+          "secenek": "X",
+          "oran": "2.93"
+        },
+        {
+          "secenek": "2",
+          "oran": "2.42"
+        }
+      ],
+      "Ev Sahibi 0,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.39"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.90"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.59"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "2.10"
+        }
+      ],
+      "Deplasman 1,5 Alt/Üst": [
+        {
+          "secenek": "Alt",
+          "oran": "1.51"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.71"
+        },
+        {
+          "secenek": "Alt",
+          "oran": "1.71"
+        },
+        {
+          "secenek": "Üst",
+          "oran": "1.91"
+        }
+      ]
+    },
     "dbznt4s9qclio9ii191jd2yvo": {
       "Maç Sonucu": [
         {
@@ -10692,168 +10854,6 @@
         {
           "secenek": "Üst",
           "oran": "1.47"
-        }
-      ]
-    },
-    "5i8h3gxupz8jy1pjgtz10kn4k": {
-      "Maç Sonucu": [
-        {
-          "secenek": "1",
-          "oran": "6.35"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.05"
-        },
-        {
-          "secenek": "2",
-          "oran": "1.31"
-        },
-        {
-          "secenek": "1",
-          "oran": "6.55"
-        },
-        {
-          "secenek": "X",
-          "oran": "3.25"
-        },
-        {
-          "secenek": "2",
-          "oran": "1.51"
-        }
-      ],
-      "Çifte Şans": [
-        {
-          "secenek": "1-X",
-          "oran": "1.94"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.08"
-        },
-        {
-          "secenek": "1-X",
-          "oran": "2.14"
-        },
-        {
-          "secenek": "1-2",
-          "oran": "1.28"
-        }
-      ],
-      "1,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "2.09"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.30"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "2.29"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.50"
-        }
-      ],
-      "Tek/Çift": [
-        {
-          "secenek": "Tek",
-          "oran": "1.65"
-        },
-        {
-          "secenek": "Çift",
-          "oran": "1.56"
-        },
-        {
-          "secenek": "Tek",
-          "oran": "1.85"
-        },
-        {
-          "secenek": "Çift",
-          "oran": "1.76"
-        }
-      ],
-      "Karşılıklı Gol": [
-        {
-          "secenek": "Var",
-          "oran": "2.32"
-        },
-        {
-          "secenek": "Yok",
-          "oran": "1.23"
-        },
-        {
-          "secenek": "Var",
-          "oran": "2.52"
-        },
-        {
-          "secenek": "Yok",
-          "oran": "1.43"
-        }
-      ],
-      "Hnd. MS (1:0)": [
-        {
-          "secenek": "+1h",
-          "oran": "2.04"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.73"
-        },
-        {
-          "secenek": "2",
-          "oran": "2.22"
-        },
-        {
-          "secenek": "+1h",
-          "oran": "2.24"
-        },
-        {
-          "secenek": "X",
-          "oran": "2.93"
-        },
-        {
-          "secenek": "2",
-          "oran": "2.42"
-        }
-      ],
-      "Ev Sahibi 0,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.39"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.90"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.59"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "2.10"
-        }
-      ],
-      "Deplasman 1,5 Alt/Üst": [
-        {
-          "secenek": "Alt",
-          "oran": "1.51"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.71"
-        },
-        {
-          "secenek": "Alt",
-          "oran": "1.71"
-        },
-        {
-          "secenek": "Üst",
-          "oran": "1.91"
         }
       ]
     },
