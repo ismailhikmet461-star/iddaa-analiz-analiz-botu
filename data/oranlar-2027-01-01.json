@@ -1,0 +1,6227 @@
+{
+  "date": "2027-01-01",
+  "source": "Mackolik",
+  "updatedAt": "2026-12-26T18:43:37.670588+03:00",
+  "matches": [
+    {
+      "id": "5o1jbjdl9dgssrir56ilccums",
+      "rbId": null,
+      "matchName": "Leeds United vs Everton",
+      "homeTeam": {
+        "id": "48gk2hpqtsl6p9sx9kjhaydq4",
+        "name": "Leeds United",
+        "slug": "leeds-united"
+      },
+      "awayTeam": {
+        "id": "ehd2iemqmschhj2ec0vayztzz",
+        "name": "Everton",
+        "slug": "everton"
+      },
+      "matchSlug": "leeds-united-vs-everton",
+      "seriesId": null,
+      "stageId": 94794,
+      "formatId": null,
+      "sortOrder": 0,
+      "mstUtc": 1798833600000,
+      "competitionId": "2kwbbcootiqqgmrzs6o5inle5",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8uw20h92h4eu56q86kgejp2xg",
+      "rbId": null,
+      "matchName": "Abha vs Al Fateh",
+      "homeTeam": {
+        "id": "d47tf49ishm9qnfd8zyc8wv0j",
+        "name": "Abha",
+        "slug": "abha"
+      },
+      "awayTeam": {
+        "id": "aekjg4wbxaixtwu4aicmiju92",
+        "name": "Al Fateh",
+        "slug": "al-fateh"
+      },
+      "matchSlug": "abha-vs-al-fateh",
+      "seriesId": null,
+      "stageId": 95033,
+      "formatId": null,
+      "sortOrder": 1,
+      "mstUtc": 1798807800000,
+      "competitionId": "ea0h6cf3bhl698hkxhpulh2zz",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8xgq7h5adqnlac4op03xnl1jo",
+      "rbId": null,
+      "matchName": "Neom vs Al Ahli",
+      "homeTeam": {
+        "id": "3syp26wx3cg4oraxo38b58e22",
+        "name": "Neom",
+        "slug": "neom"
+      },
+      "awayTeam": {
+        "id": "aj1bdyuwq8pdwycaa9kba8uni",
+        "name": "Al Ahli",
+        "slug": "al-ahli"
+      },
+      "matchSlug": "neom-vs-al-ahli",
+      "seriesId": null,
+      "stageId": 95033,
+      "formatId": null,
+      "sortOrder": 2,
+      "mstUtc": 1798812000000,
+      "competitionId": "ea0h6cf3bhl698hkxhpulh2zz",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8wi39sxb1jj02j83yg15zeqs4",
+      "rbId": null,
+      "matchName": "Al Nassr vs Al Hilal",
+      "homeTeam": {
+        "id": "57jcqe38hakh2hfit2zsogsb",
+        "name": "Al Nassr",
+        "slug": "al-nassr"
+      },
+      "awayTeam": {
+        "id": "c9swyor08g9pedxpe3n321svu",
+        "name": "Al Hilal",
+        "slug": "al-hilal"
+      },
+      "matchSlug": "al-nassr-vs-al-hilal",
+      "seriesId": null,
+      "stageId": 95033,
+      "formatId": null,
+      "sortOrder": 3,
+      "mstUtc": 1798821000000,
+      "competitionId": "ea0h6cf3bhl698hkxhpulh2zz",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "31i783uandq4ie7demsn2ygic",
+      "rbId": null,
+      "matchName": "Millwall vs Wolverhampton",
+      "homeTeam": {
+        "id": "40d2qd8lr1tgsvmg5l1fzaf4o",
+        "name": "Millwall",
+        "slug": "millwall"
+      },
+      "awayTeam": {
+        "id": "b9si1jn1lfxfund69e9ogcu2n",
+        "name": "Wolverhampton",
+        "slug": "wolverhampton"
+      },
+      "matchSlug": "millwall-vs-wolverhampton",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 4,
+      "mstUtc": 1798806600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2zw1rmlxnlq0j5qzx6r0tod90",
+      "rbId": null,
+      "matchName": "Birmingham vs Portsmouth",
+      "homeTeam": {
+        "id": "8kreqtde5jdktcib0kg7dknac",
+        "name": "Birmingham",
+        "slug": "birmingham"
+      },
+      "awayTeam": {
+        "id": "80jtkz2echk6yyyb9e2595cxr",
+        "name": "Portsmouth",
+        "slug": "portsmouth"
+      },
+      "matchSlug": "birmingham-vs-portsmouth",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 5,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "307kbjwh2azma6idf68y59mac",
+      "rbId": null,
+      "matchName": "Bristol City vs West Ham",
+      "homeTeam": {
+        "id": "c5485h5qulh4l0k0py5b9xug1",
+        "name": "Bristol City",
+        "slug": "bristol-city"
+      },
+      "awayTeam": {
+        "id": "4txjdaqveermfryvbfrr4taf7",
+        "name": "West Ham",
+        "slug": "west-ham"
+      },
+      "matchSlug": "bristol-city-vs-west-ham",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 6,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "30v5sm75e6usunmw2g2vwm044",
+      "rbId": null,
+      "matchName": "Derby County vs Blackburn",
+      "homeTeam": {
+        "id": "3ptd7zlc5isrongig0wij2id4",
+        "name": "Derby County",
+        "slug": "derby-county"
+      },
+      "awayTeam": {
+        "id": "ep3im6aygoatju4u3ws8v3mog",
+        "name": "Blackburn",
+        "slug": "blackburn"
+      },
+      "matchSlug": "derby-county-vs-blackburn",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 7,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "316lfy5u4okx6kmp7pzkjan10",
+      "rbId": null,
+      "matchName": "Middlesbrough vs Preston",
+      "homeTeam": {
+        "id": "cq0jd5ztepqjjeikk5trb15vr",
+        "name": "Middlesbrough",
+        "slug": "middlesbrough"
+      },
+      "awayTeam": {
+        "id": "5kq4izdz28qjaxoa6ujclwghj",
+        "name": "Preston",
+        "slug": "preston"
+      },
+      "matchSlug": "middlesbrough-vs-preston",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 8,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "31tpvubwq4qhy0cf4m3vzmrys",
+      "rbId": null,
+      "matchName": "Norwich vs Lincoln City",
+      "homeTeam": {
+        "id": "suz80crpy3anixyzccmu6jzp",
+        "name": "Norwich",
+        "slug": "norwich"
+      },
+      "awayTeam": {
+        "id": "b3vbyitzi3nrw9ehj1eoko219",
+        "name": "Lincoln City",
+        "slug": "lincoln-city"
+      },
+      "matchSlug": "norwich-vs-lincoln-city",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 9,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "325att3u8i2zodw5nbnftc9w4",
+      "rbId": null,
+      "matchName": "Southampton vs Cardiff",
+      "homeTeam": {
+        "id": "d5ydtvt96bv7fq04yqm2w2632",
+        "name": "Southampton",
+        "slug": "southampton"
+      },
+      "awayTeam": {
+        "id": "3ash57c0q2tgok6gvzbsta93",
+        "name": "Cardiff",
+        "slug": "cardiff"
+      },
+      "matchSlug": "southampton-vs-cardiff",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 10,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "32gsvypuljhkaazl7k6rtcg7o",
+      "rbId": null,
+      "matchName": "Swansea City vs Charlton",
+      "homeTeam": {
+        "id": "410jti6axb01yhvbc0axsp8li",
+        "name": "Swansea City",
+        "slug": "swansea-city"
+      },
+      "awayTeam": {
+        "id": "2ezfenuwk3y65p8jdbj55xqt0",
+        "name": "Charlton",
+        "slug": "charlton"
+      },
+      "matchSlug": "swansea-city-vs-charlton",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 11,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "32seh470k3uy21zltc4o8ifbo",
+      "rbId": null,
+      "matchName": "Watford vs QPR",
+      "homeTeam": {
+        "id": "4t83rqbdbekinxl5fz2ygsyta",
+        "name": "Watford",
+        "slug": "watford"
+      },
+      "awayTeam": {
+        "id": "72nmbktwvcj3wizfp37yjf0dp",
+        "name": "QPR",
+        "slug": "qpr"
+      },
+      "matchSlug": "watford-vs-qpr",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 12,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "333s3jpqvwemgpxdae5xk1qtw",
+      "rbId": null,
+      "matchName": "West Bromwich vs Stoke City",
+      "homeTeam": {
+        "id": "d1lhefp805y0rcbjqkpu4fq0n",
+        "name": "West Bromwich",
+        "slug": "west-bromwich"
+      },
+      "awayTeam": {
+        "id": "4qioq44vcv619vnyy2rpovk4e",
+        "name": "Stoke City",
+        "slug": "stoke-city"
+      },
+      "matchSlug": "west-bromwich-vs-stoke-city",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 13,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "33f8geg3laqwop8cds3ctot1w",
+      "rbId": null,
+      "matchName": "Wrexham vs Bolton",
+      "homeTeam": {
+        "id": "206vnsjv8ho5kpf88y0u2gaic",
+        "name": "Wrexham",
+        "slug": "wrexham"
+      },
+      "awayTeam": {
+        "id": "69t8imcdaqlgfbds2p58596my",
+        "name": "Bolton",
+        "slug": "bolton"
+      },
+      "matchSlug": "wrexham-vs-bolton",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 14,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "30jkwqqpt4dirasmrjhqo5wyc",
+      "rbId": null,
+      "matchName": "Burnley vs Sheffield Utd",
+      "homeTeam": {
+        "id": "64bxxwu2mv2qqlv0monbkj1om",
+        "name": "Burnley",
+        "slug": "burnley"
+      },
+      "awayTeam": {
+        "id": "bws31egwjda253q9lvykgnivo",
+        "name": "Sheffield Utd",
+        "slug": "sheffield-utd"
+      },
+      "matchSlug": "burnley-vs-sheffield-utd",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 15,
+      "mstUtc": 1798824600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4xn3alxu1p4uzxwbsyuqjum1g",
+      "rbId": null,
+      "matchName": "Auckland vs Adelaide Utd",
+      "homeTeam": {
+        "id": "1csft77zeexrhddgjoxuht7v8",
+        "name": "Auckland",
+        "slug": "auckland"
+      },
+      "awayTeam": {
+        "id": "6lezh5aazy0xca1800e5dqxwl",
+        "name": "Adelaide Utd",
+        "slug": "adelaide-utd"
+      },
+      "matchSlug": "auckland-vs-adelaide-utd",
+      "seriesId": null,
+      "stageId": 94869,
+      "formatId": null,
+      "sortOrder": 16,
+      "mstUtc": 1798776000000,
+      "competitionId": "xwnjb1az11zffwty3m6vn8y6",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4y046scp2d9u8q604ue0183ro",
+      "rbId": null,
+      "matchName": "WS Wanderers vs Macarthur",
+      "homeTeam": {
+        "id": "6h553bwfqkoxayuv80uikkn42",
+        "name": "WS Wanderers",
+        "slug": "ws-wanderers"
+      },
+      "awayTeam": {
+        "id": "7jv344gvcvgqg7oeuc9u554dm",
+        "name": "Macarthur",
+        "slug": "macarthur"
+      },
+      "matchSlug": "ws-wanderers-vs-macarthur",
+      "seriesId": null,
+      "stageId": 94869,
+      "formatId": null,
+      "sortOrder": 17,
+      "mstUtc": 1798790400000,
+      "competitionId": "xwnjb1az11zffwty3m6vn8y6",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2t1prh9605unvintt5w1wyrys",
+      "rbId": null,
+      "matchName": "Barnsley vs Notts County",
+      "homeTeam": {
+        "id": "9db4t34qy4owglhvvgwf5l22i",
+        "name": "Barnsley",
+        "slug": "barnsley"
+      },
+      "awayTeam": {
+        "id": "d3mskb8nk3afyi3tn0gt8kwh8",
+        "name": "Notts County",
+        "slug": "notts-county"
+      },
+      "matchSlug": "barnsley-vs-notts-county",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 18,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2td5twvsrs2uis7jydhu6ojdg",
+      "rbId": null,
+      "matchName": "Blackpool vs Doncaster",
+      "homeTeam": {
+        "id": "f1ni8k09kpdcwmkasi69rl0bz",
+        "name": "Blackpool",
+        "slug": "blackpool"
+      },
+      "awayTeam": {
+        "id": "6dryhu9wer42nt1dxoophpk96",
+        "name": "Doncaster",
+        "slug": "doncaster"
+      },
+      "matchSlug": "blackpool-vs-doncaster",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 19,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2topqmugi014ymu3x2dyxi5n8",
+      "rbId": null,
+      "matchName": "Bromley vs Stevenage",
+      "homeTeam": {
+        "id": "b6fvcpudsv2xhd8jd9ste749x",
+        "name": "Bromley",
+        "slug": "bromley"
+      },
+      "awayTeam": {
+        "id": "6xhqd6it53k2s5n7veo817ga4",
+        "name": "Stevenage",
+        "slug": "stevenage"
+      },
+      "matchSlug": "bromley-vs-stevenage",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 20,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2ublyjk88bu4od2vcwyiqxdsk",
+      "rbId": null,
+      "matchName": "Leyton Orient vs Oxford Utd",
+      "homeTeam": {
+        "id": "2fhm98swvvbztf9cy67juhpas",
+        "name": "Leyton Orient",
+        "slug": "leyton-orient"
+      },
+      "awayTeam": {
+        "id": "ahm0t06rup1bkd9z0mxl2lmph",
+        "name": "Oxford Utd",
+        "slug": "oxford-utd"
+      },
+      "matchSlug": "leyton-orient-vs-oxford-utd",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 21,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2uyvhia7j65mnbzntlqh0nw2c",
+      "rbId": null,
+      "matchName": "Reading vs MK Dons",
+      "homeTeam": {
+        "id": "egm6z8hhksfg8f6a49jigczxh",
+        "name": "Reading",
+        "slug": "reading"
+      },
+      "awayTeam": {
+        "id": "8w89tsles26jm12aoelwvlttt",
+        "name": "MK Dons",
+        "slug": "mk-dons"
+      },
+      "matchSlug": "reading-vs-mk-dons",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 22,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2vaoteqgppacw1f3ju48w2hp0",
+      "rbId": null,
+      "matchName": "S. Wednesday vs Huddersfield",
+      "homeTeam": {
+        "id": "1musyruv2ufjrjnj6gvdbr8kt",
+        "name": "S. Wednesday",
+        "slug": "s-wednesday"
+      },
+      "awayTeam": {
+        "id": "5n5baro467i8s8efkra3nhgux",
+        "name": "Huddersfield",
+        "slug": "huddersfield"
+      },
+      "matchSlug": "s-wednesday-vs-huddersfield",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 23,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2vxphqi83qi6ca121kss2cefo",
+      "rbId": null,
+      "matchName": "Wigan Ath vs Bradford",
+      "homeTeam": {
+        "id": "dmypntcdsl5w8w8pcqs0b8mpj",
+        "name": "Wigan Ath",
+        "slug": "wigan-ath"
+      },
+      "awayTeam": {
+        "id": "2b5k2yusdx2ctd5cdv739p3il",
+        "name": "Bradford",
+        "slug": "bradford"
+      },
+      "matchSlug": "wigan-ath-vs-bradford",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 24,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2sq6kos6l64g0xmez7i72v4es",
+      "rbId": null,
+      "matchName": "Wimbledon vs Peterborough",
+      "homeTeam": {
+        "id": "7sck2yj98lv9ogljofza0c7f9",
+        "name": "Wimbledon",
+        "slug": "wimbledon"
+      },
+      "awayTeam": {
+        "id": "5jjqm8h6qm1w4s5f93uubhdrj",
+        "name": "Peterborough",
+        "slug": "peterborough"
+      },
+      "matchSlug": "wimbledon-vs-peterborough",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 25,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2w9duy31t73sq5i706kzio9w4",
+      "rbId": null,
+      "matchName": "Wycombe vs Leicester City",
+      "homeTeam": {
+        "id": "jv3jh5m5t7qy5t37vwwmnj16",
+        "name": "Wycombe",
+        "slug": "wycombe"
+      },
+      "awayTeam": {
+        "id": "avxknfz4f6ob0rv9dbnxdzde0",
+        "name": "Leicester City",
+        "slug": "leicester-city"
+      },
+      "matchSlug": "wycombe-vs-leicester-city",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 26,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "1vpyv44j8gyvf59o0ckziaxhw",
+      "rbId": null,
+      "matchName": "Briton Ferry vs Haverfordwest",
+      "homeTeam": {
+        "id": "ag11firiim1t1z6de6elpf0cg",
+        "name": "Briton Ferry",
+        "slug": "briton-ferry"
+      },
+      "awayTeam": {
+        "id": "bczfjrx9ttgqygv8g1gjzn8sm",
+        "name": "Haverfordwest",
+        "slug": "haverfordwest"
+      },
+      "matchSlug": "briton-ferry-vs-haverfordwest",
+      "seriesId": null,
+      "stageId": 93885,
+      "formatId": null,
+      "sortOrder": 27,
+      "mstUtc": 1798813800000,
+      "competitionId": "c76z5d6j7dpi1e79tm8fpm39z",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "1wd749i359x7y823jeoau94pg",
+      "rbId": null,
+      "matchName": "Flint Town Utd vs Llandudno",
+      "homeTeam": {
+        "id": "714zkclznujqn70jvf4vvs7v9",
+        "name": "Flint Town Utd",
+        "slug": "flint-town-utd"
+      },
+      "awayTeam": {
+        "id": "9blq0q32hrtvi6xefeafzf9t0",
+        "name": "Llandudno",
+        "slug": "llandudno"
+      },
+      "matchSlug": "flint-town-utd-vs-llandudno",
+      "seriesId": null,
+      "stageId": 93885,
+      "formatId": null,
+      "sortOrder": 28,
+      "mstUtc": 1798813800000,
+      "competitionId": "c76z5d6j7dpi1e79tm8fpm39z",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "1wour0dx500z6hbos43j8y904",
+      "rbId": null,
+      "matchName": "Penybont vs Cambrian",
+      "homeTeam": {
+        "id": "dozumun3c1iyou6uruj9e8ei6",
+        "name": "Penybont",
+        "slug": "penybont"
+      },
+      "awayTeam": {
+        "id": "bx0johlqidd1b26jlgiw36eb1",
+        "name": "Cambrian",
+        "slug": "cambrian"
+      },
+      "matchSlug": "penybont-vs-cambrian",
+      "seriesId": null,
+      "stageId": 93885,
+      "formatId": null,
+      "sortOrder": 29,
+      "mstUtc": 1798813800000,
+      "competitionId": "c76z5d6j7dpi1e79tm8fpm39z",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "1w1ip3ifmmbotqat37fj7x0yc",
+      "rbId": null,
+      "matchName": "Colwyn Bay vs Caernarfon",
+      "homeTeam": {
+        "id": "z2a32gdmtn0s52xesl03zv2c",
+        "name": "Colwyn Bay",
+        "slug": "colwyn-bay"
+      },
+      "awayTeam": {
+        "id": "6f0nv19nuoin8pxfbuxif5hci",
+        "name": "Caernarfon",
+        "slug": "caernarfon"
+      },
+      "matchSlug": "colwyn-bay-vs-caernarfon",
+      "seriesId": null,
+      "stageId": 93885,
+      "formatId": null,
+      "sortOrder": 30,
+      "mstUtc": 1798823700000,
+      "competitionId": "c76z5d6j7dpi1e79tm8fpm39z",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "1kagahtkke2jnleu4300ze2ac",
+      "rbId": null,
+      "matchName": "El Ahly vs Petrojet",
+      "homeTeam": {
+        "id": "1q2hx9pw8c7x88utqunk4e6xl",
+        "name": "El Ahly",
+        "slug": "el-ahly"
+      },
+      "awayTeam": {
+        "id": "bb1dz5zsbd7x9ezu8yrtbzhrj",
+        "name": "Petrojet",
+        "slug": "petrojet"
+      },
+      "matchSlug": "el-ahly-vs-petrojet",
+      "seriesId": null,
+      "stageId": 94036,
+      "formatId": null,
+      "sortOrder": 31,
+      "mstUtc": 1798815600000,
+      "competitionId": "4x4vwsyz29sfgvvy1qt0l7sxm",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "co1fn7t9lmf8foc6rwux9iec4",
+      "rbId": null,
+      "matchName": "Muaither vs Al-Mesaimeer",
+      "homeTeam": {
+        "id": "2lb4ibjglc670jelfj2o0uy89",
+        "name": "Muaither",
+        "slug": "muaither"
+      },
+      "awayTeam": {
+        "id": "akixs0taolinv7as250ykan2m",
+        "name": "Al-Mesaimeer",
+        "slug": "al-mesaimeer"
+      },
+      "matchSlug": "muaither-vs-al-mesaimeer",
+      "seriesId": null,
+      "stageId": 94001,
+      "formatId": null,
+      "sortOrder": 32,
+      "mstUtc": 1798809300000,
+      "competitionId": "87p8k6unrouoedfe29qgnkshd",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "co9j9kz12ght6ijrux29s8glw",
+      "rbId": null,
+      "matchName": "Kharitiyath vs Al Waab",
+      "homeTeam": {
+        "id": "av9qqoh6iuwon6ib6v0bmejlk",
+        "name": "Kharitiyath",
+        "slug": "kharitiyath"
+      },
+      "awayTeam": {
+        "id": "8a9tmxx2mekwknsok0xjfgpyi",
+        "name": "Al Waab",
+        "slug": "al-waab"
+      },
+      "matchSlug": "kharitiyath-vs-al-waab",
+      "seriesId": null,
+      "stageId": 94001,
+      "formatId": null,
+      "sortOrder": 33,
+      "mstUtc": 1798819200000,
+      "competitionId": "87p8k6unrouoedfe29qgnkshd",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2wkeet56swnzs6etkbjac18no",
+      "rbId": null,
+      "matchName": "Accrington vs Shrewsbury",
+      "homeTeam": {
+        "id": "5qwskbjpa17fvmtuu5qijy7cz",
+        "name": "Accrington",
+        "slug": "accrington"
+      },
+      "awayTeam": {
+        "id": "82kapkjwonlv9j1ui0ytv5sii",
+        "name": "Shrewsbury",
+        "slug": "shrewsbury"
+      },
+      "matchSlug": "accrington-vs-shrewsbury",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 34,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2wwfebhg1yye9zxqidw5mrdas",
+      "rbId": null,
+      "matchName": "Colchester vs Rotherham",
+      "homeTeam": {
+        "id": "crpd0wug26fg7skfzmf11x1k2",
+        "name": "Colchester",
+        "slug": "colchester"
+      },
+      "awayTeam": {
+        "id": "6m5s30n9ej0dqfk1hfyrlkhdw",
+        "name": "Rotherham",
+        "slug": "rotherham"
+      },
+      "matchSlug": "colchester-vs-rotherham",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 35,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2x8baa7agqu6671nxue3rpzbo",
+      "rbId": null,
+      "matchName": "Crewe vs Oldham",
+      "homeTeam": {
+        "id": "9ze1c55gavzeg6vw37ca1banb",
+        "name": "Crewe",
+        "slug": "crewe"
+      },
+      "awayTeam": {
+        "id": "5oj03g835apcc9g551do5vm5e",
+        "name": "Oldham",
+        "slug": "oldham"
+      },
+      "matchSlug": "crewe-vs-oldham",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 36,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2xw2gj4sm8qvc919vtiae1o2c",
+      "rbId": null,
+      "matchName": "Grimsby vs Tranmere",
+      "homeTeam": {
+        "id": "6ipyteigr21t78l6fro3ig10j",
+        "name": "Grimsby",
+        "slug": "grimsby"
+      },
+      "awayTeam": {
+        "id": "9j48z9ohucqbzpneoghrgwevs",
+        "name": "Tranmere",
+        "slug": "tranmere"
+      },
+      "matchSlug": "grimsby-vs-tranmere",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 37,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2y7ylureoqsv73738yotj5yqc",
+      "rbId": null,
+      "matchName": "Newport vs Barnet",
+      "homeTeam": {
+        "id": "bewbbriuwh3i7a2zn19e6d0v4",
+        "name": "Newport",
+        "slug": "newport"
+      },
+      "awayTeam": {
+        "id": "azw1s2jssnjcsj170y9j0feqp",
+        "name": "Barnet",
+        "slug": "barnet"
+      },
+      "matchSlug": "newport-vs-barnet",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 38,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2yvxjx2mv80hysuxhpy9vjuvo",
+      "rbId": null,
+      "matchName": "Port Vale vs Fleetwood",
+      "homeTeam": {
+        "id": "ejm092fnt9zoxbpuklzd52ji8",
+        "name": "Port Vale",
+        "slug": "port-vale"
+      },
+      "awayTeam": {
+        "id": "8rfydplrc9ki0sirqi0drcybk",
+        "name": "Fleetwood",
+        "slug": "fleetwood"
+      },
+      "matchSlug": "port-vale-vs-fleetwood",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 39,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2z8hwr68gqbzpws8nbdx61tlg",
+      "rbId": null,
+      "matchName": "Rochdale vs Chesterfield",
+      "homeTeam": {
+        "id": "dqitrs0w52z0p9f4t07z0aqzw",
+        "name": "Rochdale",
+        "slug": "rochdale"
+      },
+      "awayTeam": {
+        "id": "2zyk4fq2f0kh5p366q9y62vny",
+        "name": "Chesterfield",
+        "slug": "chesterfield"
+      },
+      "matchSlug": "rochdale-vs-chesterfield",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 40,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2zkxslqfu9cm2eh96uguagiz8",
+      "rbId": null,
+      "matchName": "Swindon Town vs Crawley Town",
+      "homeTeam": {
+        "id": "9ws3x82yqn7svjq6onvtunpst",
+        "name": "Swindon Town",
+        "slug": "swindon-town"
+      },
+      "awayTeam": {
+        "id": "41pv4kcoqzdkswdzqhll8ellb",
+        "name": "Crawley Town",
+        "slug": "crawley-town"
+      },
+      "matchSlug": "swindon-town-vs-crawley-town",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 41,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2zwwkrhhmuddpr5o4276eo55g",
+      "rbId": null,
+      "matchName": "Walsall vs Cheltenham",
+      "homeTeam": {
+        "id": "1tev1lioyfaxbk2uod5uekzyj",
+        "name": "Walsall",
+        "slug": "walsall"
+      },
+      "awayTeam": {
+        "id": "fvr504m6gaxsfmtx4fwm7iq1",
+        "name": "Cheltenham",
+        "slug": "cheltenham"
+      },
+      "matchSlug": "walsall-vs-cheltenham",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 42,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "308ps4pjw26v5hanueu0mc104",
+      "rbId": null,
+      "matchName": "York City vs Salford City",
+      "homeTeam": {
+        "id": "9y62b5mmv41w75z8jiynbml",
+        "name": "York City",
+        "slug": "york-city"
+      },
+      "awayTeam": {
+        "id": "2dakjegmrc2cxx2hqq5wzegt",
+        "name": "Salford City",
+        "slug": "salford-city"
+      },
+      "matchSlug": "york-city-vs-salford-city",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 43,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "ay38mt6nxzpx87w6474odcydw",
+      "rbId": null,
+      "matchName": "Newc. Jets (K) vs Wellington (K)",
+      "homeTeam": {
+        "id": "10bon9awbwnez94w9dcsfxgk3",
+        "name": "Newc. Jets (K)",
+        "slug": "newc-jets-k"
+      },
+      "awayTeam": {
+        "id": "7213z0g9qz2msv8wbbi1xpzpw",
+        "name": "Wellington (K)",
+        "slug": "wellington-k"
+      },
+      "matchSlug": "newc-jets-k-vs-wellington-k",
+      "seriesId": null,
+      "stageId": 94389,
+      "formatId": null,
+      "sortOrder": 44,
+      "mstUtc": 1798783200000,
+      "competitionId": "9p3nnxhdjahfn8qswpzy8oyc3",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "eks98l1csche9txnwuvba2t5g",
+      "rbId": null,
+      "matchName": "Welders vs Glenavon",
+      "homeTeam": {
+        "id": "7k9f2xpke0pk30ruoqqw1mxpa",
+        "name": "Welders",
+        "slug": "welders"
+      },
+      "awayTeam": {
+        "id": "2tortojaem2ueq04jh2icp7ax",
+        "name": "Glenavon",
+        "slug": "glenavon"
+      },
+      "matchSlug": "welders-vs-glenavon",
+      "seriesId": null,
+      "stageId": 93583,
+      "formatId": null,
+      "sortOrder": 45,
+      "mstUtc": 1798810200000,
+      "competitionId": "53tknno09wqihmwxrqcuwq9sa",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "elsghcs7doeuddxswqahi91jo",
+      "rbId": null,
+      "matchName": "Newington YC vs Armagh City",
+      "homeTeam": {
+        "id": "6qwtgxenez9jvfey9mzxp3bgz",
+        "name": "Newington YC",
+        "slug": "newington-yc"
+      },
+      "awayTeam": {
+        "id": "6qr72zyjyrdk3skasnaihprmh",
+        "name": "Armagh City",
+        "slug": "armagh-city"
+      },
+      "matchSlug": "newington-yc-vs-armagh-city",
+      "seriesId": null,
+      "stageId": 93583,
+      "formatId": null,
+      "sortOrder": 46,
+      "mstUtc": 1798815600000,
+      "competitionId": "53tknno09wqihmwxrqcuwq9sa",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "em4ip5msnr38c6qp4smbyqn84",
+      "rbId": null,
+      "matchName": "Newry City vs Rangers",
+      "homeTeam": {
+        "id": "a061g916oxxmzvjctx6ou8hig",
+        "name": "Newry City",
+        "slug": "newry-city"
+      },
+      "awayTeam": {
+        "id": "bmm8idxk1ayx8ap57umig0qko",
+        "name": "Rangers",
+        "slug": "rangers"
+      },
+      "matchSlug": "newry-city-vs-rangers",
+      "seriesId": null,
+      "stageId": 93583,
+      "formatId": null,
+      "sortOrder": 47,
+      "mstUtc": 1798819200000,
+      "competitionId": "53tknno09wqihmwxrqcuwq9sa",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "el4aou59ysb7efnur6xrky6ms",
+      "rbId": null,
+      "matchName": "Loughgall vs Queen's Univ",
+      "homeTeam": {
+        "id": "3su2sozvkefafh80jhtq6htmt",
+        "name": "Loughgall",
+        "slug": "loughgall"
+      },
+      "awayTeam": {
+        "id": "8ihco7r6i40wbtnrs3vwhydi4",
+        "name": "Queen's Univ",
+        "slug": "queens-univ"
+      },
+      "matchSlug": "loughgall-vs-queens-univ",
+      "seriesId": null,
+      "stageId": 93583,
+      "formatId": null,
+      "sortOrder": 48,
+      "mstUtc": 1798832700000,
+      "competitionId": "53tknno09wqihmwxrqcuwq9sa",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "9ca7b2b2gf310o3z8f78cus5w",
+      "rbId": null,
+      "matchName": "North District vs Eastern",
+      "homeTeam": {
+        "id": "2tzhwe41r0al4l7e9mdtxfckq",
+        "name": "North District",
+        "slug": "north-district"
+      },
+      "awayTeam": {
+        "id": "e2wwo7m9qr5k5y3qulu0bfb89",
+        "name": "Eastern",
+        "slug": "eastern"
+      },
+      "matchSlug": "north-district-vs-eastern",
+      "seriesId": null,
+      "stageId": 94543,
+      "formatId": null,
+      "sortOrder": 49,
+      "mstUtc": 1798786800000,
+      "competitionId": "4rls982p5uzil6x30mhyhv9f3",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2xd8nmnpmzqkqacuclium0hec",
+      "rbId": null,
+      "matchName": "Safa vs Al Batin",
+      "homeTeam": {
+        "id": "evzrozq2rvxdjg1k1pk2sncrd",
+        "name": "Safa",
+        "slug": "safa"
+      },
+      "awayTeam": {
+        "id": "dbhdov3cc47kcr1hjg5qr5qg7",
+        "name": "Al Batin",
+        "slug": "al-batin"
+      },
+      "matchSlug": "safa-vs-al-batin",
+      "seriesId": 29282,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 50,
+      "mstUtc": 1798804800000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2y0r8obmdwk12e4cd62mrqsk4",
+      "rbId": null,
+      "matchName": "Al-Qwarah vs Mudhar",
+      "homeTeam": {
+        "id": "7cchkzg4nfxvxqw6ykq8j9xqs",
+        "name": "Al-Qwarah",
+        "slug": "al-qwarah"
+      },
+      "awayTeam": {
+        "id": "1a5apfqn68y68hw8pmp463c44",
+        "name": "Mudhar",
+        "slug": "mudhar"
+      },
+      "matchSlug": "al-qwarah-vs-mudhar",
+      "seriesId": 29282,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 51,
+      "mstUtc": 1798806300000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2yzbwehzkmaithjs331gxi784",
+      "rbId": null,
+      "matchName": "Al Qotah vs Al Nairyah",
+      "homeTeam": {
+        "id": "cpzi2149rb30r2wtjogiziaui",
+        "name": "Al Qotah",
+        "slug": "al-qotah"
+      },
+      "awayTeam": {
+        "id": "3q3bh4g0d6ou3jyuk4pwjq2ju",
+        "name": "Al Nairyah",
+        "slug": "al-nairyah"
+      },
+      "matchSlug": "al-qotah-vs-al-nairyah",
+      "seriesId": 29282,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 52,
+      "mstUtc": 1798806600000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2ycifh1vq8yrjxgfi2h5bbd3o",
+      "rbId": null,
+      "matchName": "Al-Rayyan vs Al-Ain",
+      "homeTeam": {
+        "id": "2hoifhgpi4otsh79w4cl356ac",
+        "name": "Al-Rayyan",
+        "slug": "al-rayyan"
+      },
+      "awayTeam": {
+        "id": "b3df6ccyzhtz87e1bhncknf77",
+        "name": "Al-Ain",
+        "slug": "al-ain"
+      },
+      "matchSlug": "al-rayyan-vs-al-ain",
+      "seriesId": 29282,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 53,
+      "mstUtc": 1798806600000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2ynyu7ukg9o5tn3mav5dod1qs",
+      "rbId": null,
+      "matchName": "Arar vs Al Sahel",
+      "homeTeam": {
+        "id": "cj406lb8x76g9vynrkiphf33e",
+        "name": "Arar",
+        "slug": "arar"
+      },
+      "awayTeam": {
+        "id": "3wdy2hco5hhx9rs060yqe0rzp",
+        "name": "Al Sahel",
+        "slug": "al-sahel"
+      },
+      "matchSlug": "arar-vs-al-sahel",
+      "seriesId": 29282,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 54,
+      "mstUtc": 1798806600000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2zmjjicsoqls615kt9a9kj1g4",
+      "rbId": null,
+      "matchName": "Afif vs Taraji",
+      "homeTeam": {
+        "id": "1ztgg78xcksxmrhzhozls3jmc",
+        "name": "Afif",
+        "slug": "afif"
+      },
+      "awayTeam": {
+        "id": "a7v8vq8yh86gmbaioh3am92qt",
+        "name": "Taraji",
+        "slug": "taraji"
+      },
+      "matchSlug": "afif-vs-taraji",
+      "seriesId": 29282,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 55,
+      "mstUtc": 1798806900000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2zauoq4xbc1ippub9goq0ewwk",
+      "rbId": null,
+      "matchName": "Al-Qalah vs Baish",
+      "homeTeam": {
+        "id": "5cq6w9oar4u8adnbco0son5cy",
+        "name": "Al-Qalah",
+        "slug": "al-qalah"
+      },
+      "awayTeam": {
+        "id": "5y0oyev1z4c97n50ox5e54cno",
+        "name": "Baish",
+        "slug": "baish"
+      },
+      "matchSlug": "al-qalah-vs-baish",
+      "seriesId": 29282,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 56,
+      "mstUtc": 1798806900000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2zy9kgws209zdsvjrwn0kxdec",
+      "rbId": null,
+      "matchName": "Weg vs Hottain",
+      "homeTeam": {
+        "id": "26ms7ipkd70gmumlcmn9k87za",
+        "name": "Weg",
+        "slug": "weg"
+      },
+      "awayTeam": {
+        "id": "6whbouc8uavc7u52sbytyvgk8",
+        "name": "Hottain",
+        "slug": "hottain"
+      },
+      "matchSlug": "weg-vs-hottain",
+      "seriesId": 29282,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 57,
+      "mstUtc": 1798807800000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2xp2yd2y8gu0ootqny37w3h90",
+      "rbId": null,
+      "matchName": "Al Shoulla vs Al Entesar",
+      "homeTeam": {
+        "id": "b1znvxkqe77rri1jtcx6gogfx",
+        "name": "Al Shoulla",
+        "slug": "al-shoulla"
+      },
+      "awayTeam": {
+        "id": "7vovums6206nfef9uycpr39m2",
+        "name": "Al Entesar",
+        "slug": "al-entesar"
+      },
+      "matchSlug": "al-shoulla-vs-al-entesar",
+      "seriesId": 29283,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 58,
+      "mstUtc": 1798805700000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "xjweiq3h63gunvv25o9wl990",
+      "rbId": null,
+      "matchName": "Gaz Al-Shamal vs Diala",
+      "homeTeam": {
+        "id": "52pfye27rkif6crnr4zsw6cr8",
+        "name": "Gaz Al-Shamal",
+        "slug": "gaz-al-shamal"
+      },
+      "awayTeam": {
+        "id": "c6h628cc7n4t1gwk16ty1z015",
+        "name": "Diala",
+        "slug": "diala"
+      },
+      "matchSlug": "gaz-al-shamal-vs-diala",
+      "seriesId": null,
+      "stageId": 95899,
+      "formatId": null,
+      "sortOrder": 59,
+      "mstUtc": 1798810200000,
+      "competitionId": "duuc1qczfnawwncru1ly6o66",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "a0tlfgqa3vmkhzyp9jex9iqz8",
+      "rbId": null,
+      "matchName": "Doqarah vs Al Ramtha SC",
+      "homeTeam": {
+        "id": "xsc91chsu4o326ebcv1r340k",
+        "name": "Doqarah",
+        "slug": "doqarah"
+      },
+      "awayTeam": {
+        "id": "bqncopa5dh2w3vqvi29rbswk",
+        "name": "Al Ramtha SC",
+        "slug": "al-ramtha-sc"
+      },
+      "matchSlug": "doqarah-vs-al-ramtha-sc",
+      "seriesId": null,
+      "stageId": 92623,
+      "formatId": null,
+      "sortOrder": 60,
+      "mstUtc": 1798808400000,
+      "competitionId": "3nwcjuff6go8bs35fsnyq7h79",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2evshis6ogq195u83iz2fd5w4",
+      "rbId": null,
+      "matchName": "Arambagh vs PWD",
+      "homeTeam": {
+        "id": "5nshksn5t8xpo6wl0d9mgyrbw",
+        "name": "Arambagh",
+        "slug": "arambagh"
+      },
+      "awayTeam": {
+        "id": "34pcvd1bnxk4zmsjue6u24t1w",
+        "name": "PWD",
+        "slug": "pwd"
+      },
+      "matchSlug": "arambagh-vs-pwd",
+      "seriesId": null,
+      "stageId": 94850,
+      "formatId": null,
+      "sortOrder": 61,
+      "mstUtc": 1798792200000,
+      "competitionId": "3c8633feplm71zs185iyado3t",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2e7z74p20hs65d9ztievq1o2c",
+      "rbId": null,
+      "matchName": "B. Police vs Bashundhara",
+      "homeTeam": {
+        "id": "21aub5hueaq9rm8vqdciy13ah",
+        "name": "B. Police",
+        "slug": "b-police"
+      },
+      "awayTeam": {
+        "id": "bir14giec132bul51jn83fz3e",
+        "name": "Bashundhara",
+        "slug": "bashundhara"
+      },
+      "matchSlug": "b-police-vs-bashundhara",
+      "seriesId": null,
+      "stageId": 94850,
+      "formatId": null,
+      "sortOrder": 62,
+      "mstUtc": 1798792200000,
+      "competitionId": "3c8633feplm71zs185iyado3t",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2dw2dr7qlgnspqscpdc77i3o4",
+      "rbId": null,
+      "matchName": "Fakirerpool vs Chattogram",
+      "homeTeam": {
+        "id": "f1qxtpft71brjo5ydrdhqqj1l",
+        "name": "Fakirerpool",
+        "slug": "fakirerpool"
+      },
+      "awayTeam": {
+        "id": "ejnm8tl10gnedhs8o7kckby8k",
+        "name": "Chattogram",
+        "slug": "chattogram"
+      },
+      "matchSlug": "fakirerpool-vs-chattogram",
+      "seriesId": null,
+      "stageId": 94850,
+      "formatId": null,
+      "sortOrder": 63,
+      "mstUtc": 1798792200000,
+      "competitionId": "3c8633feplm71zs185iyado3t",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2ejv0855i1svmiwmsrfqoljis",
+      "rbId": null,
+      "matchName": "Mohammedan vs Brothers U.",
+      "homeTeam": {
+        "id": "hqwldcsg97ti551esbwx1dfe",
+        "name": "Mohammedan",
+        "slug": "mohammedan"
+      },
+      "awayTeam": {
+        "id": "bv6xw2wexhrj3otaytvcr0kgv",
+        "name": "Brothers U.",
+        "slug": "brothers-u"
+      },
+      "matchSlug": "mohammedan-vs-brothers-u",
+      "seriesId": null,
+      "stageId": 94850,
+      "formatId": null,
+      "sortOrder": 64,
+      "mstUtc": 1798792200000,
+      "competitionId": "3c8633feplm71zs185iyado3t",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "41chpx4t0y3bdepulkws7buhg",
+      "rbId": null,
+      "matchName": "Pompiers vs Kaédi",
+      "homeTeam": {
+        "id": "63c7n020cjgzod6pz5it1v66s",
+        "name": "Pompiers",
+        "slug": "pompiers"
+      },
+      "awayTeam": {
+        "id": "8vsonnfoijtqb64r88pot8zfu",
+        "name": "Kaédi",
+        "slug": "ka%C3%A9di"
+      },
+      "matchSlug": "pompiers-vs-ka%C3%A9di",
+      "seriesId": null,
+      "stageId": 95337,
+      "formatId": null,
+      "sortOrder": 65,
+      "mstUtc": 1798819200000,
+      "competitionId": "bd105ypde78dpxxxmsyc8ggaf",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "41ne61j8yy3ue6ukt6up2juac",
+      "rbId": null,
+      "matchName": "King's vs FCTVZ",
+      "homeTeam": {
+        "id": "a3f15r0878qzla45ncrif1d7p",
+        "name": "King's",
+        "slug": "kings"
+      },
+      "awayTeam": {
+        "id": "aijz3tdw20shf3ndztgvkw42k",
+        "name": "FCTVZ",
+        "slug": "fctvz"
+      },
+      "matchSlug": "kings-vs-fctvz",
+      "seriesId": null,
+      "stageId": 95337,
+      "formatId": null,
+      "sortOrder": 66,
+      "mstUtc": 1798824600000,
+      "competitionId": "bd105ypde78dpxxxmsyc8ggaf",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "aq9uz416m08isy059v1zjklw",
+      "rbId": null,
+      "matchName": "Bnei Yehuda vs Hapoel Acre",
+      "homeTeam": {
+        "id": "4b2pcnte15yq3idxwenrgxd4l",
+        "name": "Bnei Yehuda",
+        "slug": "bnei-yehuda"
+      },
+      "awayTeam": {
+        "id": "79a3zlivvugxszs1owm97wboa",
+        "name": "Hapoel Acre",
+        "slug": "hapoel-acre"
+      },
+      "matchSlug": "bnei-yehuda-vs-hapoel-acre",
+      "seriesId": null,
+      "stageId": 95335,
+      "formatId": null,
+      "sortOrder": 67,
+      "mstUtc": 1798808400000,
+      "competitionId": "eu6kl6j2w2qg7dg1dlpzo20fc",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bnv8fjf02prr1890deheuu50",
+      "rbId": null,
+      "matchName": "H. Kfar Saba vs M Herzliya",
+      "homeTeam": {
+        "id": "21xk2q9snyziu52vx1omcadjp",
+        "name": "H. Kfar Saba",
+        "slug": "h-kfar-saba"
+      },
+      "awayTeam": {
+        "id": "2nzmnww5o90o3hidxkdfjqde6",
+        "name": "M Herzliya",
+        "slug": "m-herzliya"
+      },
+      "matchSlug": "h-kfar-saba-vs-m-herzliya",
+      "seriesId": null,
+      "stageId": 95335,
+      "formatId": null,
+      "sortOrder": 68,
+      "mstUtc": 1798808400000,
+      "competitionId": "eu6kl6j2w2qg7dg1dlpzo20fc",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "9gx3zkfovur1rlo0k1mqo93o",
+      "rbId": null,
+      "matchName": "H. Ra'anana vs Hapoel Afula",
+      "homeTeam": {
+        "id": "ez5658ejufr5fppfi6w3vrgd8",
+        "name": "H. Ra'anana",
+        "slug": "h-raanana"
+      },
+      "awayTeam": {
+        "id": "dn34douy8swbzraine3p16bu8",
+        "name": "Hapoel Afula",
+        "slug": "hapoel-afula"
+      },
+      "matchSlug": "h-raanana-vs-hapoel-afula",
+      "seriesId": null,
+      "stageId": 95335,
+      "formatId": null,
+      "sortOrder": 69,
+      "mstUtc": 1798808400000,
+      "competitionId": "eu6kl6j2w2qg7dg1dlpzo20fc",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "9s4uuv9gti855d9satmoin84",
+      "rbId": null,
+      "matchName": "M Ahi Nazareth vs M Jaffa",
+      "homeTeam": {
+        "id": "4dyai4349v1dpcgclzetnu8l2",
+        "name": "M Ahi Nazareth",
+        "slug": "m-ahi-nazareth"
+      },
+      "awayTeam": {
+        "id": "69da3dr6l4en78hiioa5ky6nu",
+        "name": "M Jaffa",
+        "slug": "m-jaffa"
+      },
+      "matchSlug": "m-ahi-nazareth-vs-m-jaffa",
+      "seriesId": null,
+      "stageId": 95335,
+      "formatId": null,
+      "sortOrder": 70,
+      "mstUtc": 1798808400000,
+      "competitionId": "eu6kl6j2w2qg7dg1dlpzo20fc",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bcl37nrqhmjrqkxsh74g21w4",
+      "rbId": null,
+      "matchName": "M Kiryat Gat vs Ironi Modi'in",
+      "homeTeam": {
+        "id": "1msmp4qlycm1tm3odlap6y6h4",
+        "name": "M Kiryat Gat",
+        "slug": "m-kiryat-gat"
+      },
+      "awayTeam": {
+        "id": "3ntt6l4uz9zwv03lm48motsb7",
+        "name": "Ironi Modi'in",
+        "slug": "ironi-modiin"
+      },
+      "matchSlug": "m-kiryat-gat-vs-ironi-modiin",
+      "seriesId": null,
+      "stageId": 95335,
+      "formatId": null,
+      "sortOrder": 71,
+      "mstUtc": 1798808400000,
+      "competitionId": "eu6kl6j2w2qg7dg1dlpzo20fc",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4nldv8qxttt1jrwx14jlf807o",
+      "rbId": null,
+      "matchName": "Mekelakeya vs Adama City",
+      "homeTeam": {
+        "id": "adepg7am0p2itgetaynwple64",
+        "name": "Mekelakeya",
+        "slug": "mekelakeya"
+      },
+      "awayTeam": {
+        "id": "6vhcloase4t2pwtkmufvvjt1x",
+        "name": "Adama City",
+        "slug": "adama-city"
+      },
+      "matchSlug": "mekelakeya-vs-adama-city",
+      "seriesId": null,
+      "stageId": 96748,
+      "formatId": null,
+      "sortOrder": 72,
+      "mstUtc": 1798806600000,
+      "competitionId": "6ybvtzejh91761lqe7y1csrqo",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4nx59psh8x4p24ve2j5tnge1g",
+      "rbId": null,
+      "matchName": "Halaba vs Awassa",
+      "homeTeam": {
+        "id": "95nzdy6l2v533muw7squu5pg4",
+        "name": "Halaba",
+        "slug": "halaba"
+      },
+      "awayTeam": {
+        "id": "aemz29gayqabhqgswic77pna3",
+        "name": "Awassa",
+        "slug": "awassa"
+      },
+      "matchSlug": "halaba-vs-awassa",
+      "seriesId": null,
+      "stageId": 96748,
+      "formatId": null,
+      "sortOrder": 73,
+      "mstUtc": 1798808400000,
+      "competitionId": "6ybvtzejh91761lqe7y1csrqo",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    }
+  ],
+  "odds": {},
+  "mackolikMatches": [
+    {
+      "id": "5o1jbjdl9dgssrir56ilccums",
+      "rbId": null,
+      "matchName": "Leeds United vs Everton",
+      "homeTeam": {
+        "id": "48gk2hpqtsl6p9sx9kjhaydq4",
+        "name": "Leeds United",
+        "slug": "leeds-united"
+      },
+      "awayTeam": {
+        "id": "ehd2iemqmschhj2ec0vayztzz",
+        "name": "Everton",
+        "slug": "everton"
+      },
+      "matchSlug": "leeds-united-vs-everton",
+      "seriesId": null,
+      "stageId": 94794,
+      "formatId": null,
+      "sortOrder": 0,
+      "mstUtc": 1798833600000,
+      "competitionId": "2kwbbcootiqqgmrzs6o5inle5",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8uw20h92h4eu56q86kgejp2xg",
+      "rbId": null,
+      "matchName": "Abha vs Al Fateh",
+      "homeTeam": {
+        "id": "d47tf49ishm9qnfd8zyc8wv0j",
+        "name": "Abha",
+        "slug": "abha"
+      },
+      "awayTeam": {
+        "id": "aekjg4wbxaixtwu4aicmiju92",
+        "name": "Al Fateh",
+        "slug": "al-fateh"
+      },
+      "matchSlug": "abha-vs-al-fateh",
+      "seriesId": null,
+      "stageId": 95033,
+      "formatId": null,
+      "sortOrder": 1,
+      "mstUtc": 1798807800000,
+      "competitionId": "ea0h6cf3bhl698hkxhpulh2zz",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8xgq7h5adqnlac4op03xnl1jo",
+      "rbId": null,
+      "matchName": "Neom vs Al Ahli",
+      "homeTeam": {
+        "id": "3syp26wx3cg4oraxo38b58e22",
+        "name": "Neom",
+        "slug": "neom"
+      },
+      "awayTeam": {
+        "id": "aj1bdyuwq8pdwycaa9kba8uni",
+        "name": "Al Ahli",
+        "slug": "al-ahli"
+      },
+      "matchSlug": "neom-vs-al-ahli",
+      "seriesId": null,
+      "stageId": 95033,
+      "formatId": null,
+      "sortOrder": 2,
+      "mstUtc": 1798812000000,
+      "competitionId": "ea0h6cf3bhl698hkxhpulh2zz",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8wi39sxb1jj02j83yg15zeqs4",
+      "rbId": null,
+      "matchName": "Al Nassr vs Al Hilal",
+      "homeTeam": {
+        "id": "57jcqe38hakh2hfit2zsogsb",
+        "name": "Al Nassr",
+        "slug": "al-nassr"
+      },
+      "awayTeam": {
+        "id": "c9swyor08g9pedxpe3n321svu",
+        "name": "Al Hilal",
+        "slug": "al-hilal"
+      },
+      "matchSlug": "al-nassr-vs-al-hilal",
+      "seriesId": null,
+      "stageId": 95033,
+      "formatId": null,
+      "sortOrder": 3,
+      "mstUtc": 1798821000000,
+      "competitionId": "ea0h6cf3bhl698hkxhpulh2zz",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "31i783uandq4ie7demsn2ygic",
+      "rbId": null,
+      "matchName": "Millwall vs Wolverhampton",
+      "homeTeam": {
+        "id": "40d2qd8lr1tgsvmg5l1fzaf4o",
+        "name": "Millwall",
+        "slug": "millwall"
+      },
+      "awayTeam": {
+        "id": "b9si1jn1lfxfund69e9ogcu2n",
+        "name": "Wolverhampton",
+        "slug": "wolverhampton"
+      },
+      "matchSlug": "millwall-vs-wolverhampton",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 4,
+      "mstUtc": 1798806600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2zw1rmlxnlq0j5qzx6r0tod90",
+      "rbId": null,
+      "matchName": "Birmingham vs Portsmouth",
+      "homeTeam": {
+        "id": "8kreqtde5jdktcib0kg7dknac",
+        "name": "Birmingham",
+        "slug": "birmingham"
+      },
+      "awayTeam": {
+        "id": "80jtkz2echk6yyyb9e2595cxr",
+        "name": "Portsmouth",
+        "slug": "portsmouth"
+      },
+      "matchSlug": "birmingham-vs-portsmouth",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 5,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "307kbjwh2azma6idf68y59mac",
+      "rbId": null,
+      "matchName": "Bristol City vs West Ham",
+      "homeTeam": {
+        "id": "c5485h5qulh4l0k0py5b9xug1",
+        "name": "Bristol City",
+        "slug": "bristol-city"
+      },
+      "awayTeam": {
+        "id": "4txjdaqveermfryvbfrr4taf7",
+        "name": "West Ham",
+        "slug": "west-ham"
+      },
+      "matchSlug": "bristol-city-vs-west-ham",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 6,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "30v5sm75e6usunmw2g2vwm044",
+      "rbId": null,
+      "matchName": "Derby County vs Blackburn",
+      "homeTeam": {
+        "id": "3ptd7zlc5isrongig0wij2id4",
+        "name": "Derby County",
+        "slug": "derby-county"
+      },
+      "awayTeam": {
+        "id": "ep3im6aygoatju4u3ws8v3mog",
+        "name": "Blackburn",
+        "slug": "blackburn"
+      },
+      "matchSlug": "derby-county-vs-blackburn",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 7,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "316lfy5u4okx6kmp7pzkjan10",
+      "rbId": null,
+      "matchName": "Middlesbrough vs Preston",
+      "homeTeam": {
+        "id": "cq0jd5ztepqjjeikk5trb15vr",
+        "name": "Middlesbrough",
+        "slug": "middlesbrough"
+      },
+      "awayTeam": {
+        "id": "5kq4izdz28qjaxoa6ujclwghj",
+        "name": "Preston",
+        "slug": "preston"
+      },
+      "matchSlug": "middlesbrough-vs-preston",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 8,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "31tpvubwq4qhy0cf4m3vzmrys",
+      "rbId": null,
+      "matchName": "Norwich vs Lincoln City",
+      "homeTeam": {
+        "id": "suz80crpy3anixyzccmu6jzp",
+        "name": "Norwich",
+        "slug": "norwich"
+      },
+      "awayTeam": {
+        "id": "b3vbyitzi3nrw9ehj1eoko219",
+        "name": "Lincoln City",
+        "slug": "lincoln-city"
+      },
+      "matchSlug": "norwich-vs-lincoln-city",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 9,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "325att3u8i2zodw5nbnftc9w4",
+      "rbId": null,
+      "matchName": "Southampton vs Cardiff",
+      "homeTeam": {
+        "id": "d5ydtvt96bv7fq04yqm2w2632",
+        "name": "Southampton",
+        "slug": "southampton"
+      },
+      "awayTeam": {
+        "id": "3ash57c0q2tgok6gvzbsta93",
+        "name": "Cardiff",
+        "slug": "cardiff"
+      },
+      "matchSlug": "southampton-vs-cardiff",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 10,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "32gsvypuljhkaazl7k6rtcg7o",
+      "rbId": null,
+      "matchName": "Swansea City vs Charlton",
+      "homeTeam": {
+        "id": "410jti6axb01yhvbc0axsp8li",
+        "name": "Swansea City",
+        "slug": "swansea-city"
+      },
+      "awayTeam": {
+        "id": "2ezfenuwk3y65p8jdbj55xqt0",
+        "name": "Charlton",
+        "slug": "charlton"
+      },
+      "matchSlug": "swansea-city-vs-charlton",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 11,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "32seh470k3uy21zltc4o8ifbo",
+      "rbId": null,
+      "matchName": "Watford vs QPR",
+      "homeTeam": {
+        "id": "4t83rqbdbekinxl5fz2ygsyta",
+        "name": "Watford",
+        "slug": "watford"
+      },
+      "awayTeam": {
+        "id": "72nmbktwvcj3wizfp37yjf0dp",
+        "name": "QPR",
+        "slug": "qpr"
+      },
+      "matchSlug": "watford-vs-qpr",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 12,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "333s3jpqvwemgpxdae5xk1qtw",
+      "rbId": null,
+      "matchName": "West Bromwich vs Stoke City",
+      "homeTeam": {
+        "id": "d1lhefp805y0rcbjqkpu4fq0n",
+        "name": "West Bromwich",
+        "slug": "west-bromwich"
+      },
+      "awayTeam": {
+        "id": "4qioq44vcv619vnyy2rpovk4e",
+        "name": "Stoke City",
+        "slug": "stoke-city"
+      },
+      "matchSlug": "west-bromwich-vs-stoke-city",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 13,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "33f8geg3laqwop8cds3ctot1w",
+      "rbId": null,
+      "matchName": "Wrexham vs Bolton",
+      "homeTeam": {
+        "id": "206vnsjv8ho5kpf88y0u2gaic",
+        "name": "Wrexham",
+        "slug": "wrexham"
+      },
+      "awayTeam": {
+        "id": "69t8imcdaqlgfbds2p58596my",
+        "name": "Bolton",
+        "slug": "bolton"
+      },
+      "matchSlug": "wrexham-vs-bolton",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 14,
+      "mstUtc": 1798815600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "30jkwqqpt4dirasmrjhqo5wyc",
+      "rbId": null,
+      "matchName": "Burnley vs Sheffield Utd",
+      "homeTeam": {
+        "id": "64bxxwu2mv2qqlv0monbkj1om",
+        "name": "Burnley",
+        "slug": "burnley"
+      },
+      "awayTeam": {
+        "id": "bws31egwjda253q9lvykgnivo",
+        "name": "Sheffield Utd",
+        "slug": "sheffield-utd"
+      },
+      "matchSlug": "burnley-vs-sheffield-utd",
+      "seriesId": null,
+      "stageId": 94876,
+      "formatId": null,
+      "sortOrder": 15,
+      "mstUtc": 1798824600000,
+      "competitionId": "7ntvbsyq31jnzoqoa8850b9b8",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4xn3alxu1p4uzxwbsyuqjum1g",
+      "rbId": null,
+      "matchName": "Auckland vs Adelaide Utd",
+      "homeTeam": {
+        "id": "1csft77zeexrhddgjoxuht7v8",
+        "name": "Auckland",
+        "slug": "auckland"
+      },
+      "awayTeam": {
+        "id": "6lezh5aazy0xca1800e5dqxwl",
+        "name": "Adelaide Utd",
+        "slug": "adelaide-utd"
+      },
+      "matchSlug": "auckland-vs-adelaide-utd",
+      "seriesId": null,
+      "stageId": 94869,
+      "formatId": null,
+      "sortOrder": 16,
+      "mstUtc": 1798776000000,
+      "competitionId": "xwnjb1az11zffwty3m6vn8y6",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4y046scp2d9u8q604ue0183ro",
+      "rbId": null,
+      "matchName": "WS Wanderers vs Macarthur",
+      "homeTeam": {
+        "id": "6h553bwfqkoxayuv80uikkn42",
+        "name": "WS Wanderers",
+        "slug": "ws-wanderers"
+      },
+      "awayTeam": {
+        "id": "7jv344gvcvgqg7oeuc9u554dm",
+        "name": "Macarthur",
+        "slug": "macarthur"
+      },
+      "matchSlug": "ws-wanderers-vs-macarthur",
+      "seriesId": null,
+      "stageId": 94869,
+      "formatId": null,
+      "sortOrder": 17,
+      "mstUtc": 1798790400000,
+      "competitionId": "xwnjb1az11zffwty3m6vn8y6",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2t1prh9605unvintt5w1wyrys",
+      "rbId": null,
+      "matchName": "Barnsley vs Notts County",
+      "homeTeam": {
+        "id": "9db4t34qy4owglhvvgwf5l22i",
+        "name": "Barnsley",
+        "slug": "barnsley"
+      },
+      "awayTeam": {
+        "id": "d3mskb8nk3afyi3tn0gt8kwh8",
+        "name": "Notts County",
+        "slug": "notts-county"
+      },
+      "matchSlug": "barnsley-vs-notts-county",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 18,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2td5twvsrs2uis7jydhu6ojdg",
+      "rbId": null,
+      "matchName": "Blackpool vs Doncaster",
+      "homeTeam": {
+        "id": "f1ni8k09kpdcwmkasi69rl0bz",
+        "name": "Blackpool",
+        "slug": "blackpool"
+      },
+      "awayTeam": {
+        "id": "6dryhu9wer42nt1dxoophpk96",
+        "name": "Doncaster",
+        "slug": "doncaster"
+      },
+      "matchSlug": "blackpool-vs-doncaster",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 19,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2topqmugi014ymu3x2dyxi5n8",
+      "rbId": null,
+      "matchName": "Bromley vs Stevenage",
+      "homeTeam": {
+        "id": "b6fvcpudsv2xhd8jd9ste749x",
+        "name": "Bromley",
+        "slug": "bromley"
+      },
+      "awayTeam": {
+        "id": "6xhqd6it53k2s5n7veo817ga4",
+        "name": "Stevenage",
+        "slug": "stevenage"
+      },
+      "matchSlug": "bromley-vs-stevenage",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 20,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2ublyjk88bu4od2vcwyiqxdsk",
+      "rbId": null,
+      "matchName": "Leyton Orient vs Oxford Utd",
+      "homeTeam": {
+        "id": "2fhm98swvvbztf9cy67juhpas",
+        "name": "Leyton Orient",
+        "slug": "leyton-orient"
+      },
+      "awayTeam": {
+        "id": "ahm0t06rup1bkd9z0mxl2lmph",
+        "name": "Oxford Utd",
+        "slug": "oxford-utd"
+      },
+      "matchSlug": "leyton-orient-vs-oxford-utd",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 21,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2uyvhia7j65mnbzntlqh0nw2c",
+      "rbId": null,
+      "matchName": "Reading vs MK Dons",
+      "homeTeam": {
+        "id": "egm6z8hhksfg8f6a49jigczxh",
+        "name": "Reading",
+        "slug": "reading"
+      },
+      "awayTeam": {
+        "id": "8w89tsles26jm12aoelwvlttt",
+        "name": "MK Dons",
+        "slug": "mk-dons"
+      },
+      "matchSlug": "reading-vs-mk-dons",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 22,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2vaoteqgppacw1f3ju48w2hp0",
+      "rbId": null,
+      "matchName": "S. Wednesday vs Huddersfield",
+      "homeTeam": {
+        "id": "1musyruv2ufjrjnj6gvdbr8kt",
+        "name": "S. Wednesday",
+        "slug": "s-wednesday"
+      },
+      "awayTeam": {
+        "id": "5n5baro467i8s8efkra3nhgux",
+        "name": "Huddersfield",
+        "slug": "huddersfield"
+      },
+      "matchSlug": "s-wednesday-vs-huddersfield",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 23,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2vxphqi83qi6ca121kss2cefo",
+      "rbId": null,
+      "matchName": "Wigan Ath vs Bradford",
+      "homeTeam": {
+        "id": "dmypntcdsl5w8w8pcqs0b8mpj",
+        "name": "Wigan Ath",
+        "slug": "wigan-ath"
+      },
+      "awayTeam": {
+        "id": "2b5k2yusdx2ctd5cdv739p3il",
+        "name": "Bradford",
+        "slug": "bradford"
+      },
+      "matchSlug": "wigan-ath-vs-bradford",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 24,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2sq6kos6l64g0xmez7i72v4es",
+      "rbId": null,
+      "matchName": "Wimbledon vs Peterborough",
+      "homeTeam": {
+        "id": "7sck2yj98lv9ogljofza0c7f9",
+        "name": "Wimbledon",
+        "slug": "wimbledon"
+      },
+      "awayTeam": {
+        "id": "5jjqm8h6qm1w4s5f93uubhdrj",
+        "name": "Peterborough",
+        "slug": "peterborough"
+      },
+      "matchSlug": "wimbledon-vs-peterborough",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 25,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2w9duy31t73sq5i706kzio9w4",
+      "rbId": null,
+      "matchName": "Wycombe vs Leicester City",
+      "homeTeam": {
+        "id": "jv3jh5m5t7qy5t37vwwmnj16",
+        "name": "Wycombe",
+        "slug": "wycombe"
+      },
+      "awayTeam": {
+        "id": "avxknfz4f6ob0rv9dbnxdzde0",
+        "name": "Leicester City",
+        "slug": "leicester-city"
+      },
+      "matchSlug": "wycombe-vs-leicester-city",
+      "seriesId": null,
+      "stageId": 95165,
+      "formatId": null,
+      "sortOrder": 26,
+      "mstUtc": 1798815600000,
+      "competitionId": "3frp1zxrqulrlrnk503n6l4l",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "1vpyv44j8gyvf59o0ckziaxhw",
+      "rbId": null,
+      "matchName": "Briton Ferry vs Haverfordwest",
+      "homeTeam": {
+        "id": "ag11firiim1t1z6de6elpf0cg",
+        "name": "Briton Ferry",
+        "slug": "briton-ferry"
+      },
+      "awayTeam": {
+        "id": "bczfjrx9ttgqygv8g1gjzn8sm",
+        "name": "Haverfordwest",
+        "slug": "haverfordwest"
+      },
+      "matchSlug": "briton-ferry-vs-haverfordwest",
+      "seriesId": null,
+      "stageId": 93885,
+      "formatId": null,
+      "sortOrder": 27,
+      "mstUtc": 1798813800000,
+      "competitionId": "c76z5d6j7dpi1e79tm8fpm39z",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "1wd749i359x7y823jeoau94pg",
+      "rbId": null,
+      "matchName": "Flint Town Utd vs Llandudno",
+      "homeTeam": {
+        "id": "714zkclznujqn70jvf4vvs7v9",
+        "name": "Flint Town Utd",
+        "slug": "flint-town-utd"
+      },
+      "awayTeam": {
+        "id": "9blq0q32hrtvi6xefeafzf9t0",
+        "name": "Llandudno",
+        "slug": "llandudno"
+      },
+      "matchSlug": "flint-town-utd-vs-llandudno",
+      "seriesId": null,
+      "stageId": 93885,
+      "formatId": null,
+      "sortOrder": 28,
+      "mstUtc": 1798813800000,
+      "competitionId": "c76z5d6j7dpi1e79tm8fpm39z",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "1wour0dx500z6hbos43j8y904",
+      "rbId": null,
+      "matchName": "Penybont vs Cambrian",
+      "homeTeam": {
+        "id": "dozumun3c1iyou6uruj9e8ei6",
+        "name": "Penybont",
+        "slug": "penybont"
+      },
+      "awayTeam": {
+        "id": "bx0johlqidd1b26jlgiw36eb1",
+        "name": "Cambrian",
+        "slug": "cambrian"
+      },
+      "matchSlug": "penybont-vs-cambrian",
+      "seriesId": null,
+      "stageId": 93885,
+      "formatId": null,
+      "sortOrder": 29,
+      "mstUtc": 1798813800000,
+      "competitionId": "c76z5d6j7dpi1e79tm8fpm39z",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "1w1ip3ifmmbotqat37fj7x0yc",
+      "rbId": null,
+      "matchName": "Colwyn Bay vs Caernarfon",
+      "homeTeam": {
+        "id": "z2a32gdmtn0s52xesl03zv2c",
+        "name": "Colwyn Bay",
+        "slug": "colwyn-bay"
+      },
+      "awayTeam": {
+        "id": "6f0nv19nuoin8pxfbuxif5hci",
+        "name": "Caernarfon",
+        "slug": "caernarfon"
+      },
+      "matchSlug": "colwyn-bay-vs-caernarfon",
+      "seriesId": null,
+      "stageId": 93885,
+      "formatId": null,
+      "sortOrder": 30,
+      "mstUtc": 1798823700000,
+      "competitionId": "c76z5d6j7dpi1e79tm8fpm39z",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "1kagahtkke2jnleu4300ze2ac",
+      "rbId": null,
+      "matchName": "El Ahly vs Petrojet",
+      "homeTeam": {
+        "id": "1q2hx9pw8c7x88utqunk4e6xl",
+        "name": "El Ahly",
+        "slug": "el-ahly"
+      },
+      "awayTeam": {
+        "id": "bb1dz5zsbd7x9ezu8yrtbzhrj",
+        "name": "Petrojet",
+        "slug": "petrojet"
+      },
+      "matchSlug": "el-ahly-vs-petrojet",
+      "seriesId": null,
+      "stageId": 94036,
+      "formatId": null,
+      "sortOrder": 31,
+      "mstUtc": 1798815600000,
+      "competitionId": "4x4vwsyz29sfgvvy1qt0l7sxm",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "co1fn7t9lmf8foc6rwux9iec4",
+      "rbId": null,
+      "matchName": "Muaither vs Al-Mesaimeer",
+      "homeTeam": {
+        "id": "2lb4ibjglc670jelfj2o0uy89",
+        "name": "Muaither",
+        "slug": "muaither"
+      },
+      "awayTeam": {
+        "id": "akixs0taolinv7as250ykan2m",
+        "name": "Al-Mesaimeer",
+        "slug": "al-mesaimeer"
+      },
+      "matchSlug": "muaither-vs-al-mesaimeer",
+      "seriesId": null,
+      "stageId": 94001,
+      "formatId": null,
+      "sortOrder": 32,
+      "mstUtc": 1798809300000,
+      "competitionId": "87p8k6unrouoedfe29qgnkshd",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "co9j9kz12ght6ijrux29s8glw",
+      "rbId": null,
+      "matchName": "Kharitiyath vs Al Waab",
+      "homeTeam": {
+        "id": "av9qqoh6iuwon6ib6v0bmejlk",
+        "name": "Kharitiyath",
+        "slug": "kharitiyath"
+      },
+      "awayTeam": {
+        "id": "8a9tmxx2mekwknsok0xjfgpyi",
+        "name": "Al Waab",
+        "slug": "al-waab"
+      },
+      "matchSlug": "kharitiyath-vs-al-waab",
+      "seriesId": null,
+      "stageId": 94001,
+      "formatId": null,
+      "sortOrder": 33,
+      "mstUtc": 1798819200000,
+      "competitionId": "87p8k6unrouoedfe29qgnkshd",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2wkeet56swnzs6etkbjac18no",
+      "rbId": null,
+      "matchName": "Accrington vs Shrewsbury",
+      "homeTeam": {
+        "id": "5qwskbjpa17fvmtuu5qijy7cz",
+        "name": "Accrington",
+        "slug": "accrington"
+      },
+      "awayTeam": {
+        "id": "82kapkjwonlv9j1ui0ytv5sii",
+        "name": "Shrewsbury",
+        "slug": "shrewsbury"
+      },
+      "matchSlug": "accrington-vs-shrewsbury",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 34,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2wwfebhg1yye9zxqidw5mrdas",
+      "rbId": null,
+      "matchName": "Colchester vs Rotherham",
+      "homeTeam": {
+        "id": "crpd0wug26fg7skfzmf11x1k2",
+        "name": "Colchester",
+        "slug": "colchester"
+      },
+      "awayTeam": {
+        "id": "6m5s30n9ej0dqfk1hfyrlkhdw",
+        "name": "Rotherham",
+        "slug": "rotherham"
+      },
+      "matchSlug": "colchester-vs-rotherham",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 35,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2x8baa7agqu6671nxue3rpzbo",
+      "rbId": null,
+      "matchName": "Crewe vs Oldham",
+      "homeTeam": {
+        "id": "9ze1c55gavzeg6vw37ca1banb",
+        "name": "Crewe",
+        "slug": "crewe"
+      },
+      "awayTeam": {
+        "id": "5oj03g835apcc9g551do5vm5e",
+        "name": "Oldham",
+        "slug": "oldham"
+      },
+      "matchSlug": "crewe-vs-oldham",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 36,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2xw2gj4sm8qvc919vtiae1o2c",
+      "rbId": null,
+      "matchName": "Grimsby vs Tranmere",
+      "homeTeam": {
+        "id": "6ipyteigr21t78l6fro3ig10j",
+        "name": "Grimsby",
+        "slug": "grimsby"
+      },
+      "awayTeam": {
+        "id": "9j48z9ohucqbzpneoghrgwevs",
+        "name": "Tranmere",
+        "slug": "tranmere"
+      },
+      "matchSlug": "grimsby-vs-tranmere",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 37,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2y7ylureoqsv73738yotj5yqc",
+      "rbId": null,
+      "matchName": "Newport vs Barnet",
+      "homeTeam": {
+        "id": "bewbbriuwh3i7a2zn19e6d0v4",
+        "name": "Newport",
+        "slug": "newport"
+      },
+      "awayTeam": {
+        "id": "azw1s2jssnjcsj170y9j0feqp",
+        "name": "Barnet",
+        "slug": "barnet"
+      },
+      "matchSlug": "newport-vs-barnet",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 38,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2yvxjx2mv80hysuxhpy9vjuvo",
+      "rbId": null,
+      "matchName": "Port Vale vs Fleetwood",
+      "homeTeam": {
+        "id": "ejm092fnt9zoxbpuklzd52ji8",
+        "name": "Port Vale",
+        "slug": "port-vale"
+      },
+      "awayTeam": {
+        "id": "8rfydplrc9ki0sirqi0drcybk",
+        "name": "Fleetwood",
+        "slug": "fleetwood"
+      },
+      "matchSlug": "port-vale-vs-fleetwood",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 39,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2z8hwr68gqbzpws8nbdx61tlg",
+      "rbId": null,
+      "matchName": "Rochdale vs Chesterfield",
+      "homeTeam": {
+        "id": "dqitrs0w52z0p9f4t07z0aqzw",
+        "name": "Rochdale",
+        "slug": "rochdale"
+      },
+      "awayTeam": {
+        "id": "2zyk4fq2f0kh5p366q9y62vny",
+        "name": "Chesterfield",
+        "slug": "chesterfield"
+      },
+      "matchSlug": "rochdale-vs-chesterfield",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 40,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2zkxslqfu9cm2eh96uguagiz8",
+      "rbId": null,
+      "matchName": "Swindon Town vs Crawley Town",
+      "homeTeam": {
+        "id": "9ws3x82yqn7svjq6onvtunpst",
+        "name": "Swindon Town",
+        "slug": "swindon-town"
+      },
+      "awayTeam": {
+        "id": "41pv4kcoqzdkswdzqhll8ellb",
+        "name": "Crawley Town",
+        "slug": "crawley-town"
+      },
+      "matchSlug": "swindon-town-vs-crawley-town",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 41,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2zwwkrhhmuddpr5o4276eo55g",
+      "rbId": null,
+      "matchName": "Walsall vs Cheltenham",
+      "homeTeam": {
+        "id": "1tev1lioyfaxbk2uod5uekzyj",
+        "name": "Walsall",
+        "slug": "walsall"
+      },
+      "awayTeam": {
+        "id": "fvr504m6gaxsfmtx4fwm7iq1",
+        "name": "Cheltenham",
+        "slug": "cheltenham"
+      },
+      "matchSlug": "walsall-vs-cheltenham",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 42,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "308ps4pjw26v5hanueu0mc104",
+      "rbId": null,
+      "matchName": "York City vs Salford City",
+      "homeTeam": {
+        "id": "9y62b5mmv41w75z8jiynbml",
+        "name": "York City",
+        "slug": "york-city"
+      },
+      "awayTeam": {
+        "id": "2dakjegmrc2cxx2hqq5wzegt",
+        "name": "Salford City",
+        "slug": "salford-city"
+      },
+      "matchSlug": "york-city-vs-salford-city",
+      "seriesId": null,
+      "stageId": 95206,
+      "formatId": null,
+      "sortOrder": 43,
+      "mstUtc": 1798815600000,
+      "competitionId": "bgen5kjer2ytfp7lo9949t72g",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "ay38mt6nxzpx87w6474odcydw",
+      "rbId": null,
+      "matchName": "Newc. Jets (K) vs Wellington (K)",
+      "homeTeam": {
+        "id": "10bon9awbwnez94w9dcsfxgk3",
+        "name": "Newc. Jets (K)",
+        "slug": "newc-jets-k"
+      },
+      "awayTeam": {
+        "id": "7213z0g9qz2msv8wbbi1xpzpw",
+        "name": "Wellington (K)",
+        "slug": "wellington-k"
+      },
+      "matchSlug": "newc-jets-k-vs-wellington-k",
+      "seriesId": null,
+      "stageId": 94389,
+      "formatId": null,
+      "sortOrder": 44,
+      "mstUtc": 1798783200000,
+      "competitionId": "9p3nnxhdjahfn8qswpzy8oyc3",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "eks98l1csche9txnwuvba2t5g",
+      "rbId": null,
+      "matchName": "Welders vs Glenavon",
+      "homeTeam": {
+        "id": "7k9f2xpke0pk30ruoqqw1mxpa",
+        "name": "Welders",
+        "slug": "welders"
+      },
+      "awayTeam": {
+        "id": "2tortojaem2ueq04jh2icp7ax",
+        "name": "Glenavon",
+        "slug": "glenavon"
+      },
+      "matchSlug": "welders-vs-glenavon",
+      "seriesId": null,
+      "stageId": 93583,
+      "formatId": null,
+      "sortOrder": 45,
+      "mstUtc": 1798810200000,
+      "competitionId": "53tknno09wqihmwxrqcuwq9sa",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "elsghcs7doeuddxswqahi91jo",
+      "rbId": null,
+      "matchName": "Newington YC vs Armagh City",
+      "homeTeam": {
+        "id": "6qwtgxenez9jvfey9mzxp3bgz",
+        "name": "Newington YC",
+        "slug": "newington-yc"
+      },
+      "awayTeam": {
+        "id": "6qr72zyjyrdk3skasnaihprmh",
+        "name": "Armagh City",
+        "slug": "armagh-city"
+      },
+      "matchSlug": "newington-yc-vs-armagh-city",
+      "seriesId": null,
+      "stageId": 93583,
+      "formatId": null,
+      "sortOrder": 46,
+      "mstUtc": 1798815600000,
+      "competitionId": "53tknno09wqihmwxrqcuwq9sa",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "em4ip5msnr38c6qp4smbyqn84",
+      "rbId": null,
+      "matchName": "Newry City vs Rangers",
+      "homeTeam": {
+        "id": "a061g916oxxmzvjctx6ou8hig",
+        "name": "Newry City",
+        "slug": "newry-city"
+      },
+      "awayTeam": {
+        "id": "bmm8idxk1ayx8ap57umig0qko",
+        "name": "Rangers",
+        "slug": "rangers"
+      },
+      "matchSlug": "newry-city-vs-rangers",
+      "seriesId": null,
+      "stageId": 93583,
+      "formatId": null,
+      "sortOrder": 47,
+      "mstUtc": 1798819200000,
+      "competitionId": "53tknno09wqihmwxrqcuwq9sa",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "el4aou59ysb7efnur6xrky6ms",
+      "rbId": null,
+      "matchName": "Loughgall vs Queen's Univ",
+      "homeTeam": {
+        "id": "3su2sozvkefafh80jhtq6htmt",
+        "name": "Loughgall",
+        "slug": "loughgall"
+      },
+      "awayTeam": {
+        "id": "8ihco7r6i40wbtnrs3vwhydi4",
+        "name": "Queen's Univ",
+        "slug": "queens-univ"
+      },
+      "matchSlug": "loughgall-vs-queens-univ",
+      "seriesId": null,
+      "stageId": 93583,
+      "formatId": null,
+      "sortOrder": 48,
+      "mstUtc": 1798832700000,
+      "competitionId": "53tknno09wqihmwxrqcuwq9sa",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "9ca7b2b2gf310o3z8f78cus5w",
+      "rbId": null,
+      "matchName": "North District vs Eastern",
+      "homeTeam": {
+        "id": "2tzhwe41r0al4l7e9mdtxfckq",
+        "name": "North District",
+        "slug": "north-district"
+      },
+      "awayTeam": {
+        "id": "e2wwo7m9qr5k5y3qulu0bfb89",
+        "name": "Eastern",
+        "slug": "eastern"
+      },
+      "matchSlug": "north-district-vs-eastern",
+      "seriesId": null,
+      "stageId": 94543,
+      "formatId": null,
+      "sortOrder": 49,
+      "mstUtc": 1798786800000,
+      "competitionId": "4rls982p5uzil6x30mhyhv9f3",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2xd8nmnpmzqkqacuclium0hec",
+      "rbId": null,
+      "matchName": "Safa vs Al Batin",
+      "homeTeam": {
+        "id": "evzrozq2rvxdjg1k1pk2sncrd",
+        "name": "Safa",
+        "slug": "safa"
+      },
+      "awayTeam": {
+        "id": "dbhdov3cc47kcr1hjg5qr5qg7",
+        "name": "Al Batin",
+        "slug": "al-batin"
+      },
+      "matchSlug": "safa-vs-al-batin",
+      "seriesId": 29282,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 50,
+      "mstUtc": 1798804800000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2y0r8obmdwk12e4cd62mrqsk4",
+      "rbId": null,
+      "matchName": "Al-Qwarah vs Mudhar",
+      "homeTeam": {
+        "id": "7cchkzg4nfxvxqw6ykq8j9xqs",
+        "name": "Al-Qwarah",
+        "slug": "al-qwarah"
+      },
+      "awayTeam": {
+        "id": "1a5apfqn68y68hw8pmp463c44",
+        "name": "Mudhar",
+        "slug": "mudhar"
+      },
+      "matchSlug": "al-qwarah-vs-mudhar",
+      "seriesId": 29282,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 51,
+      "mstUtc": 1798806300000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2yzbwehzkmaithjs331gxi784",
+      "rbId": null,
+      "matchName": "Al Qotah vs Al Nairyah",
+      "homeTeam": {
+        "id": "cpzi2149rb30r2wtjogiziaui",
+        "name": "Al Qotah",
+        "slug": "al-qotah"
+      },
+      "awayTeam": {
+        "id": "3q3bh4g0d6ou3jyuk4pwjq2ju",
+        "name": "Al Nairyah",
+        "slug": "al-nairyah"
+      },
+      "matchSlug": "al-qotah-vs-al-nairyah",
+      "seriesId": 29282,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 52,
+      "mstUtc": 1798806600000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2ycifh1vq8yrjxgfi2h5bbd3o",
+      "rbId": null,
+      "matchName": "Al-Rayyan vs Al-Ain",
+      "homeTeam": {
+        "id": "2hoifhgpi4otsh79w4cl356ac",
+        "name": "Al-Rayyan",
+        "slug": "al-rayyan"
+      },
+      "awayTeam": {
+        "id": "b3df6ccyzhtz87e1bhncknf77",
+        "name": "Al-Ain",
+        "slug": "al-ain"
+      },
+      "matchSlug": "al-rayyan-vs-al-ain",
+      "seriesId": 29282,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 53,
+      "mstUtc": 1798806600000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2ynyu7ukg9o5tn3mav5dod1qs",
+      "rbId": null,
+      "matchName": "Arar vs Al Sahel",
+      "homeTeam": {
+        "id": "cj406lb8x76g9vynrkiphf33e",
+        "name": "Arar",
+        "slug": "arar"
+      },
+      "awayTeam": {
+        "id": "3wdy2hco5hhx9rs060yqe0rzp",
+        "name": "Al Sahel",
+        "slug": "al-sahel"
+      },
+      "matchSlug": "arar-vs-al-sahel",
+      "seriesId": 29282,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 54,
+      "mstUtc": 1798806600000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2zmjjicsoqls615kt9a9kj1g4",
+      "rbId": null,
+      "matchName": "Afif vs Taraji",
+      "homeTeam": {
+        "id": "1ztgg78xcksxmrhzhozls3jmc",
+        "name": "Afif",
+        "slug": "afif"
+      },
+      "awayTeam": {
+        "id": "a7v8vq8yh86gmbaioh3am92qt",
+        "name": "Taraji",
+        "slug": "taraji"
+      },
+      "matchSlug": "afif-vs-taraji",
+      "seriesId": 29282,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 55,
+      "mstUtc": 1798806900000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2zauoq4xbc1ippub9goq0ewwk",
+      "rbId": null,
+      "matchName": "Al-Qalah vs Baish",
+      "homeTeam": {
+        "id": "5cq6w9oar4u8adnbco0son5cy",
+        "name": "Al-Qalah",
+        "slug": "al-qalah"
+      },
+      "awayTeam": {
+        "id": "5y0oyev1z4c97n50ox5e54cno",
+        "name": "Baish",
+        "slug": "baish"
+      },
+      "matchSlug": "al-qalah-vs-baish",
+      "seriesId": 29282,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 56,
+      "mstUtc": 1798806900000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2zy9kgws209zdsvjrwn0kxdec",
+      "rbId": null,
+      "matchName": "Weg vs Hottain",
+      "homeTeam": {
+        "id": "26ms7ipkd70gmumlcmn9k87za",
+        "name": "Weg",
+        "slug": "weg"
+      },
+      "awayTeam": {
+        "id": "6whbouc8uavc7u52sbytyvgk8",
+        "name": "Hottain",
+        "slug": "hottain"
+      },
+      "matchSlug": "weg-vs-hottain",
+      "seriesId": 29282,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 57,
+      "mstUtc": 1798807800000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2xp2yd2y8gu0ootqny37w3h90",
+      "rbId": null,
+      "matchName": "Al Shoulla vs Al Entesar",
+      "homeTeam": {
+        "id": "b1znvxkqe77rri1jtcx6gogfx",
+        "name": "Al Shoulla",
+        "slug": "al-shoulla"
+      },
+      "awayTeam": {
+        "id": "7vovums6206nfef9uycpr39m2",
+        "name": "Al Entesar",
+        "slug": "al-entesar"
+      },
+      "matchSlug": "al-shoulla-vs-al-entesar",
+      "seriesId": 29283,
+      "stageId": 93611,
+      "formatId": null,
+      "sortOrder": 58,
+      "mstUtc": 1798805700000,
+      "competitionId": "2o2cd36zr8xa5rbxikn2v3cju",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "xjweiq3h63gunvv25o9wl990",
+      "rbId": null,
+      "matchName": "Gaz Al-Shamal vs Diala",
+      "homeTeam": {
+        "id": "52pfye27rkif6crnr4zsw6cr8",
+        "name": "Gaz Al-Shamal",
+        "slug": "gaz-al-shamal"
+      },
+      "awayTeam": {
+        "id": "c6h628cc7n4t1gwk16ty1z015",
+        "name": "Diala",
+        "slug": "diala"
+      },
+      "matchSlug": "gaz-al-shamal-vs-diala",
+      "seriesId": null,
+      "stageId": 95899,
+      "formatId": null,
+      "sortOrder": 59,
+      "mstUtc": 1798810200000,
+      "competitionId": "duuc1qczfnawwncru1ly6o66",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "a0tlfgqa3vmkhzyp9jex9iqz8",
+      "rbId": null,
+      "matchName": "Doqarah vs Al Ramtha SC",
+      "homeTeam": {
+        "id": "xsc91chsu4o326ebcv1r340k",
+        "name": "Doqarah",
+        "slug": "doqarah"
+      },
+      "awayTeam": {
+        "id": "bqncopa5dh2w3vqvi29rbswk",
+        "name": "Al Ramtha SC",
+        "slug": "al-ramtha-sc"
+      },
+      "matchSlug": "doqarah-vs-al-ramtha-sc",
+      "seriesId": null,
+      "stageId": 92623,
+      "formatId": null,
+      "sortOrder": 60,
+      "mstUtc": 1798808400000,
+      "competitionId": "3nwcjuff6go8bs35fsnyq7h79",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2evshis6ogq195u83iz2fd5w4",
+      "rbId": null,
+      "matchName": "Arambagh vs PWD",
+      "homeTeam": {
+        "id": "5nshksn5t8xpo6wl0d9mgyrbw",
+        "name": "Arambagh",
+        "slug": "arambagh"
+      },
+      "awayTeam": {
+        "id": "34pcvd1bnxk4zmsjue6u24t1w",
+        "name": "PWD",
+        "slug": "pwd"
+      },
+      "matchSlug": "arambagh-vs-pwd",
+      "seriesId": null,
+      "stageId": 94850,
+      "formatId": null,
+      "sortOrder": 61,
+      "mstUtc": 1798792200000,
+      "competitionId": "3c8633feplm71zs185iyado3t",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2e7z74p20hs65d9ztievq1o2c",
+      "rbId": null,
+      "matchName": "B. Police vs Bashundhara",
+      "homeTeam": {
+        "id": "21aub5hueaq9rm8vqdciy13ah",
+        "name": "B. Police",
+        "slug": "b-police"
+      },
+      "awayTeam": {
+        "id": "bir14giec132bul51jn83fz3e",
+        "name": "Bashundhara",
+        "slug": "bashundhara"
+      },
+      "matchSlug": "b-police-vs-bashundhara",
+      "seriesId": null,
+      "stageId": 94850,
+      "formatId": null,
+      "sortOrder": 62,
+      "mstUtc": 1798792200000,
+      "competitionId": "3c8633feplm71zs185iyado3t",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2dw2dr7qlgnspqscpdc77i3o4",
+      "rbId": null,
+      "matchName": "Fakirerpool vs Chattogram",
+      "homeTeam": {
+        "id": "f1qxtpft71brjo5ydrdhqqj1l",
+        "name": "Fakirerpool",
+        "slug": "fakirerpool"
+      },
+      "awayTeam": {
+        "id": "ejnm8tl10gnedhs8o7kckby8k",
+        "name": "Chattogram",
+        "slug": "chattogram"
+      },
+      "matchSlug": "fakirerpool-vs-chattogram",
+      "seriesId": null,
+      "stageId": 94850,
+      "formatId": null,
+      "sortOrder": 63,
+      "mstUtc": 1798792200000,
+      "competitionId": "3c8633feplm71zs185iyado3t",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2ejv0855i1svmiwmsrfqoljis",
+      "rbId": null,
+      "matchName": "Mohammedan vs Brothers U.",
+      "homeTeam": {
+        "id": "hqwldcsg97ti551esbwx1dfe",
+        "name": "Mohammedan",
+        "slug": "mohammedan"
+      },
+      "awayTeam": {
+        "id": "bv6xw2wexhrj3otaytvcr0kgv",
+        "name": "Brothers U.",
+        "slug": "brothers-u"
+      },
+      "matchSlug": "mohammedan-vs-brothers-u",
+      "seriesId": null,
+      "stageId": 94850,
+      "formatId": null,
+      "sortOrder": 64,
+      "mstUtc": 1798792200000,
+      "competitionId": "3c8633feplm71zs185iyado3t",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "41chpx4t0y3bdepulkws7buhg",
+      "rbId": null,
+      "matchName": "Pompiers vs Kaédi",
+      "homeTeam": {
+        "id": "63c7n020cjgzod6pz5it1v66s",
+        "name": "Pompiers",
+        "slug": "pompiers"
+      },
+      "awayTeam": {
+        "id": "8vsonnfoijtqb64r88pot8zfu",
+        "name": "Kaédi",
+        "slug": "ka%C3%A9di"
+      },
+      "matchSlug": "pompiers-vs-ka%C3%A9di",
+      "seriesId": null,
+      "stageId": 95337,
+      "formatId": null,
+      "sortOrder": 65,
+      "mstUtc": 1798819200000,
+      "competitionId": "bd105ypde78dpxxxmsyc8ggaf",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "41ne61j8yy3ue6ukt6up2juac",
+      "rbId": null,
+      "matchName": "King's vs FCTVZ",
+      "homeTeam": {
+        "id": "a3f15r0878qzla45ncrif1d7p",
+        "name": "King's",
+        "slug": "kings"
+      },
+      "awayTeam": {
+        "id": "aijz3tdw20shf3ndztgvkw42k",
+        "name": "FCTVZ",
+        "slug": "fctvz"
+      },
+      "matchSlug": "kings-vs-fctvz",
+      "seriesId": null,
+      "stageId": 95337,
+      "formatId": null,
+      "sortOrder": 66,
+      "mstUtc": 1798824600000,
+      "competitionId": "bd105ypde78dpxxxmsyc8ggaf",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "aq9uz416m08isy059v1zjklw",
+      "rbId": null,
+      "matchName": "Bnei Yehuda vs Hapoel Acre",
+      "homeTeam": {
+        "id": "4b2pcnte15yq3idxwenrgxd4l",
+        "name": "Bnei Yehuda",
+        "slug": "bnei-yehuda"
+      },
+      "awayTeam": {
+        "id": "79a3zlivvugxszs1owm97wboa",
+        "name": "Hapoel Acre",
+        "slug": "hapoel-acre"
+      },
+      "matchSlug": "bnei-yehuda-vs-hapoel-acre",
+      "seriesId": null,
+      "stageId": 95335,
+      "formatId": null,
+      "sortOrder": 67,
+      "mstUtc": 1798808400000,
+      "competitionId": "eu6kl6j2w2qg7dg1dlpzo20fc",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bnv8fjf02prr1890deheuu50",
+      "rbId": null,
+      "matchName": "H. Kfar Saba vs M Herzliya",
+      "homeTeam": {
+        "id": "21xk2q9snyziu52vx1omcadjp",
+        "name": "H. Kfar Saba",
+        "slug": "h-kfar-saba"
+      },
+      "awayTeam": {
+        "id": "2nzmnww5o90o3hidxkdfjqde6",
+        "name": "M Herzliya",
+        "slug": "m-herzliya"
+      },
+      "matchSlug": "h-kfar-saba-vs-m-herzliya",
+      "seriesId": null,
+      "stageId": 95335,
+      "formatId": null,
+      "sortOrder": 68,
+      "mstUtc": 1798808400000,
+      "competitionId": "eu6kl6j2w2qg7dg1dlpzo20fc",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "9gx3zkfovur1rlo0k1mqo93o",
+      "rbId": null,
+      "matchName": "H. Ra'anana vs Hapoel Afula",
+      "homeTeam": {
+        "id": "ez5658ejufr5fppfi6w3vrgd8",
+        "name": "H. Ra'anana",
+        "slug": "h-raanana"
+      },
+      "awayTeam": {
+        "id": "dn34douy8swbzraine3p16bu8",
+        "name": "Hapoel Afula",
+        "slug": "hapoel-afula"
+      },
+      "matchSlug": "h-raanana-vs-hapoel-afula",
+      "seriesId": null,
+      "stageId": 95335,
+      "formatId": null,
+      "sortOrder": 69,
+      "mstUtc": 1798808400000,
+      "competitionId": "eu6kl6j2w2qg7dg1dlpzo20fc",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "9s4uuv9gti855d9satmoin84",
+      "rbId": null,
+      "matchName": "M Ahi Nazareth vs M Jaffa",
+      "homeTeam": {
+        "id": "4dyai4349v1dpcgclzetnu8l2",
+        "name": "M Ahi Nazareth",
+        "slug": "m-ahi-nazareth"
+      },
+      "awayTeam": {
+        "id": "69da3dr6l4en78hiioa5ky6nu",
+        "name": "M Jaffa",
+        "slug": "m-jaffa"
+      },
+      "matchSlug": "m-ahi-nazareth-vs-m-jaffa",
+      "seriesId": null,
+      "stageId": 95335,
+      "formatId": null,
+      "sortOrder": 70,
+      "mstUtc": 1798808400000,
+      "competitionId": "eu6kl6j2w2qg7dg1dlpzo20fc",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bcl37nrqhmjrqkxsh74g21w4",
+      "rbId": null,
+      "matchName": "M Kiryat Gat vs Ironi Modi'in",
+      "homeTeam": {
+        "id": "1msmp4qlycm1tm3odlap6y6h4",
+        "name": "M Kiryat Gat",
+        "slug": "m-kiryat-gat"
+      },
+      "awayTeam": {
+        "id": "3ntt6l4uz9zwv03lm48motsb7",
+        "name": "Ironi Modi'in",
+        "slug": "ironi-modiin"
+      },
+      "matchSlug": "m-kiryat-gat-vs-ironi-modiin",
+      "seriesId": null,
+      "stageId": 95335,
+      "formatId": null,
+      "sortOrder": 71,
+      "mstUtc": 1798808400000,
+      "competitionId": "eu6kl6j2w2qg7dg1dlpzo20fc",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4nldv8qxttt1jrwx14jlf807o",
+      "rbId": null,
+      "matchName": "Mekelakeya vs Adama City",
+      "homeTeam": {
+        "id": "adepg7am0p2itgetaynwple64",
+        "name": "Mekelakeya",
+        "slug": "mekelakeya"
+      },
+      "awayTeam": {
+        "id": "6vhcloase4t2pwtkmufvvjt1x",
+        "name": "Adama City",
+        "slug": "adama-city"
+      },
+      "matchSlug": "mekelakeya-vs-adama-city",
+      "seriesId": null,
+      "stageId": 96748,
+      "formatId": null,
+      "sortOrder": 72,
+      "mstUtc": 1798806600000,
+      "competitionId": "6ybvtzejh91761lqe7y1csrqo",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4nx59psh8x4p24ve2j5tnge1g",
+      "rbId": null,
+      "matchName": "Halaba vs Awassa",
+      "homeTeam": {
+        "id": "95nzdy6l2v533muw7squu5pg4",
+        "name": "Halaba",
+        "slug": "halaba"
+      },
+      "awayTeam": {
+        "id": "aemz29gayqabhqgswic77pna3",
+        "name": "Awassa",
+        "slug": "awassa"
+      },
+      "matchSlug": "halaba-vs-awassa",
+      "seriesId": null,
+      "stageId": 96748,
+      "formatId": null,
+      "sortOrder": 73,
+      "mstUtc": 1798808400000,
+      "competitionId": "6ybvtzejh91761lqe7y1csrqo",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798299487000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    }
+  ],
+  "mackolikOdds": {}
+}
