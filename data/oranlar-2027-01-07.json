@@ -1,0 +1,7155 @@
+{
+  "date": "2027-01-07",
+  "source": "Mackolik",
+  "updatedAt": "2027-01-01T15:42:19.633356+03:00",
+  "matches": [
+    {
+      "id": "5s75i58b6bfzf36hqmgdoxi50",
+      "rbId": null,
+      "matchName": "Man. United vs Newcastle",
+      "homeTeam": {
+        "id": "6eqit8ye8aomdsrrq0hk3v7gh",
+        "name": "Man. United",
+        "slug": "man-united"
+      },
+      "awayTeam": {
+        "id": "7vn2i2kd35zuetw6b38gw9jsz",
+        "name": "Newcastle",
+        "slug": "newcastle"
+      },
+      "matchSlug": "man-united-vs-newcastle",
+      "seriesId": null,
+      "stageId": 94794,
+      "formatId": null,
+      "sortOrder": 0,
+      "mstUtc": 1799352000000,
+      "competitionId": "2kwbbcootiqqgmrzs6o5inle5",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8cvhe824y1x0kiavsgyfztjbo",
+      "rbId": null,
+      "matchName": "Sassuolo vs Udinese",
+      "homeTeam": {
+        "id": "6tuibxq39fdryu8ou06wcm0q3",
+        "name": "Sassuolo",
+        "slug": "sassuolo"
+      },
+      "awayTeam": {
+        "id": "dxq76zcvnokq07cszdx0i6kve",
+        "name": "Udinese",
+        "slug": "udinese"
+      },
+      "matchSlug": "sassuolo-vs-udinese",
+      "seriesId": null,
+      "stageId": 95212,
+      "formatId": null,
+      "sortOrder": 1,
+      "mstUtc": 1799343000000,
+      "competitionId": "1r097lpxe0xn03ihb7wi98kao",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8ckl40dy4d46dysr6hulkzzf8",
+      "rbId": null,
+      "matchName": "Napoli vs Cagliari",
+      "homeTeam": {
+        "id": "gi0l1habji5hpgar77dl5jqe",
+        "name": "Napoli",
+        "slug": "napoli"
+      },
+      "awayTeam": {
+        "id": "5rwlg5cfv1hu7yf0ek1zxpzy3",
+        "name": "Cagliari",
+        "slug": "cagliari"
+      },
+      "matchSlug": "napoli-vs-cagliari",
+      "seriesId": null,
+      "stageId": 95212,
+      "formatId": null,
+      "sortOrder": 2,
+      "mstUtc": 1799351100000,
+      "competitionId": "1r097lpxe0xn03ihb7wi98kao",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "5hdboepfp2fss944v5ki4bk0k",
+      "rbId": null,
+      "matchName": "S. Arabistan vs Filistin",
+      "homeTeam": {
+        "id": "9l4imoomrnyceg5u3kdxf5l5r",
+        "name": "S. Arabistan",
+        "slug": "s-arabistan"
+      },
+      "awayTeam": {
+        "id": "9277i8bnnubzxh74pgxwkjkjv",
+        "name": "Filistin",
+        "slug": "filistin"
+      },
+      "matchSlug": "s-arabistan-vs-filistin",
+      "seriesId": 24888,
+      "stageId": 80408,
+      "formatId": null,
+      "sortOrder": 3,
+      "mstUtc": 1799341200000,
+      "competitionId": "93i7thp7zi0ympyt6l8aa1r2i",
+      "periodId": null,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "state",
+      "state": "pre",
+      "substate": "postponed",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": "ERT",
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2c0z93fdfm6zpe3z1ba1a934k",
+      "rbId": null,
+      "matchName": "Castellon vs Real Betis",
+      "homeTeam": {
+        "id": "5ziakdomggtzs5xqnb50jpi5o",
+        "name": "Castellon",
+        "slug": "castellon"
+      },
+      "awayTeam": {
+        "id": "ah8dala7suqqkj04n2l8xz4zd",
+        "name": "Real Betis",
+        "slug": "real-betis"
+      },
+      "matchSlug": "castellon-vs-real-betis",
+      "seriesId": null,
+      "stageId": 93475,
+      "formatId": null,
+      "sortOrder": 4,
+      "mstUtc": 1799344800000,
+      "competitionId": "apdwh753fupxheygs8seahh7x",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "13qunje8yq6upvyqo6v555lp0",
+      "rbId": null,
+      "matchName": "Tenerife vs Sevilla",
+      "homeTeam": {
+        "id": "c2v5gyres2yaemc7t3ns323bj",
+        "name": "Tenerife",
+        "slug": "tenerife"
+      },
+      "awayTeam": {
+        "id": "10eyb18v5puw4ez03ocaug09m",
+        "name": "Sevilla",
+        "slug": "sevilla"
+      },
+      "matchSlug": "tenerife-vs-sevilla",
+      "seriesId": null,
+      "stageId": 93475,
+      "formatId": null,
+      "sortOrder": 5,
+      "mstUtc": 1799348400000,
+      "competitionId": "apdwh753fupxheygs8seahh7x",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "dus78lxid4g4qru20tmkj7kes",
+      "rbId": null,
+      "matchName": "Sporting Gijon vs Barcelona",
+      "homeTeam": {
+        "id": "9wfi6tgumbrnkp72z8zab89kr",
+        "name": "Sporting Gijon",
+        "slug": "sporting-gijon"
+      },
+      "awayTeam": {
+        "id": "agh9ifb2mw3ivjusgedj7c3fe",
+        "name": "Barcelona",
+        "slug": "barcelona"
+      },
+      "matchSlug": "sporting-gijon-vs-barcelona",
+      "seriesId": null,
+      "stageId": 93475,
+      "formatId": null,
+      "sortOrder": 6,
+      "mstUtc": 1799352000000,
+      "competitionId": "apdwh753fupxheygs8seahh7x",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4d3gw21bsv0m3685d76t4am1g",
+      "rbId": null,
+      "matchName": "Valencia vs Alaves",
+      "homeTeam": {
+        "id": "ba5e91hjacvma2sjvixn00pjo",
+        "name": "Valencia",
+        "slug": "valencia"
+      },
+      "awayTeam": {
+        "id": "4dtdjgnpdq9uw4sdutti0vaar",
+        "name": "Alaves",
+        "slug": "alaves"
+      },
+      "matchSlug": "valencia-vs-alaves",
+      "seriesId": null,
+      "stageId": 93475,
+      "formatId": null,
+      "sortOrder": 7,
+      "mstUtc": 1799352000000,
+      "competitionId": "apdwh753fupxheygs8seahh7x",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8yezz7ac5z2o8m284m1bmhbf8",
+      "rbId": null,
+      "matchName": "Al Fayha vs Neom",
+      "homeTeam": {
+        "id": "ebcxfnmnxrxvv6lcjsahgd38j",
+        "name": "Al Fayha",
+        "slug": "al-fayha"
+      },
+      "awayTeam": {
+        "id": "3syp26wx3cg4oraxo38b58e22",
+        "name": "Neom",
+        "slug": "neom"
+      },
+      "matchSlug": "al-fayha-vs-neom",
+      "seriesId": null,
+      "stageId": 95033,
+      "formatId": null,
+      "sortOrder": 8,
+      "mstUtc": 1799328900000,
+      "competitionId": "ea0h6cf3bhl698hkxhpulh2zz",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8zcuqwx19sw2k0vbgyx6lv4lw",
+      "rbId": null,
+      "matchName": "Al Kholood vs Al Ittihad",
+      "homeTeam": {
+        "id": "3eha2sarrs9ttx6mnxl92wacq",
+        "name": "Al Kholood",
+        "slug": "al-kholood"
+      },
+      "awayTeam": {
+        "id": "2kzl64gp8x37bon8tyxojqrr1",
+        "name": "Al Ittihad",
+        "slug": "al-ittihad"
+      },
+      "matchSlug": "al-kholood-vs-al-ittihad",
+      "seriesId": null,
+      "stageId": 95033,
+      "formatId": null,
+      "sortOrder": 9,
+      "mstUtc": 1799334600000,
+      "competitionId": "ea0h6cf3bhl698hkxhpulh2zz",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8y3l7jctl5arc1m50hl39c4d0",
+      "rbId": null,
+      "matchName": "Al Fateh vs Al Nassr",
+      "homeTeam": {
+        "id": "aekjg4wbxaixtwu4aicmiju92",
+        "name": "Al Fateh",
+        "slug": "al-fateh"
+      },
+      "awayTeam": {
+        "id": "57jcqe38hakh2hfit2zsogsb",
+        "name": "Al Nassr",
+        "slug": "al-nassr"
+      },
+      "matchSlug": "al-fateh-vs-al-nassr",
+      "seriesId": null,
+      "stageId": 95033,
+      "formatId": null,
+      "sortOrder": 10,
+      "mstUtc": 1799339400000,
+      "competitionId": "ea0h6cf3bhl698hkxhpulh2zz",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "50mhwatlk6e598dn73jmg2cyc",
+      "rbId": null,
+      "matchName": "Agro vs Bare",
+      "homeTeam": {
+        "id": "2r7nsp027vhai4n9f9z7iakus",
+        "name": "Agro",
+        "slug": "agro"
+      },
+      "awayTeam": {
+        "id": "5v5hex3p2apb4mhczgmplhda9",
+        "name": "Bare",
+        "slug": "bare"
+      },
+      "matchSlug": "agro-vs-bare",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 11,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4zoa76kpvgtn8j3g487w814pg",
+      "rbId": null,
+      "matchName": "Castanhal vs São José AP",
+      "homeTeam": {
+        "id": "aps5zwp3k5eob3jyaf9yx9tzl",
+        "name": "Castanhal",
+        "slug": "castanhal"
+      },
+      "awayTeam": {
+        "id": "3273ls9lxxzfjpuspyuk22m98",
+        "name": "São José AP",
+        "slug": "s%C3%A3o-jos%C3%A9-ap"
+      },
+      "matchSlug": "castanhal-vs-s%C3%A3o-jos%C3%A9-ap",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 12,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "50dyffsklidfxejoepuij79ck",
+      "rbId": null,
+      "matchName": "CSE vs Potiguar M",
+      "homeTeam": {
+        "id": "dsm29z0hmbvimd44l4wwslmr2",
+        "name": "CSE",
+        "slug": "cse"
+      },
+      "awayTeam": {
+        "id": "f374lin22ah9i21cvmnolkizn",
+        "name": "Potiguar M",
+        "slug": "potiguar-m"
+      },
+      "matchSlug": "cse-vs-potiguar-m",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 13,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4zww5iexddgxllz9m1js2jv2s",
+      "rbId": null,
+      "matchName": "Icasa vs Decisão",
+      "homeTeam": {
+        "id": "8t133itkfehrd7mu5yi1ab7m8",
+        "name": "Icasa",
+        "slug": "icasa"
+      },
+      "awayTeam": {
+        "id": "1ebxftdrz23uyai0hh74twvkl",
+        "name": "Decisão",
+        "slug": "decis%C3%A3o"
+      },
+      "matchSlug": "icasa-vs-decis%C3%A3o",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 14,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "51ciua4o9e6f3y555rc2164no",
+      "rbId": null,
+      "matchName": "Jequie vs North",
+      "homeTeam": {
+        "id": "4ulnzmsysjbah858b9y8pivxt",
+        "name": "Jequie",
+        "slug": "jequie"
+      },
+      "awayTeam": {
+        "id": "dg3qks27l4wfcxrl0f01tv3tg",
+        "name": "North",
+        "slug": "north"
+      },
+      "matchSlug": "jequie-vs-north",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 15,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "52as1rm3d59w614j2d6m7q784",
+      "rbId": null,
+      "matchName": "Naviraiense vs Independente",
+      "homeTeam": {
+        "id": "dewwd7v1onf23npgdctitxjjt",
+        "name": "Naviraiense",
+        "slug": "naviraiense"
+      },
+      "awayTeam": {
+        "id": "au0erfgelna8kmuckk1an53ze",
+        "name": "Independente",
+        "slug": "independente"
+      },
+      "matchSlug": "naviraiense-vs-independente",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 16,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "513k8lz4ipplkq4j5hzh6nf2s",
+      "rbId": null,
+      "matchName": "Parana vs Novo Hamburgo",
+      "homeTeam": {
+        "id": "3jq52wgsalaejh9iim0ed6z0c",
+        "name": "Parana",
+        "slug": "parana"
+      },
+      "awayTeam": {
+        "id": "6899kw2ml2wyqzm0bdprer3ax",
+        "name": "Novo Hamburgo",
+        "slug": "novo-hamburgo"
+      },
+      "matchSlug": "parana-vs-novo-hamburgo",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 17,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4zfr3jczg9jloy0ms7jf4uhw4",
+      "rbId": null,
+      "matchName": "Rondoniense vs Rio Branco",
+      "homeTeam": {
+        "id": "bx4gjkrota114yupj6kde7xha",
+        "name": "Rondoniense",
+        "slug": "rondoniense"
+      },
+      "awayTeam": {
+        "id": "bygolvlsdmbla57reaka9zk1c",
+        "name": "Rio Branco",
+        "slug": "rio-branco"
+      },
+      "matchSlug": "rondoniense-vs-rio-branco",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 18,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4yn31x5pbd4vwsk0llkk6ugpg",
+      "rbId": null,
+      "matchName": "Vitoria vs Porto",
+      "homeTeam": {
+        "id": "6rwav0fg9nkz157l5w6hson76",
+        "name": "Vitoria",
+        "slug": "vitoria"
+      },
+      "awayTeam": {
+        "id": "9p4sfs1xmkl4iwtv73oilnkt0",
+        "name": "Porto",
+        "slug": "porto"
+      },
+      "matchSlug": "vitoria-vs-porto",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 19,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "52jbzamxeozsei4xn5qvi10d0",
+      "rbId": null,
+      "matchName": "Bangu vs Uniao Sao Joao",
+      "homeTeam": {
+        "id": "egictjl87n47uk3qjzy8wb86u",
+        "name": "Bangu",
+        "slug": "bangu"
+      },
+      "awayTeam": {
+        "id": "9a2z9o1cicj0by2oo9rkvften",
+        "name": "Uniao Sao Joao",
+        "slug": "uniao-sao-joao"
+      },
+      "matchSlug": "bangu-vs-uniao-sao-joao",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 20,
+      "mstUtc": 1799281800000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "gc4nhf0147x2zn1o5ck726tw",
+      "rbId": null,
+      "matchName": "Al-Sailiya vs Al-Shahaniya",
+      "homeTeam": {
+        "id": "f02vvvnk96ayu9y7qubrjwqcv",
+        "name": "Al-Sailiya",
+        "slug": "al-sailiya"
+      },
+      "awayTeam": {
+        "id": "cwpjyxfnrkd8q4anxjbhqff5g",
+        "name": "Al-Shahaniya",
+        "slug": "al-shahaniya"
+      },
+      "matchSlug": "al-sailiya-vs-al-shahaniya",
+      "seriesId": null,
+      "stageId": 93628,
+      "formatId": null,
+      "sortOrder": 21,
+      "mstUtc": 1799332200000,
+      "competitionId": "xaouuwuk8qyhv1libkeexwjh",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "gpq8ejkzskiq0aowo7c0q710",
+      "rbId": null,
+      "matchName": "Lusail City vs Al Ahli Doha",
+      "homeTeam": {
+        "id": "5a44o1t7sto160javdivqxox6",
+        "name": "Lusail City",
+        "slug": "lusail-city"
+      },
+      "awayTeam": {
+        "id": "1yzrbcem7jruaxh304gxqpzvy",
+        "name": "Al Ahli Doha",
+        "slug": "al-ahli-doha"
+      },
+      "matchSlug": "lusail-city-vs-al-ahli-doha",
+      "seriesId": null,
+      "stageId": 93628,
+      "formatId": null,
+      "sortOrder": 22,
+      "mstUtc": 1799339400000,
+      "competitionId": "xaouuwuk8qyhv1libkeexwjh",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "9m7sssk52vdnle9k3x8cjznro",
+      "rbId": null,
+      "matchName": "Al Ittihad K. vs Dubai",
+      "homeTeam": {
+        "id": "djdso06gmsozbzspxyc1jes3n",
+        "name": "Al Ittihad K.",
+        "slug": "al-ittihad-k"
+      },
+      "awayTeam": {
+        "id": "bpcx1mb1xyi7zitu1w7guh5w4",
+        "name": "Dubai",
+        "slug": "dubai"
+      },
+      "matchSlug": "al-ittihad-k-vs-dubai",
+      "seriesId": null,
+      "stageId": 93800,
+      "formatId": null,
+      "sortOrder": 23,
+      "mstUtc": 1799326800000,
+      "competitionId": "89v3ukjpui1gashsz3i1vphfa",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "9lwid7hwm5lpp0q1edaf3r95g",
+      "rbId": null,
+      "matchName": "Al Jazira vs Ajman Club",
+      "homeTeam": {
+        "id": "eeo0oyic9zoehntmfkchsgvg",
+        "name": "Al Jazira",
+        "slug": "al-jazira"
+      },
+      "awayTeam": {
+        "id": "dxtxxgsz4eqiqs9c5l9qe3uf9",
+        "name": "Ajman Club",
+        "slug": "ajman-club"
+      },
+      "matchSlug": "al-jazira-vs-ajman-club",
+      "seriesId": null,
+      "stageId": 93800,
+      "formatId": null,
+      "sortOrder": 24,
+      "mstUtc": 1799326800000,
+      "competitionId": "89v3ukjpui1gashsz3i1vphfa",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "9mgaj2mcma2ys1m3f29vepclw",
+      "rbId": null,
+      "matchName": "Al Nasr Dubai vs Al Dhafra",
+      "homeTeam": {
+        "id": "a2xvg4kgk3vstz9xumhvuk614",
+        "name": "Al Nasr Dubai",
+        "slug": "al-nasr-dubai"
+      },
+      "awayTeam": {
+        "id": "9wkvmovbahy9zam7zzp70pv7s",
+        "name": "Al Dhafra",
+        "slug": "al-dhafra"
+      },
+      "matchSlug": "al-nasr-dubai-vs-al-dhafra",
+      "seriesId": null,
+      "stageId": 93800,
+      "formatId": null,
+      "sortOrder": 25,
+      "mstUtc": 1799336700000,
+      "competitionId": "89v3ukjpui1gashsz3i1vphfa",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "9mom7syjn0u63151bedmsm4us",
+      "rbId": null,
+      "matchName": "Shabab Al Ahli vs Al Wahda",
+      "homeTeam": {
+        "id": "1kggiuykohnpydzu0k5zfw5uf",
+        "name": "Shabab Al Ahli",
+        "slug": "shabab-al-ahli"
+      },
+      "awayTeam": {
+        "id": "30tmm839tnyrdjpok8apl2goz",
+        "name": "Al Wahda",
+        "slug": "al-wahda"
+      },
+      "matchSlug": "shabab-al-ahli-vs-al-wahda",
+      "seriesId": null,
+      "stageId": 93800,
+      "formatId": null,
+      "sortOrder": 26,
+      "mstUtc": 1799336700000,
+      "competitionId": "89v3ukjpui1gashsz3i1vphfa",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "9l8mq9o4b00aoj0pp0ly6td78",
+      "rbId": null,
+      "matchName": "Punjab vs Inter Kashi",
+      "homeTeam": {
+        "id": "8uacz8yrceknwsreon4rb5i8o",
+        "name": "Punjab",
+        "slug": "punjab"
+      },
+      "awayTeam": {
+        "id": "dxnec9qy01sniauygt93zs4r8",
+        "name": "Inter Kashi",
+        "slug": "inter-kashi"
+      },
+      "matchSlug": "punjab-vs-inter-kashi",
+      "seriesId": null,
+      "stageId": 95110,
+      "formatId": null,
+      "sortOrder": 27,
+      "mstUtc": 1799330400000,
+      "competitionId": "3oa9e03e7w9nr8kqwqc3tlqz9",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "55cp9el1rh4hgf8q0dbxboyz8",
+      "rbId": null,
+      "matchName": "Wolfsburg vs Ararat-Armenia",
+      "homeTeam": {
+        "id": "a8l3w3n0j99qjlsxj3jnmgkz1",
+        "name": "Wolfsburg",
+        "slug": "wolfsburg"
+      },
+      "awayTeam": {
+        "id": "e3c3aotjsfoewbuow17vqm0kq",
+        "name": "Ararat-Armenia",
+        "slug": "ararat-armenia"
+      },
+      "matchSlug": "wolfsburg-vs-ararat-armenia",
+      "seriesId": null,
+      "stageId": 98089,
+      "formatId": null,
+      "sortOrder": 28,
+      "mstUtc": 1799325000000,
+      "competitionId": "4nidzmunvpvxk1ir9b6m8mpay",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "37g59ru8hh2s6hxo36isoza50",
+      "rbId": null,
+      "matchName": "Dempo vs Gokulam",
+      "homeTeam": {
+        "id": "bscpjkg2gzmyekfktvzlxeo0a",
+        "name": "Dempo",
+        "slug": "dempo"
+      },
+      "awayTeam": {
+        "id": "dnn5r7lwv4u9wzna8z1as2g6i",
+        "name": "Gokulam",
+        "slug": "gokulam"
+      },
+      "matchSlug": "dempo-vs-gokulam",
+      "seriesId": null,
+      "stageId": 94872,
+      "formatId": null,
+      "sortOrder": 29,
+      "mstUtc": 1799317800000,
+      "competitionId": "4pohvulrkgzx38eoqse6b5cdg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c52fga274vsqwnevplw968ems",
+      "rbId": null,
+      "matchName": "Cagliari U20 vs Cesena U20",
+      "homeTeam": {
+        "id": "9eztp6zs80syhl5lnv9wlrgnw",
+        "name": "Cagliari U20",
+        "slug": "cagliari-u20"
+      },
+      "awayTeam": {
+        "id": "36hsqsyf5cmlnh2pyw5n58dz2",
+        "name": "Cesena U20",
+        "slug": "cesena-u20"
+      },
+      "matchSlug": "cagliari-u20-vs-cesena-u20",
+      "seriesId": null,
+      "stageId": 95561,
+      "formatId": null,
+      "sortOrder": 30,
+      "mstUtc": 1799319600000,
+      "competitionId": "65ggsqdi6drpa4m8y3gkll25k",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c60n68ti51llwvy9ywirc2j9w",
+      "rbId": null,
+      "matchName": "Inter U20 vs Lecce U20",
+      "homeTeam": {
+        "id": "bopjogodm0eg23ccmm8cal124",
+        "name": "Inter U20",
+        "slug": "inter-u20"
+      },
+      "awayTeam": {
+        "id": "9hc6qz0cd3abiyhb10rk37f9n",
+        "name": "Lecce U20",
+        "slug": "lecce-u20"
+      },
+      "matchSlug": "inter-u20-vs-lecce-u20",
+      "seriesId": null,
+      "stageId": 95561,
+      "formatId": null,
+      "sortOrder": 31,
+      "mstUtc": 1799319600000,
+      "competitionId": "65ggsqdi6drpa4m8y3gkll25k",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c7ai1pzfhrwzkmpq4bglpxhxw",
+      "rbId": null,
+      "matchName": "Torino U20 vs Genoa U20",
+      "homeTeam": {
+        "id": "6yh3vubnk7rw5w1vanitap40r",
+        "name": "Torino U20",
+        "slug": "torino-u20"
+      },
+      "awayTeam": {
+        "id": "9y57r61d9rcy6mn5k61szfbn4",
+        "name": "Genoa U20",
+        "slug": "genoa-u20"
+      },
+      "matchSlug": "torino-u20-vs-genoa-u20",
+      "seriesId": null,
+      "stageId": 95561,
+      "formatId": null,
+      "sortOrder": 32,
+      "mstUtc": 1799326800000,
+      "competitionId": "65ggsqdi6drpa4m8y3gkll25k",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c6yyrim0p4uhpehpxbma0edxw",
+      "rbId": null,
+      "matchName": "Sassuolo U20 vs Juventus U20",
+      "homeTeam": {
+        "id": "9tlpucve7un7u2bd1vrwod7ke",
+        "name": "Sassuolo U20",
+        "slug": "sassuolo-u20"
+      },
+      "awayTeam": {
+        "id": "3fsdw55zrssxh6n7xsj2hsj52",
+        "name": "Juventus U20",
+        "slug": "juventus-u20"
+      },
+      "matchSlug": "sassuolo-u20-vs-juventus-u20",
+      "seriesId": null,
+      "stageId": 95561,
+      "formatId": null,
+      "sortOrder": 33,
+      "mstUtc": 1799334000000,
+      "competitionId": "65ggsqdi6drpa4m8y3gkll25k",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "macko17973239183294065242",
+      "rbId": null,
+      "matchName": "Yeniçağ FSK vs Ekincispor",
+      "homeTeam": {
+        "id": "macko17685733692055678259",
+        "name": "Yeniçağ FSK",
+        "slug": "yeni%C3%A7a%C4%9F-fsk"
+      },
+      "awayTeam": {
+        "id": "macko17582702638691855578",
+        "name": "Ekincispor",
+        "slug": "ekincispor"
+      },
+      "matchSlug": "yeni%C3%A7a%C4%9F-fsk-vs-ekincispor",
+      "seriesId": 100000774,
+      "stageId": 100000770,
+      "formatId": null,
+      "sortOrder": 34,
+      "mstUtc": 1799319600000,
+      "competitionId": "macko16413686295837732868",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "gyew2crzdaht8cwavrrneuqc",
+      "rbId": null,
+      "matchName": "Central vs Santa Cruz",
+      "homeTeam": {
+        "id": "c5autxr35ii2t2tewxykk3ew7",
+        "name": "Central",
+        "slug": "central"
+      },
+      "awayTeam": {
+        "id": "3ki1ckbgv1axnvo1vj7jmo7yz",
+        "name": "Santa Cruz",
+        "slug": "santa-cruz"
+      },
+      "matchSlug": "central-vs-santa-cruz",
+      "seriesId": null,
+      "stageId": 93054,
+      "formatId": null,
+      "sortOrder": 35,
+      "mstUtc": 1799278200000,
+      "competitionId": "515zp8193llecturbp2mgpv81",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "dpwz0dtpk824d6beu5cnpehp0",
+      "rbId": null,
+      "matchName": "Atl. Mineiro vs Minas do Sul",
+      "homeTeam": {
+        "id": "1f6qzkdjh8fih5ii1eyqmkolq",
+        "name": "Atl. Mineiro",
+        "slug": "atl-mineiro"
+      },
+      "awayTeam": {
+        "id": "adwx2b44jhvsedfluokoevdw4",
+        "name": "Minas do Sul",
+        "slug": "minas-do-sul"
+      },
+      "matchSlug": "atl-mineiro-vs-minas-do-sul",
+      "seriesId": null,
+      "stageId": 93035,
+      "formatId": null,
+      "sortOrder": 36,
+      "mstUtc": 1799272800000,
+      "competitionId": "craznzmzk01hn9gjbj3g3mjah",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "do298t60wq0mua7zr9w0ux89g",
+      "rbId": null,
+      "matchName": "Pouso Alegre vs America MG",
+      "homeTeam": {
+        "id": "3d4kndkrzmayyc2ya0z507a0a",
+        "name": "Pouso Alegre",
+        "slug": "pouso-alegre"
+      },
+      "awayTeam": {
+        "id": "d0tpuy1w8ckf8iiea01t1aob5",
+        "name": "America MG",
+        "slug": "america-mg"
+      },
+      "matchSlug": "pouso-alegre-vs-america-mg",
+      "seriesId": null,
+      "stageId": 93035,
+      "formatId": null,
+      "sortOrder": 37,
+      "mstUtc": 1799272800000,
+      "competitionId": "craznzmzk01hn9gjbj3g3mjah",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "doiwdrnr4w6vzs0myis2ufz84",
+      "rbId": null,
+      "matchName": "Tombense MG vs Democrata SL",
+      "homeTeam": {
+        "id": "5knj6wxpgi0m7g2jtz09md64j",
+        "name": "Tombense MG",
+        "slug": "tombense-mg"
+      },
+      "awayTeam": {
+        "id": "244mi7rky9yle6gfw2s9r133l",
+        "name": "Democrata SL",
+        "slug": "democrata-sl"
+      },
+      "matchSlug": "tombense-mg-vs-democrata-sl",
+      "seriesId": null,
+      "stageId": 93035,
+      "formatId": null,
+      "sortOrder": 38,
+      "mstUtc": 1799272800000,
+      "competitionId": "craznzmzk01hn9gjbj3g3mjah",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "dozd9m64rwyl2omtxbr4zjbx0",
+      "rbId": null,
+      "matchName": "Betim vs Uberlandia",
+      "homeTeam": {
+        "id": "8k76y9w9n4qyhlul8p1nviaui",
+        "name": "Betim",
+        "slug": "betim"
+      },
+      "awayTeam": {
+        "id": "bfthymeo1pj85406eipgmgkx1",
+        "name": "Uberlandia",
+        "slug": "uberlandia"
+      },
+      "matchSlug": "betim-vs-uberlandia",
+      "seriesId": null,
+      "stageId": 93035,
+      "formatId": null,
+      "sortOrder": 39,
+      "mstUtc": 1799274600000,
+      "competitionId": "craznzmzk01hn9gjbj3g3mjah",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "dpg0x42yipe0mobs4w24lqiok",
+      "rbId": null,
+      "matchName": "Villa Nova vs Cruzeiro MG",
+      "homeTeam": {
+        "id": "e4xfgv79zem6wtanvkkfcyi9k",
+        "name": "Villa Nova",
+        "slug": "villa-nova"
+      },
+      "awayTeam": {
+        "id": "bd6vujl7jfv4wtc8gvo1o1t5y",
+        "name": "Cruzeiro MG",
+        "slug": "cruzeiro-mg"
+      },
+      "matchSlug": "villa-nova-vs-cruzeiro-mg",
+      "seriesId": null,
+      "stageId": 93035,
+      "formatId": null,
+      "sortOrder": 40,
+      "mstUtc": 1799281800000,
+      "competitionId": "craznzmzk01hn9gjbj3g3mjah",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bn7nm5xbnpb67ck9i2g0regic",
+      "rbId": null,
+      "matchName": "Maracana CE vs Iguatu",
+      "homeTeam": {
+        "id": "azjv8kezptezsjhtg41uc3fds",
+        "name": "Maracana CE",
+        "slug": "maracana-ce"
+      },
+      "awayTeam": {
+        "id": "e6r10i3zrousv07o04aktjgf0",
+        "name": "Iguatu",
+        "slug": "iguatu"
+      },
+      "matchSlug": "maracana-ce-vs-iguatu",
+      "seriesId": null,
+      "stageId": 93008,
+      "formatId": null,
+      "sortOrder": 41,
+      "mstUtc": 1799274600000,
+      "competitionId": "dwteofckcdxa41bxw5rzalt23",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bmrhwp27o7r0vlf2mwdnupses",
+      "rbId": null,
+      "matchName": "Fortaleza CE vs Itapipoca",
+      "homeTeam": {
+        "id": "1vvaya787s5wg5geudzacya7m",
+        "name": "Fortaleza CE",
+        "slug": "fortaleza-ce"
+      },
+      "awayTeam": {
+        "id": "9jzz0e6kww3ey8hzcefdhvmqh",
+        "name": "Itapipoca",
+        "slug": "itapipoca"
+      },
+      "matchSlug": "fortaleza-ce-vs-itapipoca",
+      "seriesId": null,
+      "stageId": 93008,
+      "formatId": null,
+      "sortOrder": 42,
+      "mstUtc": 1799278200000,
+      "competitionId": "dwteofckcdxa41bxw5rzalt23",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4fh3ifhbj5ya10fhrdfj3n7ro",
+      "rbId": null,
+      "matchName": "Aparecidense vs Goianesia",
+      "homeTeam": {
+        "id": "5yiafvkcy7k65w7lrhlsv2thg",
+        "name": "Aparecidense",
+        "slug": "aparecidense"
+      },
+      "awayTeam": {
+        "id": "900hdhvt6vf1f7ri6z856meyu",
+        "name": "Goianesia",
+        "slug": "goianesia"
+      },
+      "matchSlug": "aparecidense-vs-goianesia",
+      "seriesId": null,
+      "stageId": 93114,
+      "formatId": null,
+      "sortOrder": 43,
+      "mstUtc": 1799272800000,
+      "competitionId": "960sty6j8g82423zpmtu7eaee",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4gqxzy5sia5e88wo7183r0650",
+      "rbId": null,
+      "matchName": "Jataiense vs Vila Nova",
+      "homeTeam": {
+        "id": "620an3iozmwsj5bedj2m4tejw",
+        "name": "Jataiense",
+        "slug": "jataiense"
+      },
+      "awayTeam": {
+        "id": "cwgj5vk5ms2zmt1b3zl528hoc",
+        "name": "Vila Nova",
+        "slug": "vila-nova"
+      },
+      "matchSlug": "jataiense-vs-vila-nova",
+      "seriesId": null,
+      "stageId": 93114,
+      "formatId": null,
+      "sortOrder": 44,
+      "mstUtc": 1799272800000,
+      "competitionId": "960sty6j8g82423zpmtu7eaee",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4gbqpa1z43ke2o6ri39yj10yc",
+      "rbId": null,
+      "matchName": "Goiatuba vs Rio Verde",
+      "homeTeam": {
+        "id": "49gx38u0d4h27a7yi9hz3y5rx",
+        "name": "Goiatuba",
+        "slug": "goiatuba"
+      },
+      "awayTeam": {
+        "id": "2oediog3c7qmu478p2morhwdb",
+        "name": "Rio Verde",
+        "slug": "rio-verde"
+      },
+      "matchSlug": "goiatuba-vs-rio-verde",
+      "seriesId": null,
+      "stageId": 93114,
+      "formatId": null,
+      "sortOrder": 45,
+      "mstUtc": 1799276400000,
+      "competitionId": "960sty6j8g82423zpmtu7eaee",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4h6le8idzkqe8eow1mqy73gno",
+      "rbId": null,
+      "matchName": "Atl Goianiense vs CRAC",
+      "homeTeam": {
+        "id": "441ion913h05bwxctg48884uh",
+        "name": "Atl Goianiense",
+        "slug": "atl-goianiense"
+      },
+      "awayTeam": {
+        "id": "3xa00mlbtrn82zipojfi6eu4m",
+        "name": "CRAC",
+        "slug": "crac"
+      },
+      "matchSlug": "atl-goianiense-vs-crac",
+      "seriesId": null,
+      "stageId": 93114,
+      "formatId": null,
+      "sortOrder": 46,
+      "mstUtc": 1799280900000,
+      "competitionId": "960sty6j8g82423zpmtu7eaee",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "893brcbg4mkjwqwet1b4bslck",
+      "rbId": null,
+      "matchName": "Foz Iguaçu vs Londrina PR",
+      "homeTeam": {
+        "id": "2irybgqrjzrina2j81xore3fs",
+        "name": "Foz Iguaçu",
+        "slug": "foz-igua%C3%A7u"
+      },
+      "awayTeam": {
+        "id": "2384oiijiadr9rtnttyghcpy1",
+        "name": "Londrina PR",
+        "slug": "londrina-pr"
+      },
+      "matchSlug": "foz-igua%C3%A7u-vs-londrina-pr",
+      "seriesId": null,
+      "stageId": 92968,
+      "formatId": null,
+      "sortOrder": 47,
+      "mstUtc": 1799272800000,
+      "competitionId": "3gjh0wh5rfu4yrnu6gilln9wl",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "88n6a6likqg5yt6n6qeyzlx5g",
+      "rbId": null,
+      "matchName": "Operario vs Maringa",
+      "homeTeam": {
+        "id": "20qba9uby7awmiln4c740pjv",
+        "name": "Operario",
+        "slug": "operario"
+      },
+      "awayTeam": {
+        "id": "7jl63lirxg1z294w7aj2ep7v0",
+        "name": "Maringa",
+        "slug": "maringa"
+      },
+      "matchSlug": "operario-vs-maringa",
+      "seriesId": null,
+      "stageId": 92968,
+      "formatId": null,
+      "sortOrder": 48,
+      "mstUtc": 1799278200000,
+      "competitionId": "3gjh0wh5rfu4yrnu6gilln9wl",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "3t8ywxr0cqzrfyb0xa9aezthw",
+      "rbId": null,
+      "matchName": "Apollon (K) vs Wolfsburg (K)",
+      "homeTeam": {
+        "id": "153sc7rw52n4t3rngw4mtfqgj",
+        "name": "Apollon (K)",
+        "slug": "apollon-k"
+      },
+      "awayTeam": {
+        "id": "6bl19flj1eggw2gw7sya19bof",
+        "name": "Wolfsburg (K)",
+        "slug": "wolfsburg-k"
+      },
+      "matchSlug": "apollon-k-vs-wolfsburg-k",
+      "seriesId": null,
+      "stageId": 98091,
+      "formatId": null,
+      "sortOrder": 49,
+      "mstUtc": 1799316000000,
+      "competitionId": "b5nxbvn1e9zqng5ohfqhboefg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c4qdhet3m9qg0rk90f0zuqbdg",
+      "rbId": null,
+      "matchName": "Cavalier vs Portmore",
+      "homeTeam": {
+        "id": "3v5e2q2vqn0fgqrbkz6dbfs3i",
+        "name": "Cavalier",
+        "slug": "cavalier"
+      },
+      "awayTeam": {
+        "id": "6g7gropq1hjqf4tumpj5f41sn",
+        "name": "Portmore",
+        "slug": "portmore"
+      },
+      "matchSlug": "cavalier-vs-portmore",
+      "seriesId": null,
+      "stageId": 95406,
+      "formatId": null,
+      "sortOrder": 50,
+      "mstUtc": 1799352000000,
+      "competitionId": "6lrwyoy74oz0t5udrnmuyql6a",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3377833,
+      "liveBetting": false
+    },
+    {
+      "id": "bcgwu072ul5ry30sonb5p905w",
+      "rbId": null,
+      "matchName": "Votuporanguense U20 vs Mirassol U20",
+      "homeTeam": {
+        "id": "9x40yg9gaiu4pfzw8w7k05sky",
+        "name": "Votuporanguense U20",
+        "slug": "votuporanguense-u20"
+      },
+      "awayTeam": {
+        "id": "bzsqg8gfwo8oucbi2acakrbvt",
+        "name": "Mirassol U20",
+        "slug": "mirassol-u20"
+      },
+      "matchSlug": "votuporanguense-u20-vs-mirassol-u20",
+      "seriesId": 28769,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 51,
+      "mstUtc": 1799271900000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bctzhm36lyuibl13o6ss6kt1w",
+      "rbId": null,
+      "matchName": "Paulistano MT vs Fortaleza U20",
+      "homeTeam": {
+        "id": "dspsk7sovysd76fsdr7xcb3f8",
+        "name": "Paulistano MT",
+        "slug": "paulistano-mt"
+      },
+      "awayTeam": {
+        "id": "531qfc1t9il0dmeb3f6ppaqym",
+        "name": "Fortaleza U20",
+        "slug": "fortaleza-u20"
+      },
+      "matchSlug": "paulistano-mt-vs-fortaleza-u20",
+      "seriesId": 28769,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 52,
+      "mstUtc": 1799280000000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bjt2p2enyv5bs2u1czincap78",
+      "rbId": null,
+      "matchName": "Olimpia U20 vs Bragantino U20",
+      "homeTeam": {
+        "id": "80f3ze78n56x0vd51lyfcxxpl",
+        "name": "Olimpia U20",
+        "slug": "olimpia-u20"
+      },
+      "awayTeam": {
+        "id": "6ictekj4bqf3006n3j1zyv9e5",
+        "name": "Bragantino U20",
+        "slug": "bragantino-u20"
+      },
+      "matchSlug": "olimpia-u20-vs-bragantino-u20",
+      "seriesId": 28791,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 53,
+      "mstUtc": 1799272800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bm4wtpr5vhtenbb2c9spt95p0",
+      "rbId": null,
+      "matchName": "Fluminense PI U20 vs Vitoria U20",
+      "homeTeam": {
+        "id": "b768vrs24nhsya073vvma7q7e",
+        "name": "Fluminense PI U20",
+        "slug": "fluminense-pi-u20"
+      },
+      "awayTeam": {
+        "id": "2nslnw860byii5ip2ycagf9yr",
+        "name": "Vitoria U20",
+        "slug": "vitoria-u20"
+      },
+      "matchSlug": "fluminense-pi-u20-vs-vitoria-u20",
+      "seriesId": 28792,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 54,
+      "mstUtc": 1799271900000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "blrvkykl762bhwmq289no3cic",
+      "rbId": null,
+      "matchName": "VOCEM U20 vs CSA U20",
+      "homeTeam": {
+        "id": "dgocs0ufu2wrkeqm2eeie17je",
+        "name": "VOCEM U20",
+        "slug": "vocem-u20"
+      },
+      "awayTeam": {
+        "id": "94n80ilk2nmmq68ay33di959c",
+        "name": "CSA U20",
+        "slug": "csa-u20"
+      },
+      "matchSlug": "vocem-u20-vs-csa-u20",
+      "seriesId": 28792,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 55,
+      "mstUtc": 1799280000000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bo3rl228y74qad4rlelchzxn8",
+      "rbId": null,
+      "matchName": "Grêmio P. U20 vs Bangu U20",
+      "homeTeam": {
+        "id": "7jvanhx1elvtc6u8qc0rqldzk",
+        "name": "Grêmio P. U20",
+        "slug": "gr%C3%AAmio-p-u20"
+      },
+      "awayTeam": {
+        "id": "6en6hdx7698hpxpcefi5tiyvw",
+        "name": "Bangu U20",
+        "slug": "bangu-u20"
+      },
+      "matchSlug": "gr%C3%AAmio-p-u20-vs-bangu-u20",
+      "seriesId": 28793,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 56,
+      "mstUtc": 1799271900000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bogundjbz9iqtw1cvrhk6r7ro",
+      "rbId": null,
+      "matchName": "Rio Branco U20 vs Chapecoense U20",
+      "homeTeam": {
+        "id": "4t80582vjwol6g8vm8nydzfd1",
+        "name": "Rio Branco U20",
+        "slug": "rio-branco-u20"
+      },
+      "awayTeam": {
+        "id": "ds0lya73r5woimf4r8f6ioyyh",
+        "name": "Chapecoense U20",
+        "slug": "chapecoense-u20"
+      },
+      "matchSlug": "rio-branco-u20-vs-chapecoense-u20",
+      "seriesId": 28793,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 57,
+      "mstUtc": 1799280000000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bqtc962q4jlspspiiyp88c0lw",
+      "rbId": null,
+      "matchName": "Monte Roraima U20 vs America RN U20",
+      "homeTeam": {
+        "id": "cjfaisbian073nsf7501lq8es",
+        "name": "Monte Roraima U20",
+        "slug": "monte-roraima-u20"
+      },
+      "awayTeam": {
+        "id": "2yk2p1ae945ud5p83gqogy73h",
+        "name": "America RN U20",
+        "slug": "america-rn-u20"
+      },
+      "matchSlug": "monte-roraima-u20-vs-america-rn-u20",
+      "seriesId": 28794,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 58,
+      "mstUtc": 1799272800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bssvkcvksi2ny2jyvh2sa08pg",
+      "rbId": null,
+      "matchName": "Real Soccer U20 vs Cerrado U20",
+      "homeTeam": {
+        "id": "4ugw15rf18hh6tr64i5xe5n2s",
+        "name": "Real Soccer U20",
+        "slug": "real-soccer-u20"
+      },
+      "awayTeam": {
+        "id": "86040s0c1obmm8f20pht3s36c",
+        "name": "Cerrado U20",
+        "slug": "cerrado-u20"
+      },
+      "matchSlug": "real-soccer-u20-vs-cerrado-u20",
+      "seriesId": 28795,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 59,
+      "mstUtc": 1799271900000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bt5xlr9v0a8gni92iqwc8vok4",
+      "rbId": null,
+      "matchName": "Tirol U20 vs Corinthians U20",
+      "homeTeam": {
+        "id": "39hsqnhm2kjjqep8f8j1589g",
+        "name": "Tirol U20",
+        "slug": "tirol-u20"
+      },
+      "awayTeam": {
+        "id": "50goucrprhtzi32672ftd32o8",
+        "name": "Corinthians U20",
+        "slug": "corinthians-u20"
+      },
+      "matchSlug": "tirol-u20-vs-corinthians-u20",
+      "seriesId": 28795,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 60,
+      "mstUtc": 1799280000000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bzrgtgevf8c7pw3gaxz9d7kt0",
+      "rbId": null,
+      "matchName": "JI-Parana U20 vs Bahia U20",
+      "homeTeam": {
+        "id": "arlljs7o7z99xhyc4vjd8thbt",
+        "name": "JI-Parana U20",
+        "slug": "ji-parana-u20"
+      },
+      "awayTeam": {
+        "id": "cep1xqxme277akvrj9u41zwrd",
+        "name": "Bahia U20",
+        "slug": "bahia-u20"
+      },
+      "matchSlug": "ji-parana-u20-vs-bahia-u20",
+      "seriesId": 28771,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 61,
+      "mstUtc": 1799351100000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c4t1oq28cl4apnhjvvu8a58us",
+      "rbId": null,
+      "matchName": "QFC U20 vs Botafogo U20",
+      "homeTeam": {
+        "id": "bvdp0tlkuzkhqpww25z61ma6s",
+        "name": "QFC U20",
+        "slug": "qfc-u20"
+      },
+      "awayTeam": {
+        "id": "68ggbakn6cpefwadcsvpvyxd6",
+        "name": "Botafogo U20",
+        "slug": "botafogo-u20"
+      },
+      "matchSlug": "qfc-u20-vs-botafogo-u20",
+      "seriesId": 28773,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 62,
+      "mstUtc": 1799272800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c6ru0q5pz4ai287kmecjatl3o",
+      "rbId": null,
+      "matchName": "I9 U20 vs Botafogo U20",
+      "homeTeam": {
+        "id": "2sznrjx4ruvpnh7a54pbdnv2s",
+        "name": "I9 U20",
+        "slug": "i9-u20"
+      },
+      "awayTeam": {
+        "id": "8gb5fglmwl0oza4ht6a09018p",
+        "name": "Botafogo U20",
+        "slug": "botafogo-u20"
+      },
+      "matchSlug": "i9-u20-vs-botafogo-u20",
+      "seriesId": 28774,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 63,
+      "mstUtc": 1799271900000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c74tw3jq6rnqatjae21mdck5w",
+      "rbId": null,
+      "matchName": "Uniao ABC U20 vs Coritiba U20",
+      "homeTeam": {
+        "id": "ad9zfspygw4fc89tn7w0iq8db",
+        "name": "Uniao ABC U20",
+        "slug": "uniao-abc-u20"
+      },
+      "awayTeam": {
+        "id": "dvldmpiipqxzl5pmm3r2vidkx",
+        "name": "Coritiba U20",
+        "slug": "coritiba-u20"
+      },
+      "matchSlug": "uniao-abc-u20-vs-coritiba-u20",
+      "seriesId": 28774,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 64,
+      "mstUtc": 1799280000000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c93gh57oiahhcluzd5tp0q9ec",
+      "rbId": null,
+      "matchName": "Capitao Poço U20 vs Sao Paulo U20",
+      "homeTeam": {
+        "id": "9rk1oab2m28h3sgjlahfuowt0",
+        "name": "Capitao Poço U20",
+        "slug": "capitao-po%C3%A7o-u20"
+      },
+      "awayTeam": {
+        "id": "6ul8wzzjpkjusdsz5ueosaugn",
+        "name": "Sao Paulo U20",
+        "slug": "sao-paulo-u20"
+      },
+      "matchSlug": "capitao-po%C3%A7o-u20-vs-sao-paulo-u20",
+      "seriesId": 28775,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 65,
+      "mstUtc": 1799352000000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "cdrqtvzw6kw6rr0qw01dnqkno",
+      "rbId": null,
+      "matchName": "Cosmopolitano U20 vs Agua Santa U20",
+      "homeTeam": {
+        "id": "d9vqbcy4jzftkvjoeb52lh638",
+        "name": "Cosmopolitano U20",
+        "slug": "cosmopolitano-u20"
+      },
+      "awayTeam": {
+        "id": "1cv3gxm1bgzef5t3apebwsnb4",
+        "name": "Agua Santa U20",
+        "slug": "agua-santa-u20"
+      },
+      "matchSlug": "cosmopolitano-u20-vs-agua-santa-u20",
+      "seriesId": 28777,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 66,
+      "mstUtc": 1799322300000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "ce4p7no8x6ivpqc6qnlmss3ro",
+      "rbId": null,
+      "matchName": "Madureira U20 vs Remo U20",
+      "homeTeam": {
+        "id": "cn1b957howmudxzrr20es0s89",
+        "name": "Madureira U20",
+        "slug": "madureira-u20"
+      },
+      "awayTeam": {
+        "id": "dyyhshfmcj1ntkhata83heu2f",
+        "name": "Remo U20",
+        "slug": "remo-u20"
+      },
+      "matchSlug": "madureira-u20-vs-remo-u20",
+      "seriesId": 28777,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 67,
+      "mstUtc": 1799344800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "cifjidsj5jf5nr1iifb8f9iqc",
+      "rbId": null,
+      "matchName": "Campo Grande vs Ceara U20",
+      "homeTeam": {
+        "id": "d3pxk66qj48v16ypfury883ys",
+        "name": "Campo Grande",
+        "slug": "campo-grande"
+      },
+      "awayTeam": {
+        "id": "elrxpal3uhlyeqtelcy5pll47",
+        "name": "Ceara U20",
+        "slug": "ceara-u20"
+      },
+      "matchSlug": "campo-grande-vs-ceara-u20",
+      "seriesId": 28779,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 69,
+      "mstUtc": 1799350200000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "cismn5lo8jgmehlywj4nqm1as",
+      "rbId": null,
+      "matchName": "Flamengo U20 vs Piracicaba U20",
+      "homeTeam": {
+        "id": "e3ftnq3prc98akdn2wldku64x",
+        "name": "Flamengo U20",
+        "slug": "flamengo-u20"
+      },
+      "awayTeam": {
+        "id": "34vnbm7frnb3epg6d6un6sfdl",
+        "name": "Piracicaba U20",
+        "slug": "piracicaba-u20"
+      },
+      "matchSlug": "flamengo-u20-vs-piracicaba-u20",
+      "seriesId": 28779,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 68,
+      "mstUtc": 1799344800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "ckryo6v2fvmtuxq1yz5ectrtg",
+      "rbId": null,
+      "matchName": "3º Milênio vs Portuguesa U20",
+      "homeTeam": {
+        "id": "a5eanksxhs2vchzxujp9w6f4k",
+        "name": "3º Milênio",
+        "slug": "3%C2%BA-mil%C3%AAnio"
+      },
+      "awayTeam": {
+        "id": "df7x709xjq4tgprrkq457mw84",
+        "name": "Portuguesa U20",
+        "slug": "portuguesa-u20"
+      },
+      "matchSlug": "3%C2%BA-mil%C3%AAnio-vs-portuguesa-u20",
+      "seriesId": 28781,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 70,
+      "mstUtc": 1799351100000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "cpg2uij8nees3qz6uiyxy6hw4",
+      "rbId": null,
+      "matchName": "Sobradinho U20 vs America U20",
+      "homeTeam": {
+        "id": "bl1ha5v3025b4auwrk40i0ftq",
+        "name": "Sobradinho U20",
+        "slug": "sobradinho-u20"
+      },
+      "awayTeam": {
+        "id": "80oo1z57qoq0sctk1325r0fyw",
+        "name": "America U20",
+        "slug": "america-u20"
+      },
+      "matchSlug": "sobradinho-u20-vs-america-u20",
+      "seriesId": 28783,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 71,
+      "mstUtc": 1799322300000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "cpt6lhu79zz6ijuukwgfrzdhw",
+      "rbId": null,
+      "matchName": "IAC U20 vs Ferroviaria U20",
+      "homeTeam": {
+        "id": "crapt4mqbibefdrwjknzfpyj8",
+        "name": "IAC U20",
+        "slug": "iac-u20"
+      },
+      "awayTeam": {
+        "id": "b7ba6pr77mhte3h9epngw6t8o",
+        "name": "Ferroviaria U20",
+        "slug": "ferroviaria-u20"
+      },
+      "matchSlug": "iac-u20-vs-ferroviaria-u20",
+      "seriesId": 28783,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 72,
+      "mstUtc": 1799344800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "cuga4t832d2kpxi3ra3s078d0",
+      "rbId": null,
+      "matchName": "ACG U20 vs Sao Jose EC U20",
+      "homeTeam": {
+        "id": "487z4vfn15wmz0ib622fu6k9g",
+        "name": "ACG U20",
+        "slug": "acg-u20"
+      },
+      "awayTeam": {
+        "id": "bvo4yst7ts3d7bd9b3oy2fs",
+        "name": "Sao Jose EC U20",
+        "slug": "sao-jose-ec-u20"
+      },
+      "matchSlug": "acg-u20-vs-sao-jose-ec-u20",
+      "seriesId": 28785,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 73,
+      "mstUtc": 1799344800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "cypffnwvqlhqiuznoao1wwbh0",
+      "rbId": null,
+      "matchName": "Sao Paulo AP U20 vs Juventude U20",
+      "homeTeam": {
+        "id": "3mr8214v05n25df74zgvnn696",
+        "name": "Sao Paulo AP U20",
+        "slug": "sao-paulo-ap-u20"
+      },
+      "awayTeam": {
+        "id": "65byvto7j2jl9abfc2fvoehmf",
+        "name": "Juventude U20",
+        "slug": "juventude-u20"
+      },
+      "matchSlug": "sao-paulo-ap-u20-vs-juventude-u20",
+      "seriesId": 28787,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 74,
+      "mstUtc": 1799351100000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "d5oyxycypc9w0jvpxy62h6x3o",
+      "rbId": null,
+      "matchName": "Nacional U20 vs Bernardo U20",
+      "homeTeam": {
+        "id": "b40dldq2c96a8jzu7pcq7xsex",
+        "name": "Nacional U20",
+        "slug": "nacional-u20"
+      },
+      "awayTeam": {
+        "id": "70ba08ruxnu8x99vgwcgubi85",
+        "name": "Bernardo U20",
+        "slug": "bernardo-u20"
+      },
+      "matchSlug": "nacional-u20-vs-bernardo-u20",
+      "seriesId": 28797,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 75,
+      "mstUtc": 1799322300000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "d62ndsn9t64363ybto9w8dlhw",
+      "rbId": null,
+      "matchName": "Patriotas U20 vs Recife U20",
+      "homeTeam": {
+        "id": "efrixg0x5m90p0liaoomkucd0",
+        "name": "Patriotas U20",
+        "slug": "patriotas-u20"
+      },
+      "awayTeam": {
+        "id": "7os1cm41l3lovmpz5y9iqof3k",
+        "name": "Recife U20",
+        "slug": "recife-u20"
+      },
+      "matchSlug": "patriotas-u20-vs-recife-u20",
+      "seriesId": 28797,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 76,
+      "mstUtc": 1799344800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "dcp75bpec2ogybtyfeo70lh5g",
+      "rbId": null,
+      "matchName": "Paysandu U20 vs Atletico GO U20",
+      "homeTeam": {
+        "id": "af6f6nife5kcjdkeurqrk427s",
+        "name": "Paysandu U20",
+        "slug": "paysandu-u20"
+      },
+      "awayTeam": {
+        "id": "awg98ukkvp3ia8iln6l297vo4",
+        "name": "Atletico GO U20",
+        "slug": "atletico-go-u20"
+      },
+      "matchSlug": "paysandu-u20-vs-atletico-go-u20",
+      "seriesId": 28800,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 77,
+      "mstUtc": 1799322300000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "dd23h60xjot3gqmokd40j1uz8",
+      "rbId": null,
+      "matchName": "Ibrachina U20 vs Brasiliense U20",
+      "homeTeam": {
+        "id": "60xw1axqg71tnjqx27n1vbv9w",
+        "name": "Ibrachina U20",
+        "slug": "ibrachina-u20"
+      },
+      "awayTeam": {
+        "id": "9tbg0q7szvx89lzpvjwzbm13o",
+        "name": "Brasiliense U20",
+        "slug": "brasiliense-u20"
+      },
+      "matchSlug": "ibrachina-u20-vs-brasiliense-u20",
+      "seriesId": 28800,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 78,
+      "mstUtc": 1799344800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "gn09afbqza0mjrq19vr8zh90",
+      "rbId": null,
+      "matchName": "Persekabpas vs Perseden",
+      "homeTeam": {
+        "id": "z25f58s2qbnbm4il96vdz35e",
+        "name": "Persekabpas",
+        "slug": "persekabpas"
+      },
+      "awayTeam": {
+        "id": "1qcntguu5cbd8h0fscs6a2gwd",
+        "name": "Perseden",
+        "slug": "perseden"
+      },
+      "matchSlug": "persekabpas-vs-perseden",
+      "seriesId": 28854,
+      "stageId": 92824,
+      "formatId": null,
+      "sortOrder": 79,
+      "mstUtc": 1799310600000,
+      "competitionId": "3rgsage2x9nj6c7220m08ll3o",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "g9ufrkotfhtz26nqcicqx5w4",
+      "rbId": null,
+      "matchName": "Persipal vs PSN Ngada",
+      "homeTeam": {
+        "id": "475tr55acy91f7uca7z5fcmzu",
+        "name": "Persipal",
+        "slug": "persipal"
+      },
+      "awayTeam": {
+        "id": "aysjrca6z3gl9zjy8yhk4p4b8",
+        "name": "PSN Ngada",
+        "slug": "psn-ngada"
+      },
+      "matchSlug": "persipal-vs-psn-ngada",
+      "seriesId": 28854,
+      "stageId": 92824,
+      "formatId": null,
+      "sortOrder": 80,
+      "mstUtc": 1799310600000,
+      "competitionId": "3rgsage2x9nj6c7220m08ll3o",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "285ptc704wz43v9am8bxl3uhg",
+      "rbId": null,
+      "matchName": "ASA (K) vs H. Ra'anana (K)",
+      "homeTeam": {
+        "id": "2v7i8d3n1ilpiiquzdgzu54k8",
+        "name": "ASA (K)",
+        "slug": "asa-k"
+      },
+      "awayTeam": {
+        "id": "8pa1jfz0yxbo9iyk2m2s67t5l",
+        "name": "H. Ra'anana (K)",
+        "slug": "h-raanana-k"
+      },
+      "matchSlug": "asa-k-vs-h-raanana-k",
+      "seriesId": null,
+      "stageId": 95134,
+      "formatId": null,
+      "sortOrder": 81,
+      "mstUtc": 1799337600000,
+      "competitionId": "55wk5bkpezt6g1idk4yl7rpaj",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "28g2s5g9sjq86lxxp3hurvz10",
+      "rbId": null,
+      "matchName": "B. Netanya (K) vs H Jerusalem (K)",
+      "homeTeam": {
+        "id": "8q93zoci83rdl46fjcuvzumtb",
+        "name": "B. Netanya (K)",
+        "slug": "b-netanya-k"
+      },
+      "awayTeam": {
+        "id": "d95jryzgbvn45b7708it4df6c",
+        "name": "H Jerusalem (K)",
+        "slug": "h-jerusalem-k"
+      },
+      "matchSlug": "b-netanya-k-vs-h-jerusalem-k",
+      "seriesId": null,
+      "stageId": 95134,
+      "formatId": null,
+      "sortOrder": 82,
+      "mstUtc": 1799337600000,
+      "competitionId": "55wk5bkpezt6g1idk4yl7rpaj",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "27vk6qqa8edbuub9825j0rspg",
+      "rbId": null,
+      "matchName": "M. Holon (K) vs Kiryat Gat (K)",
+      "homeTeam": {
+        "id": "7mfjq0o0rsqctjjcuy3xsmz4v",
+        "name": "M. Holon (K)",
+        "slug": "m-holon-k"
+      },
+      "awayTeam": {
+        "id": "3okjyfpz5oyx1sz3udhixytxi",
+        "name": "Kiryat Gat (K)",
+        "slug": "kiryat-gat-k"
+      },
+      "matchSlug": "m-holon-k-vs-kiryat-gat-k",
+      "seriesId": null,
+      "stageId": 95134,
+      "formatId": null,
+      "sortOrder": 83,
+      "mstUtc": 1799337600000,
+      "competitionId": "55wk5bkpezt6g1idk4yl7rpaj",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "28pz0izrkgueg7ltl0pvgh9g4",
+      "rbId": null,
+      "matchName": "MK Hadera (K) vs H. Tel Aviv (K)",
+      "homeTeam": {
+        "id": "5no7dqie3x355xfdp6jybcbll",
+        "name": "MK Hadera (K)",
+        "slug": "mk-hadera-k"
+      },
+      "awayTeam": {
+        "id": "8eh0ndg2e5m1748c56l01ocgk",
+        "name": "H. Tel Aviv (K)",
+        "slug": "h-tel-aviv-k"
+      },
+      "matchSlug": "mk-hadera-k-vs-h-tel-aviv-k",
+      "seriesId": null,
+      "stageId": 95134,
+      "formatId": null,
+      "sortOrder": 84,
+      "mstUtc": 1799337600000,
+      "competitionId": "55wk5bkpezt6g1idk4yl7rpaj",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    }
+  ],
+  "odds": {},
+  "mackolikMatches": [
+    {
+      "id": "5s75i58b6bfzf36hqmgdoxi50",
+      "rbId": null,
+      "matchName": "Man. United vs Newcastle",
+      "homeTeam": {
+        "id": "6eqit8ye8aomdsrrq0hk3v7gh",
+        "name": "Man. United",
+        "slug": "man-united"
+      },
+      "awayTeam": {
+        "id": "7vn2i2kd35zuetw6b38gw9jsz",
+        "name": "Newcastle",
+        "slug": "newcastle"
+      },
+      "matchSlug": "man-united-vs-newcastle",
+      "seriesId": null,
+      "stageId": 94794,
+      "formatId": null,
+      "sortOrder": 0,
+      "mstUtc": 1799352000000,
+      "competitionId": "2kwbbcootiqqgmrzs6o5inle5",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8cvhe824y1x0kiavsgyfztjbo",
+      "rbId": null,
+      "matchName": "Sassuolo vs Udinese",
+      "homeTeam": {
+        "id": "6tuibxq39fdryu8ou06wcm0q3",
+        "name": "Sassuolo",
+        "slug": "sassuolo"
+      },
+      "awayTeam": {
+        "id": "dxq76zcvnokq07cszdx0i6kve",
+        "name": "Udinese",
+        "slug": "udinese"
+      },
+      "matchSlug": "sassuolo-vs-udinese",
+      "seriesId": null,
+      "stageId": 95212,
+      "formatId": null,
+      "sortOrder": 1,
+      "mstUtc": 1799343000000,
+      "competitionId": "1r097lpxe0xn03ihb7wi98kao",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8ckl40dy4d46dysr6hulkzzf8",
+      "rbId": null,
+      "matchName": "Napoli vs Cagliari",
+      "homeTeam": {
+        "id": "gi0l1habji5hpgar77dl5jqe",
+        "name": "Napoli",
+        "slug": "napoli"
+      },
+      "awayTeam": {
+        "id": "5rwlg5cfv1hu7yf0ek1zxpzy3",
+        "name": "Cagliari",
+        "slug": "cagliari"
+      },
+      "matchSlug": "napoli-vs-cagliari",
+      "seriesId": null,
+      "stageId": 95212,
+      "formatId": null,
+      "sortOrder": 2,
+      "mstUtc": 1799351100000,
+      "competitionId": "1r097lpxe0xn03ihb7wi98kao",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "5hdboepfp2fss944v5ki4bk0k",
+      "rbId": null,
+      "matchName": "S. Arabistan vs Filistin",
+      "homeTeam": {
+        "id": "9l4imoomrnyceg5u3kdxf5l5r",
+        "name": "S. Arabistan",
+        "slug": "s-arabistan"
+      },
+      "awayTeam": {
+        "id": "9277i8bnnubzxh74pgxwkjkjv",
+        "name": "Filistin",
+        "slug": "filistin"
+      },
+      "matchSlug": "s-arabistan-vs-filistin",
+      "seriesId": 24888,
+      "stageId": 80408,
+      "formatId": null,
+      "sortOrder": 3,
+      "mstUtc": 1799341200000,
+      "competitionId": "93i7thp7zi0ympyt6l8aa1r2i",
+      "periodId": null,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "state",
+      "state": "pre",
+      "substate": "postponed",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": "ERT",
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "2c0z93fdfm6zpe3z1ba1a934k",
+      "rbId": null,
+      "matchName": "Castellon vs Real Betis",
+      "homeTeam": {
+        "id": "5ziakdomggtzs5xqnb50jpi5o",
+        "name": "Castellon",
+        "slug": "castellon"
+      },
+      "awayTeam": {
+        "id": "ah8dala7suqqkj04n2l8xz4zd",
+        "name": "Real Betis",
+        "slug": "real-betis"
+      },
+      "matchSlug": "castellon-vs-real-betis",
+      "seriesId": null,
+      "stageId": 93475,
+      "formatId": null,
+      "sortOrder": 4,
+      "mstUtc": 1799344800000,
+      "competitionId": "apdwh753fupxheygs8seahh7x",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "13qunje8yq6upvyqo6v555lp0",
+      "rbId": null,
+      "matchName": "Tenerife vs Sevilla",
+      "homeTeam": {
+        "id": "c2v5gyres2yaemc7t3ns323bj",
+        "name": "Tenerife",
+        "slug": "tenerife"
+      },
+      "awayTeam": {
+        "id": "10eyb18v5puw4ez03ocaug09m",
+        "name": "Sevilla",
+        "slug": "sevilla"
+      },
+      "matchSlug": "tenerife-vs-sevilla",
+      "seriesId": null,
+      "stageId": 93475,
+      "formatId": null,
+      "sortOrder": 5,
+      "mstUtc": 1799348400000,
+      "competitionId": "apdwh753fupxheygs8seahh7x",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "dus78lxid4g4qru20tmkj7kes",
+      "rbId": null,
+      "matchName": "Sporting Gijon vs Barcelona",
+      "homeTeam": {
+        "id": "9wfi6tgumbrnkp72z8zab89kr",
+        "name": "Sporting Gijon",
+        "slug": "sporting-gijon"
+      },
+      "awayTeam": {
+        "id": "agh9ifb2mw3ivjusgedj7c3fe",
+        "name": "Barcelona",
+        "slug": "barcelona"
+      },
+      "matchSlug": "sporting-gijon-vs-barcelona",
+      "seriesId": null,
+      "stageId": 93475,
+      "formatId": null,
+      "sortOrder": 6,
+      "mstUtc": 1799352000000,
+      "competitionId": "apdwh753fupxheygs8seahh7x",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4d3gw21bsv0m3685d76t4am1g",
+      "rbId": null,
+      "matchName": "Valencia vs Alaves",
+      "homeTeam": {
+        "id": "ba5e91hjacvma2sjvixn00pjo",
+        "name": "Valencia",
+        "slug": "valencia"
+      },
+      "awayTeam": {
+        "id": "4dtdjgnpdq9uw4sdutti0vaar",
+        "name": "Alaves",
+        "slug": "alaves"
+      },
+      "matchSlug": "valencia-vs-alaves",
+      "seriesId": null,
+      "stageId": 93475,
+      "formatId": null,
+      "sortOrder": 7,
+      "mstUtc": 1799352000000,
+      "competitionId": "apdwh753fupxheygs8seahh7x",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8yezz7ac5z2o8m284m1bmhbf8",
+      "rbId": null,
+      "matchName": "Al Fayha vs Neom",
+      "homeTeam": {
+        "id": "ebcxfnmnxrxvv6lcjsahgd38j",
+        "name": "Al Fayha",
+        "slug": "al-fayha"
+      },
+      "awayTeam": {
+        "id": "3syp26wx3cg4oraxo38b58e22",
+        "name": "Neom",
+        "slug": "neom"
+      },
+      "matchSlug": "al-fayha-vs-neom",
+      "seriesId": null,
+      "stageId": 95033,
+      "formatId": null,
+      "sortOrder": 8,
+      "mstUtc": 1799328900000,
+      "competitionId": "ea0h6cf3bhl698hkxhpulh2zz",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8zcuqwx19sw2k0vbgyx6lv4lw",
+      "rbId": null,
+      "matchName": "Al Kholood vs Al Ittihad",
+      "homeTeam": {
+        "id": "3eha2sarrs9ttx6mnxl92wacq",
+        "name": "Al Kholood",
+        "slug": "al-kholood"
+      },
+      "awayTeam": {
+        "id": "2kzl64gp8x37bon8tyxojqrr1",
+        "name": "Al Ittihad",
+        "slug": "al-ittihad"
+      },
+      "matchSlug": "al-kholood-vs-al-ittihad",
+      "seriesId": null,
+      "stageId": 95033,
+      "formatId": null,
+      "sortOrder": 9,
+      "mstUtc": 1799334600000,
+      "competitionId": "ea0h6cf3bhl698hkxhpulh2zz",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "8y3l7jctl5arc1m50hl39c4d0",
+      "rbId": null,
+      "matchName": "Al Fateh vs Al Nassr",
+      "homeTeam": {
+        "id": "aekjg4wbxaixtwu4aicmiju92",
+        "name": "Al Fateh",
+        "slug": "al-fateh"
+      },
+      "awayTeam": {
+        "id": "57jcqe38hakh2hfit2zsogsb",
+        "name": "Al Nassr",
+        "slug": "al-nassr"
+      },
+      "matchSlug": "al-fateh-vs-al-nassr",
+      "seriesId": null,
+      "stageId": 95033,
+      "formatId": null,
+      "sortOrder": 10,
+      "mstUtc": 1799339400000,
+      "competitionId": "ea0h6cf3bhl698hkxhpulh2zz",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "50mhwatlk6e598dn73jmg2cyc",
+      "rbId": null,
+      "matchName": "Agro vs Bare",
+      "homeTeam": {
+        "id": "2r7nsp027vhai4n9f9z7iakus",
+        "name": "Agro",
+        "slug": "agro"
+      },
+      "awayTeam": {
+        "id": "5v5hex3p2apb4mhczgmplhda9",
+        "name": "Bare",
+        "slug": "bare"
+      },
+      "matchSlug": "agro-vs-bare",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 11,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4zoa76kpvgtn8j3g487w814pg",
+      "rbId": null,
+      "matchName": "Castanhal vs São José AP",
+      "homeTeam": {
+        "id": "aps5zwp3k5eob3jyaf9yx9tzl",
+        "name": "Castanhal",
+        "slug": "castanhal"
+      },
+      "awayTeam": {
+        "id": "3273ls9lxxzfjpuspyuk22m98",
+        "name": "São José AP",
+        "slug": "s%C3%A3o-jos%C3%A9-ap"
+      },
+      "matchSlug": "castanhal-vs-s%C3%A3o-jos%C3%A9-ap",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 12,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "50dyffsklidfxejoepuij79ck",
+      "rbId": null,
+      "matchName": "CSE vs Potiguar M",
+      "homeTeam": {
+        "id": "dsm29z0hmbvimd44l4wwslmr2",
+        "name": "CSE",
+        "slug": "cse"
+      },
+      "awayTeam": {
+        "id": "f374lin22ah9i21cvmnolkizn",
+        "name": "Potiguar M",
+        "slug": "potiguar-m"
+      },
+      "matchSlug": "cse-vs-potiguar-m",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 13,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4zww5iexddgxllz9m1js2jv2s",
+      "rbId": null,
+      "matchName": "Icasa vs Decisão",
+      "homeTeam": {
+        "id": "8t133itkfehrd7mu5yi1ab7m8",
+        "name": "Icasa",
+        "slug": "icasa"
+      },
+      "awayTeam": {
+        "id": "1ebxftdrz23uyai0hh74twvkl",
+        "name": "Decisão",
+        "slug": "decis%C3%A3o"
+      },
+      "matchSlug": "icasa-vs-decis%C3%A3o",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 14,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "51ciua4o9e6f3y555rc2164no",
+      "rbId": null,
+      "matchName": "Jequie vs North",
+      "homeTeam": {
+        "id": "4ulnzmsysjbah858b9y8pivxt",
+        "name": "Jequie",
+        "slug": "jequie"
+      },
+      "awayTeam": {
+        "id": "dg3qks27l4wfcxrl0f01tv3tg",
+        "name": "North",
+        "slug": "north"
+      },
+      "matchSlug": "jequie-vs-north",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 15,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "52as1rm3d59w614j2d6m7q784",
+      "rbId": null,
+      "matchName": "Naviraiense vs Independente",
+      "homeTeam": {
+        "id": "dewwd7v1onf23npgdctitxjjt",
+        "name": "Naviraiense",
+        "slug": "naviraiense"
+      },
+      "awayTeam": {
+        "id": "au0erfgelna8kmuckk1an53ze",
+        "name": "Independente",
+        "slug": "independente"
+      },
+      "matchSlug": "naviraiense-vs-independente",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 16,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "513k8lz4ipplkq4j5hzh6nf2s",
+      "rbId": null,
+      "matchName": "Parana vs Novo Hamburgo",
+      "homeTeam": {
+        "id": "3jq52wgsalaejh9iim0ed6z0c",
+        "name": "Parana",
+        "slug": "parana"
+      },
+      "awayTeam": {
+        "id": "6899kw2ml2wyqzm0bdprer3ax",
+        "name": "Novo Hamburgo",
+        "slug": "novo-hamburgo"
+      },
+      "matchSlug": "parana-vs-novo-hamburgo",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 17,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4zfr3jczg9jloy0ms7jf4uhw4",
+      "rbId": null,
+      "matchName": "Rondoniense vs Rio Branco",
+      "homeTeam": {
+        "id": "bx4gjkrota114yupj6kde7xha",
+        "name": "Rondoniense",
+        "slug": "rondoniense"
+      },
+      "awayTeam": {
+        "id": "bygolvlsdmbla57reaka9zk1c",
+        "name": "Rio Branco",
+        "slug": "rio-branco"
+      },
+      "matchSlug": "rondoniense-vs-rio-branco",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 18,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4yn31x5pbd4vwsk0llkk6ugpg",
+      "rbId": null,
+      "matchName": "Vitoria vs Porto",
+      "homeTeam": {
+        "id": "6rwav0fg9nkz157l5w6hson76",
+        "name": "Vitoria",
+        "slug": "vitoria"
+      },
+      "awayTeam": {
+        "id": "9p4sfs1xmkl4iwtv73oilnkt0",
+        "name": "Porto",
+        "slug": "porto"
+      },
+      "matchSlug": "vitoria-vs-porto",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 19,
+      "mstUtc": 1799274600000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "52jbzamxeozsei4xn5qvi10d0",
+      "rbId": null,
+      "matchName": "Bangu vs Uniao Sao Joao",
+      "homeTeam": {
+        "id": "egictjl87n47uk3qjzy8wb86u",
+        "name": "Bangu",
+        "slug": "bangu"
+      },
+      "awayTeam": {
+        "id": "9a2z9o1cicj0by2oo9rkvften",
+        "name": "Uniao Sao Joao",
+        "slug": "uniao-sao-joao"
+      },
+      "matchSlug": "bangu-vs-uniao-sao-joao",
+      "seriesId": null,
+      "stageId": 98610,
+      "formatId": null,
+      "sortOrder": 20,
+      "mstUtc": 1799281800000,
+      "competitionId": "er5745q30wnr8jv9nr863omzg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "gc4nhf0147x2zn1o5ck726tw",
+      "rbId": null,
+      "matchName": "Al-Sailiya vs Al-Shahaniya",
+      "homeTeam": {
+        "id": "f02vvvnk96ayu9y7qubrjwqcv",
+        "name": "Al-Sailiya",
+        "slug": "al-sailiya"
+      },
+      "awayTeam": {
+        "id": "cwpjyxfnrkd8q4anxjbhqff5g",
+        "name": "Al-Shahaniya",
+        "slug": "al-shahaniya"
+      },
+      "matchSlug": "al-sailiya-vs-al-shahaniya",
+      "seriesId": null,
+      "stageId": 93628,
+      "formatId": null,
+      "sortOrder": 21,
+      "mstUtc": 1799332200000,
+      "competitionId": "xaouuwuk8qyhv1libkeexwjh",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "gpq8ejkzskiq0aowo7c0q710",
+      "rbId": null,
+      "matchName": "Lusail City vs Al Ahli Doha",
+      "homeTeam": {
+        "id": "5a44o1t7sto160javdivqxox6",
+        "name": "Lusail City",
+        "slug": "lusail-city"
+      },
+      "awayTeam": {
+        "id": "1yzrbcem7jruaxh304gxqpzvy",
+        "name": "Al Ahli Doha",
+        "slug": "al-ahli-doha"
+      },
+      "matchSlug": "lusail-city-vs-al-ahli-doha",
+      "seriesId": null,
+      "stageId": 93628,
+      "formatId": null,
+      "sortOrder": 22,
+      "mstUtc": 1799339400000,
+      "competitionId": "xaouuwuk8qyhv1libkeexwjh",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "9m7sssk52vdnle9k3x8cjznro",
+      "rbId": null,
+      "matchName": "Al Ittihad K. vs Dubai",
+      "homeTeam": {
+        "id": "djdso06gmsozbzspxyc1jes3n",
+        "name": "Al Ittihad K.",
+        "slug": "al-ittihad-k"
+      },
+      "awayTeam": {
+        "id": "bpcx1mb1xyi7zitu1w7guh5w4",
+        "name": "Dubai",
+        "slug": "dubai"
+      },
+      "matchSlug": "al-ittihad-k-vs-dubai",
+      "seriesId": null,
+      "stageId": 93800,
+      "formatId": null,
+      "sortOrder": 23,
+      "mstUtc": 1799326800000,
+      "competitionId": "89v3ukjpui1gashsz3i1vphfa",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "9lwid7hwm5lpp0q1edaf3r95g",
+      "rbId": null,
+      "matchName": "Al Jazira vs Ajman Club",
+      "homeTeam": {
+        "id": "eeo0oyic9zoehntmfkchsgvg",
+        "name": "Al Jazira",
+        "slug": "al-jazira"
+      },
+      "awayTeam": {
+        "id": "dxtxxgsz4eqiqs9c5l9qe3uf9",
+        "name": "Ajman Club",
+        "slug": "ajman-club"
+      },
+      "matchSlug": "al-jazira-vs-ajman-club",
+      "seriesId": null,
+      "stageId": 93800,
+      "formatId": null,
+      "sortOrder": 24,
+      "mstUtc": 1799326800000,
+      "competitionId": "89v3ukjpui1gashsz3i1vphfa",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "9mgaj2mcma2ys1m3f29vepclw",
+      "rbId": null,
+      "matchName": "Al Nasr Dubai vs Al Dhafra",
+      "homeTeam": {
+        "id": "a2xvg4kgk3vstz9xumhvuk614",
+        "name": "Al Nasr Dubai",
+        "slug": "al-nasr-dubai"
+      },
+      "awayTeam": {
+        "id": "9wkvmovbahy9zam7zzp70pv7s",
+        "name": "Al Dhafra",
+        "slug": "al-dhafra"
+      },
+      "matchSlug": "al-nasr-dubai-vs-al-dhafra",
+      "seriesId": null,
+      "stageId": 93800,
+      "formatId": null,
+      "sortOrder": 25,
+      "mstUtc": 1799336700000,
+      "competitionId": "89v3ukjpui1gashsz3i1vphfa",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "9mom7syjn0u63151bedmsm4us",
+      "rbId": null,
+      "matchName": "Shabab Al Ahli vs Al Wahda",
+      "homeTeam": {
+        "id": "1kggiuykohnpydzu0k5zfw5uf",
+        "name": "Shabab Al Ahli",
+        "slug": "shabab-al-ahli"
+      },
+      "awayTeam": {
+        "id": "30tmm839tnyrdjpok8apl2goz",
+        "name": "Al Wahda",
+        "slug": "al-wahda"
+      },
+      "matchSlug": "shabab-al-ahli-vs-al-wahda",
+      "seriesId": null,
+      "stageId": 93800,
+      "formatId": null,
+      "sortOrder": 26,
+      "mstUtc": 1799336700000,
+      "competitionId": "89v3ukjpui1gashsz3i1vphfa",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "9l8mq9o4b00aoj0pp0ly6td78",
+      "rbId": null,
+      "matchName": "Punjab vs Inter Kashi",
+      "homeTeam": {
+        "id": "8uacz8yrceknwsreon4rb5i8o",
+        "name": "Punjab",
+        "slug": "punjab"
+      },
+      "awayTeam": {
+        "id": "dxnec9qy01sniauygt93zs4r8",
+        "name": "Inter Kashi",
+        "slug": "inter-kashi"
+      },
+      "matchSlug": "punjab-vs-inter-kashi",
+      "seriesId": null,
+      "stageId": 95110,
+      "formatId": null,
+      "sortOrder": 27,
+      "mstUtc": 1799330400000,
+      "competitionId": "3oa9e03e7w9nr8kqwqc3tlqz9",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "55cp9el1rh4hgf8q0dbxboyz8",
+      "rbId": null,
+      "matchName": "Wolfsburg vs Ararat-Armenia",
+      "homeTeam": {
+        "id": "a8l3w3n0j99qjlsxj3jnmgkz1",
+        "name": "Wolfsburg",
+        "slug": "wolfsburg"
+      },
+      "awayTeam": {
+        "id": "e3c3aotjsfoewbuow17vqm0kq",
+        "name": "Ararat-Armenia",
+        "slug": "ararat-armenia"
+      },
+      "matchSlug": "wolfsburg-vs-ararat-armenia",
+      "seriesId": null,
+      "stageId": 98089,
+      "formatId": null,
+      "sortOrder": 28,
+      "mstUtc": 1799325000000,
+      "competitionId": "4nidzmunvpvxk1ir9b6m8mpay",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "37g59ru8hh2s6hxo36isoza50",
+      "rbId": null,
+      "matchName": "Dempo vs Gokulam",
+      "homeTeam": {
+        "id": "bscpjkg2gzmyekfktvzlxeo0a",
+        "name": "Dempo",
+        "slug": "dempo"
+      },
+      "awayTeam": {
+        "id": "dnn5r7lwv4u9wzna8z1as2g6i",
+        "name": "Gokulam",
+        "slug": "gokulam"
+      },
+      "matchSlug": "dempo-vs-gokulam",
+      "seriesId": null,
+      "stageId": 94872,
+      "formatId": null,
+      "sortOrder": 29,
+      "mstUtc": 1799317800000,
+      "competitionId": "4pohvulrkgzx38eoqse6b5cdg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c52fga274vsqwnevplw968ems",
+      "rbId": null,
+      "matchName": "Cagliari U20 vs Cesena U20",
+      "homeTeam": {
+        "id": "9eztp6zs80syhl5lnv9wlrgnw",
+        "name": "Cagliari U20",
+        "slug": "cagliari-u20"
+      },
+      "awayTeam": {
+        "id": "36hsqsyf5cmlnh2pyw5n58dz2",
+        "name": "Cesena U20",
+        "slug": "cesena-u20"
+      },
+      "matchSlug": "cagliari-u20-vs-cesena-u20",
+      "seriesId": null,
+      "stageId": 95561,
+      "formatId": null,
+      "sortOrder": 30,
+      "mstUtc": 1799319600000,
+      "competitionId": "65ggsqdi6drpa4m8y3gkll25k",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c60n68ti51llwvy9ywirc2j9w",
+      "rbId": null,
+      "matchName": "Inter U20 vs Lecce U20",
+      "homeTeam": {
+        "id": "bopjogodm0eg23ccmm8cal124",
+        "name": "Inter U20",
+        "slug": "inter-u20"
+      },
+      "awayTeam": {
+        "id": "9hc6qz0cd3abiyhb10rk37f9n",
+        "name": "Lecce U20",
+        "slug": "lecce-u20"
+      },
+      "matchSlug": "inter-u20-vs-lecce-u20",
+      "seriesId": null,
+      "stageId": 95561,
+      "formatId": null,
+      "sortOrder": 31,
+      "mstUtc": 1799319600000,
+      "competitionId": "65ggsqdi6drpa4m8y3gkll25k",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c7ai1pzfhrwzkmpq4bglpxhxw",
+      "rbId": null,
+      "matchName": "Torino U20 vs Genoa U20",
+      "homeTeam": {
+        "id": "6yh3vubnk7rw5w1vanitap40r",
+        "name": "Torino U20",
+        "slug": "torino-u20"
+      },
+      "awayTeam": {
+        "id": "9y57r61d9rcy6mn5k61szfbn4",
+        "name": "Genoa U20",
+        "slug": "genoa-u20"
+      },
+      "matchSlug": "torino-u20-vs-genoa-u20",
+      "seriesId": null,
+      "stageId": 95561,
+      "formatId": null,
+      "sortOrder": 32,
+      "mstUtc": 1799326800000,
+      "competitionId": "65ggsqdi6drpa4m8y3gkll25k",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c6yyrim0p4uhpehpxbma0edxw",
+      "rbId": null,
+      "matchName": "Sassuolo U20 vs Juventus U20",
+      "homeTeam": {
+        "id": "9tlpucve7un7u2bd1vrwod7ke",
+        "name": "Sassuolo U20",
+        "slug": "sassuolo-u20"
+      },
+      "awayTeam": {
+        "id": "3fsdw55zrssxh6n7xsj2hsj52",
+        "name": "Juventus U20",
+        "slug": "juventus-u20"
+      },
+      "matchSlug": "sassuolo-u20-vs-juventus-u20",
+      "seriesId": null,
+      "stageId": 95561,
+      "formatId": null,
+      "sortOrder": 33,
+      "mstUtc": 1799334000000,
+      "competitionId": "65ggsqdi6drpa4m8y3gkll25k",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "macko17973239183294065242",
+      "rbId": null,
+      "matchName": "Yeniçağ FSK vs Ekincispor",
+      "homeTeam": {
+        "id": "macko17685733692055678259",
+        "name": "Yeniçağ FSK",
+        "slug": "yeni%C3%A7a%C4%9F-fsk"
+      },
+      "awayTeam": {
+        "id": "macko17582702638691855578",
+        "name": "Ekincispor",
+        "slug": "ekincispor"
+      },
+      "matchSlug": "yeni%C3%A7a%C4%9F-fsk-vs-ekincispor",
+      "seriesId": 100000774,
+      "stageId": 100000770,
+      "formatId": null,
+      "sortOrder": 34,
+      "mstUtc": 1799319600000,
+      "competitionId": "macko16413686295837732868",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "gyew2crzdaht8cwavrrneuqc",
+      "rbId": null,
+      "matchName": "Central vs Santa Cruz",
+      "homeTeam": {
+        "id": "c5autxr35ii2t2tewxykk3ew7",
+        "name": "Central",
+        "slug": "central"
+      },
+      "awayTeam": {
+        "id": "3ki1ckbgv1axnvo1vj7jmo7yz",
+        "name": "Santa Cruz",
+        "slug": "santa-cruz"
+      },
+      "matchSlug": "central-vs-santa-cruz",
+      "seriesId": null,
+      "stageId": 93054,
+      "formatId": null,
+      "sortOrder": 35,
+      "mstUtc": 1799278200000,
+      "competitionId": "515zp8193llecturbp2mgpv81",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "dpwz0dtpk824d6beu5cnpehp0",
+      "rbId": null,
+      "matchName": "Atl. Mineiro vs Minas do Sul",
+      "homeTeam": {
+        "id": "1f6qzkdjh8fih5ii1eyqmkolq",
+        "name": "Atl. Mineiro",
+        "slug": "atl-mineiro"
+      },
+      "awayTeam": {
+        "id": "adwx2b44jhvsedfluokoevdw4",
+        "name": "Minas do Sul",
+        "slug": "minas-do-sul"
+      },
+      "matchSlug": "atl-mineiro-vs-minas-do-sul",
+      "seriesId": null,
+      "stageId": 93035,
+      "formatId": null,
+      "sortOrder": 36,
+      "mstUtc": 1799272800000,
+      "competitionId": "craznzmzk01hn9gjbj3g3mjah",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "do298t60wq0mua7zr9w0ux89g",
+      "rbId": null,
+      "matchName": "Pouso Alegre vs America MG",
+      "homeTeam": {
+        "id": "3d4kndkrzmayyc2ya0z507a0a",
+        "name": "Pouso Alegre",
+        "slug": "pouso-alegre"
+      },
+      "awayTeam": {
+        "id": "d0tpuy1w8ckf8iiea01t1aob5",
+        "name": "America MG",
+        "slug": "america-mg"
+      },
+      "matchSlug": "pouso-alegre-vs-america-mg",
+      "seriesId": null,
+      "stageId": 93035,
+      "formatId": null,
+      "sortOrder": 37,
+      "mstUtc": 1799272800000,
+      "competitionId": "craznzmzk01hn9gjbj3g3mjah",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "doiwdrnr4w6vzs0myis2ufz84",
+      "rbId": null,
+      "matchName": "Tombense MG vs Democrata SL",
+      "homeTeam": {
+        "id": "5knj6wxpgi0m7g2jtz09md64j",
+        "name": "Tombense MG",
+        "slug": "tombense-mg"
+      },
+      "awayTeam": {
+        "id": "244mi7rky9yle6gfw2s9r133l",
+        "name": "Democrata SL",
+        "slug": "democrata-sl"
+      },
+      "matchSlug": "tombense-mg-vs-democrata-sl",
+      "seriesId": null,
+      "stageId": 93035,
+      "formatId": null,
+      "sortOrder": 38,
+      "mstUtc": 1799272800000,
+      "competitionId": "craznzmzk01hn9gjbj3g3mjah",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "dozd9m64rwyl2omtxbr4zjbx0",
+      "rbId": null,
+      "matchName": "Betim vs Uberlandia",
+      "homeTeam": {
+        "id": "8k76y9w9n4qyhlul8p1nviaui",
+        "name": "Betim",
+        "slug": "betim"
+      },
+      "awayTeam": {
+        "id": "bfthymeo1pj85406eipgmgkx1",
+        "name": "Uberlandia",
+        "slug": "uberlandia"
+      },
+      "matchSlug": "betim-vs-uberlandia",
+      "seriesId": null,
+      "stageId": 93035,
+      "formatId": null,
+      "sortOrder": 39,
+      "mstUtc": 1799274600000,
+      "competitionId": "craznzmzk01hn9gjbj3g3mjah",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "dpg0x42yipe0mobs4w24lqiok",
+      "rbId": null,
+      "matchName": "Villa Nova vs Cruzeiro MG",
+      "homeTeam": {
+        "id": "e4xfgv79zem6wtanvkkfcyi9k",
+        "name": "Villa Nova",
+        "slug": "villa-nova"
+      },
+      "awayTeam": {
+        "id": "bd6vujl7jfv4wtc8gvo1o1t5y",
+        "name": "Cruzeiro MG",
+        "slug": "cruzeiro-mg"
+      },
+      "matchSlug": "villa-nova-vs-cruzeiro-mg",
+      "seriesId": null,
+      "stageId": 93035,
+      "formatId": null,
+      "sortOrder": 40,
+      "mstUtc": 1799281800000,
+      "competitionId": "craznzmzk01hn9gjbj3g3mjah",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bn7nm5xbnpb67ck9i2g0regic",
+      "rbId": null,
+      "matchName": "Maracana CE vs Iguatu",
+      "homeTeam": {
+        "id": "azjv8kezptezsjhtg41uc3fds",
+        "name": "Maracana CE",
+        "slug": "maracana-ce"
+      },
+      "awayTeam": {
+        "id": "e6r10i3zrousv07o04aktjgf0",
+        "name": "Iguatu",
+        "slug": "iguatu"
+      },
+      "matchSlug": "maracana-ce-vs-iguatu",
+      "seriesId": null,
+      "stageId": 93008,
+      "formatId": null,
+      "sortOrder": 41,
+      "mstUtc": 1799274600000,
+      "competitionId": "dwteofckcdxa41bxw5rzalt23",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bmrhwp27o7r0vlf2mwdnupses",
+      "rbId": null,
+      "matchName": "Fortaleza CE vs Itapipoca",
+      "homeTeam": {
+        "id": "1vvaya787s5wg5geudzacya7m",
+        "name": "Fortaleza CE",
+        "slug": "fortaleza-ce"
+      },
+      "awayTeam": {
+        "id": "9jzz0e6kww3ey8hzcefdhvmqh",
+        "name": "Itapipoca",
+        "slug": "itapipoca"
+      },
+      "matchSlug": "fortaleza-ce-vs-itapipoca",
+      "seriesId": null,
+      "stageId": 93008,
+      "formatId": null,
+      "sortOrder": 42,
+      "mstUtc": 1799278200000,
+      "competitionId": "dwteofckcdxa41bxw5rzalt23",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4fh3ifhbj5ya10fhrdfj3n7ro",
+      "rbId": null,
+      "matchName": "Aparecidense vs Goianesia",
+      "homeTeam": {
+        "id": "5yiafvkcy7k65w7lrhlsv2thg",
+        "name": "Aparecidense",
+        "slug": "aparecidense"
+      },
+      "awayTeam": {
+        "id": "900hdhvt6vf1f7ri6z856meyu",
+        "name": "Goianesia",
+        "slug": "goianesia"
+      },
+      "matchSlug": "aparecidense-vs-goianesia",
+      "seriesId": null,
+      "stageId": 93114,
+      "formatId": null,
+      "sortOrder": 43,
+      "mstUtc": 1799272800000,
+      "competitionId": "960sty6j8g82423zpmtu7eaee",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4gqxzy5sia5e88wo7183r0650",
+      "rbId": null,
+      "matchName": "Jataiense vs Vila Nova",
+      "homeTeam": {
+        "id": "620an3iozmwsj5bedj2m4tejw",
+        "name": "Jataiense",
+        "slug": "jataiense"
+      },
+      "awayTeam": {
+        "id": "cwgj5vk5ms2zmt1b3zl528hoc",
+        "name": "Vila Nova",
+        "slug": "vila-nova"
+      },
+      "matchSlug": "jataiense-vs-vila-nova",
+      "seriesId": null,
+      "stageId": 93114,
+      "formatId": null,
+      "sortOrder": 44,
+      "mstUtc": 1799272800000,
+      "competitionId": "960sty6j8g82423zpmtu7eaee",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4gbqpa1z43ke2o6ri39yj10yc",
+      "rbId": null,
+      "matchName": "Goiatuba vs Rio Verde",
+      "homeTeam": {
+        "id": "49gx38u0d4h27a7yi9hz3y5rx",
+        "name": "Goiatuba",
+        "slug": "goiatuba"
+      },
+      "awayTeam": {
+        "id": "2oediog3c7qmu478p2morhwdb",
+        "name": "Rio Verde",
+        "slug": "rio-verde"
+      },
+      "matchSlug": "goiatuba-vs-rio-verde",
+      "seriesId": null,
+      "stageId": 93114,
+      "formatId": null,
+      "sortOrder": 45,
+      "mstUtc": 1799276400000,
+      "competitionId": "960sty6j8g82423zpmtu7eaee",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "4h6le8idzkqe8eow1mqy73gno",
+      "rbId": null,
+      "matchName": "Atl Goianiense vs CRAC",
+      "homeTeam": {
+        "id": "441ion913h05bwxctg48884uh",
+        "name": "Atl Goianiense",
+        "slug": "atl-goianiense"
+      },
+      "awayTeam": {
+        "id": "3xa00mlbtrn82zipojfi6eu4m",
+        "name": "CRAC",
+        "slug": "crac"
+      },
+      "matchSlug": "atl-goianiense-vs-crac",
+      "seriesId": null,
+      "stageId": 93114,
+      "formatId": null,
+      "sortOrder": 46,
+      "mstUtc": 1799280900000,
+      "competitionId": "960sty6j8g82423zpmtu7eaee",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "893brcbg4mkjwqwet1b4bslck",
+      "rbId": null,
+      "matchName": "Foz Iguaçu vs Londrina PR",
+      "homeTeam": {
+        "id": "2irybgqrjzrina2j81xore3fs",
+        "name": "Foz Iguaçu",
+        "slug": "foz-igua%C3%A7u"
+      },
+      "awayTeam": {
+        "id": "2384oiijiadr9rtnttyghcpy1",
+        "name": "Londrina PR",
+        "slug": "londrina-pr"
+      },
+      "matchSlug": "foz-igua%C3%A7u-vs-londrina-pr",
+      "seriesId": null,
+      "stageId": 92968,
+      "formatId": null,
+      "sortOrder": 47,
+      "mstUtc": 1799272800000,
+      "competitionId": "3gjh0wh5rfu4yrnu6gilln9wl",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "88n6a6likqg5yt6n6qeyzlx5g",
+      "rbId": null,
+      "matchName": "Operario vs Maringa",
+      "homeTeam": {
+        "id": "20qba9uby7awmiln4c740pjv",
+        "name": "Operario",
+        "slug": "operario"
+      },
+      "awayTeam": {
+        "id": "7jl63lirxg1z294w7aj2ep7v0",
+        "name": "Maringa",
+        "slug": "maringa"
+      },
+      "matchSlug": "operario-vs-maringa",
+      "seriesId": null,
+      "stageId": 92968,
+      "formatId": null,
+      "sortOrder": 48,
+      "mstUtc": 1799278200000,
+      "competitionId": "3gjh0wh5rfu4yrnu6gilln9wl",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "3t8ywxr0cqzrfyb0xa9aezthw",
+      "rbId": null,
+      "matchName": "Apollon (K) vs Wolfsburg (K)",
+      "homeTeam": {
+        "id": "153sc7rw52n4t3rngw4mtfqgj",
+        "name": "Apollon (K)",
+        "slug": "apollon-k"
+      },
+      "awayTeam": {
+        "id": "6bl19flj1eggw2gw7sya19bof",
+        "name": "Wolfsburg (K)",
+        "slug": "wolfsburg-k"
+      },
+      "matchSlug": "apollon-k-vs-wolfsburg-k",
+      "seriesId": null,
+      "stageId": 98091,
+      "formatId": null,
+      "sortOrder": 49,
+      "mstUtc": 1799316000000,
+      "competitionId": "b5nxbvn1e9zqng5ohfqhboefg",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c4qdhet3m9qg0rk90f0zuqbdg",
+      "rbId": null,
+      "matchName": "Cavalier vs Portmore",
+      "homeTeam": {
+        "id": "3v5e2q2vqn0fgqrbkz6dbfs3i",
+        "name": "Cavalier",
+        "slug": "cavalier"
+      },
+      "awayTeam": {
+        "id": "6g7gropq1hjqf4tumpj5f41sn",
+        "name": "Portmore",
+        "slug": "portmore"
+      },
+      "matchSlug": "cavalier-vs-portmore",
+      "seriesId": null,
+      "stageId": 95406,
+      "formatId": null,
+      "sortOrder": 50,
+      "mstUtc": 1799352000000,
+      "competitionId": "6lrwyoy74oz0t5udrnmuyql6a",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      },
+      "iddaaCode": 3377833,
+      "liveBetting": false
+    },
+    {
+      "id": "bcgwu072ul5ry30sonb5p905w",
+      "rbId": null,
+      "matchName": "Votuporanguense U20 vs Mirassol U20",
+      "homeTeam": {
+        "id": "9x40yg9gaiu4pfzw8w7k05sky",
+        "name": "Votuporanguense U20",
+        "slug": "votuporanguense-u20"
+      },
+      "awayTeam": {
+        "id": "bzsqg8gfwo8oucbi2acakrbvt",
+        "name": "Mirassol U20",
+        "slug": "mirassol-u20"
+      },
+      "matchSlug": "votuporanguense-u20-vs-mirassol-u20",
+      "seriesId": 28769,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 51,
+      "mstUtc": 1799271900000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bctzhm36lyuibl13o6ss6kt1w",
+      "rbId": null,
+      "matchName": "Paulistano MT vs Fortaleza U20",
+      "homeTeam": {
+        "id": "dspsk7sovysd76fsdr7xcb3f8",
+        "name": "Paulistano MT",
+        "slug": "paulistano-mt"
+      },
+      "awayTeam": {
+        "id": "531qfc1t9il0dmeb3f6ppaqym",
+        "name": "Fortaleza U20",
+        "slug": "fortaleza-u20"
+      },
+      "matchSlug": "paulistano-mt-vs-fortaleza-u20",
+      "seriesId": 28769,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 52,
+      "mstUtc": 1799280000000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bjt2p2enyv5bs2u1czincap78",
+      "rbId": null,
+      "matchName": "Olimpia U20 vs Bragantino U20",
+      "homeTeam": {
+        "id": "80f3ze78n56x0vd51lyfcxxpl",
+        "name": "Olimpia U20",
+        "slug": "olimpia-u20"
+      },
+      "awayTeam": {
+        "id": "6ictekj4bqf3006n3j1zyv9e5",
+        "name": "Bragantino U20",
+        "slug": "bragantino-u20"
+      },
+      "matchSlug": "olimpia-u20-vs-bragantino-u20",
+      "seriesId": 28791,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 53,
+      "mstUtc": 1799272800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bm4wtpr5vhtenbb2c9spt95p0",
+      "rbId": null,
+      "matchName": "Fluminense PI U20 vs Vitoria U20",
+      "homeTeam": {
+        "id": "b768vrs24nhsya073vvma7q7e",
+        "name": "Fluminense PI U20",
+        "slug": "fluminense-pi-u20"
+      },
+      "awayTeam": {
+        "id": "2nslnw860byii5ip2ycagf9yr",
+        "name": "Vitoria U20",
+        "slug": "vitoria-u20"
+      },
+      "matchSlug": "fluminense-pi-u20-vs-vitoria-u20",
+      "seriesId": 28792,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 54,
+      "mstUtc": 1799271900000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "blrvkykl762bhwmq289no3cic",
+      "rbId": null,
+      "matchName": "VOCEM U20 vs CSA U20",
+      "homeTeam": {
+        "id": "dgocs0ufu2wrkeqm2eeie17je",
+        "name": "VOCEM U20",
+        "slug": "vocem-u20"
+      },
+      "awayTeam": {
+        "id": "94n80ilk2nmmq68ay33di959c",
+        "name": "CSA U20",
+        "slug": "csa-u20"
+      },
+      "matchSlug": "vocem-u20-vs-csa-u20",
+      "seriesId": 28792,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 55,
+      "mstUtc": 1799280000000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bo3rl228y74qad4rlelchzxn8",
+      "rbId": null,
+      "matchName": "Grêmio P. U20 vs Bangu U20",
+      "homeTeam": {
+        "id": "7jvanhx1elvtc6u8qc0rqldzk",
+        "name": "Grêmio P. U20",
+        "slug": "gr%C3%AAmio-p-u20"
+      },
+      "awayTeam": {
+        "id": "6en6hdx7698hpxpcefi5tiyvw",
+        "name": "Bangu U20",
+        "slug": "bangu-u20"
+      },
+      "matchSlug": "gr%C3%AAmio-p-u20-vs-bangu-u20",
+      "seriesId": 28793,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 56,
+      "mstUtc": 1799271900000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bogundjbz9iqtw1cvrhk6r7ro",
+      "rbId": null,
+      "matchName": "Rio Branco U20 vs Chapecoense U20",
+      "homeTeam": {
+        "id": "4t80582vjwol6g8vm8nydzfd1",
+        "name": "Rio Branco U20",
+        "slug": "rio-branco-u20"
+      },
+      "awayTeam": {
+        "id": "ds0lya73r5woimf4r8f6ioyyh",
+        "name": "Chapecoense U20",
+        "slug": "chapecoense-u20"
+      },
+      "matchSlug": "rio-branco-u20-vs-chapecoense-u20",
+      "seriesId": 28793,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 57,
+      "mstUtc": 1799280000000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bqtc962q4jlspspiiyp88c0lw",
+      "rbId": null,
+      "matchName": "Monte Roraima U20 vs America RN U20",
+      "homeTeam": {
+        "id": "cjfaisbian073nsf7501lq8es",
+        "name": "Monte Roraima U20",
+        "slug": "monte-roraima-u20"
+      },
+      "awayTeam": {
+        "id": "2yk2p1ae945ud5p83gqogy73h",
+        "name": "America RN U20",
+        "slug": "america-rn-u20"
+      },
+      "matchSlug": "monte-roraima-u20-vs-america-rn-u20",
+      "seriesId": 28794,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 58,
+      "mstUtc": 1799272800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bssvkcvksi2ny2jyvh2sa08pg",
+      "rbId": null,
+      "matchName": "Real Soccer U20 vs Cerrado U20",
+      "homeTeam": {
+        "id": "4ugw15rf18hh6tr64i5xe5n2s",
+        "name": "Real Soccer U20",
+        "slug": "real-soccer-u20"
+      },
+      "awayTeam": {
+        "id": "86040s0c1obmm8f20pht3s36c",
+        "name": "Cerrado U20",
+        "slug": "cerrado-u20"
+      },
+      "matchSlug": "real-soccer-u20-vs-cerrado-u20",
+      "seriesId": 28795,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 59,
+      "mstUtc": 1799271900000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bt5xlr9v0a8gni92iqwc8vok4",
+      "rbId": null,
+      "matchName": "Tirol U20 vs Corinthians U20",
+      "homeTeam": {
+        "id": "39hsqnhm2kjjqep8f8j1589g",
+        "name": "Tirol U20",
+        "slug": "tirol-u20"
+      },
+      "awayTeam": {
+        "id": "50goucrprhtzi32672ftd32o8",
+        "name": "Corinthians U20",
+        "slug": "corinthians-u20"
+      },
+      "matchSlug": "tirol-u20-vs-corinthians-u20",
+      "seriesId": 28795,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 60,
+      "mstUtc": 1799280000000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "bzrgtgevf8c7pw3gaxz9d7kt0",
+      "rbId": null,
+      "matchName": "JI-Parana U20 vs Bahia U20",
+      "homeTeam": {
+        "id": "arlljs7o7z99xhyc4vjd8thbt",
+        "name": "JI-Parana U20",
+        "slug": "ji-parana-u20"
+      },
+      "awayTeam": {
+        "id": "cep1xqxme277akvrj9u41zwrd",
+        "name": "Bahia U20",
+        "slug": "bahia-u20"
+      },
+      "matchSlug": "ji-parana-u20-vs-bahia-u20",
+      "seriesId": 28771,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 61,
+      "mstUtc": 1799351100000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c4t1oq28cl4apnhjvvu8a58us",
+      "rbId": null,
+      "matchName": "QFC U20 vs Botafogo U20",
+      "homeTeam": {
+        "id": "bvdp0tlkuzkhqpww25z61ma6s",
+        "name": "QFC U20",
+        "slug": "qfc-u20"
+      },
+      "awayTeam": {
+        "id": "68ggbakn6cpefwadcsvpvyxd6",
+        "name": "Botafogo U20",
+        "slug": "botafogo-u20"
+      },
+      "matchSlug": "qfc-u20-vs-botafogo-u20",
+      "seriesId": 28773,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 62,
+      "mstUtc": 1799272800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c6ru0q5pz4ai287kmecjatl3o",
+      "rbId": null,
+      "matchName": "I9 U20 vs Botafogo U20",
+      "homeTeam": {
+        "id": "2sznrjx4ruvpnh7a54pbdnv2s",
+        "name": "I9 U20",
+        "slug": "i9-u20"
+      },
+      "awayTeam": {
+        "id": "8gb5fglmwl0oza4ht6a09018p",
+        "name": "Botafogo U20",
+        "slug": "botafogo-u20"
+      },
+      "matchSlug": "i9-u20-vs-botafogo-u20",
+      "seriesId": 28774,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 63,
+      "mstUtc": 1799271900000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c74tw3jq6rnqatjae21mdck5w",
+      "rbId": null,
+      "matchName": "Uniao ABC U20 vs Coritiba U20",
+      "homeTeam": {
+        "id": "ad9zfspygw4fc89tn7w0iq8db",
+        "name": "Uniao ABC U20",
+        "slug": "uniao-abc-u20"
+      },
+      "awayTeam": {
+        "id": "dvldmpiipqxzl5pmm3r2vidkx",
+        "name": "Coritiba U20",
+        "slug": "coritiba-u20"
+      },
+      "matchSlug": "uniao-abc-u20-vs-coritiba-u20",
+      "seriesId": 28774,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 64,
+      "mstUtc": 1799280000000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "c93gh57oiahhcluzd5tp0q9ec",
+      "rbId": null,
+      "matchName": "Capitao Poço U20 vs Sao Paulo U20",
+      "homeTeam": {
+        "id": "9rk1oab2m28h3sgjlahfuowt0",
+        "name": "Capitao Poço U20",
+        "slug": "capitao-po%C3%A7o-u20"
+      },
+      "awayTeam": {
+        "id": "6ul8wzzjpkjusdsz5ueosaugn",
+        "name": "Sao Paulo U20",
+        "slug": "sao-paulo-u20"
+      },
+      "matchSlug": "capitao-po%C3%A7o-u20-vs-sao-paulo-u20",
+      "seriesId": 28775,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 65,
+      "mstUtc": 1799352000000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "cdrqtvzw6kw6rr0qw01dnqkno",
+      "rbId": null,
+      "matchName": "Cosmopolitano U20 vs Agua Santa U20",
+      "homeTeam": {
+        "id": "d9vqbcy4jzftkvjoeb52lh638",
+        "name": "Cosmopolitano U20",
+        "slug": "cosmopolitano-u20"
+      },
+      "awayTeam": {
+        "id": "1cv3gxm1bgzef5t3apebwsnb4",
+        "name": "Agua Santa U20",
+        "slug": "agua-santa-u20"
+      },
+      "matchSlug": "cosmopolitano-u20-vs-agua-santa-u20",
+      "seriesId": 28777,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 66,
+      "mstUtc": 1799322300000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "ce4p7no8x6ivpqc6qnlmss3ro",
+      "rbId": null,
+      "matchName": "Madureira U20 vs Remo U20",
+      "homeTeam": {
+        "id": "cn1b957howmudxzrr20es0s89",
+        "name": "Madureira U20",
+        "slug": "madureira-u20"
+      },
+      "awayTeam": {
+        "id": "dyyhshfmcj1ntkhata83heu2f",
+        "name": "Remo U20",
+        "slug": "remo-u20"
+      },
+      "matchSlug": "madureira-u20-vs-remo-u20",
+      "seriesId": 28777,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 67,
+      "mstUtc": 1799344800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "cifjidsj5jf5nr1iifb8f9iqc",
+      "rbId": null,
+      "matchName": "Campo Grande vs Ceara U20",
+      "homeTeam": {
+        "id": "d3pxk66qj48v16ypfury883ys",
+        "name": "Campo Grande",
+        "slug": "campo-grande"
+      },
+      "awayTeam": {
+        "id": "elrxpal3uhlyeqtelcy5pll47",
+        "name": "Ceara U20",
+        "slug": "ceara-u20"
+      },
+      "matchSlug": "campo-grande-vs-ceara-u20",
+      "seriesId": 28779,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 69,
+      "mstUtc": 1799350200000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "cismn5lo8jgmehlywj4nqm1as",
+      "rbId": null,
+      "matchName": "Flamengo U20 vs Piracicaba U20",
+      "homeTeam": {
+        "id": "e3ftnq3prc98akdn2wldku64x",
+        "name": "Flamengo U20",
+        "slug": "flamengo-u20"
+      },
+      "awayTeam": {
+        "id": "34vnbm7frnb3epg6d6un6sfdl",
+        "name": "Piracicaba U20",
+        "slug": "piracicaba-u20"
+      },
+      "matchSlug": "flamengo-u20-vs-piracicaba-u20",
+      "seriesId": 28779,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 68,
+      "mstUtc": 1799344800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "ckryo6v2fvmtuxq1yz5ectrtg",
+      "rbId": null,
+      "matchName": "3º Milênio vs Portuguesa U20",
+      "homeTeam": {
+        "id": "a5eanksxhs2vchzxujp9w6f4k",
+        "name": "3º Milênio",
+        "slug": "3%C2%BA-mil%C3%AAnio"
+      },
+      "awayTeam": {
+        "id": "df7x709xjq4tgprrkq457mw84",
+        "name": "Portuguesa U20",
+        "slug": "portuguesa-u20"
+      },
+      "matchSlug": "3%C2%BA-mil%C3%AAnio-vs-portuguesa-u20",
+      "seriesId": 28781,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 70,
+      "mstUtc": 1799351100000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "cpg2uij8nees3qz6uiyxy6hw4",
+      "rbId": null,
+      "matchName": "Sobradinho U20 vs America U20",
+      "homeTeam": {
+        "id": "bl1ha5v3025b4auwrk40i0ftq",
+        "name": "Sobradinho U20",
+        "slug": "sobradinho-u20"
+      },
+      "awayTeam": {
+        "id": "80oo1z57qoq0sctk1325r0fyw",
+        "name": "America U20",
+        "slug": "america-u20"
+      },
+      "matchSlug": "sobradinho-u20-vs-america-u20",
+      "seriesId": 28783,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 71,
+      "mstUtc": 1799322300000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "cpt6lhu79zz6ijuukwgfrzdhw",
+      "rbId": null,
+      "matchName": "IAC U20 vs Ferroviaria U20",
+      "homeTeam": {
+        "id": "crapt4mqbibefdrwjknzfpyj8",
+        "name": "IAC U20",
+        "slug": "iac-u20"
+      },
+      "awayTeam": {
+        "id": "b7ba6pr77mhte3h9epngw6t8o",
+        "name": "Ferroviaria U20",
+        "slug": "ferroviaria-u20"
+      },
+      "matchSlug": "iac-u20-vs-ferroviaria-u20",
+      "seriesId": 28783,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 72,
+      "mstUtc": 1799344800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "cuga4t832d2kpxi3ra3s078d0",
+      "rbId": null,
+      "matchName": "ACG U20 vs Sao Jose EC U20",
+      "homeTeam": {
+        "id": "487z4vfn15wmz0ib622fu6k9g",
+        "name": "ACG U20",
+        "slug": "acg-u20"
+      },
+      "awayTeam": {
+        "id": "bvo4yst7ts3d7bd9b3oy2fs",
+        "name": "Sao Jose EC U20",
+        "slug": "sao-jose-ec-u20"
+      },
+      "matchSlug": "acg-u20-vs-sao-jose-ec-u20",
+      "seriesId": 28785,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 73,
+      "mstUtc": 1799344800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "cypffnwvqlhqiuznoao1wwbh0",
+      "rbId": null,
+      "matchName": "Sao Paulo AP U20 vs Juventude U20",
+      "homeTeam": {
+        "id": "3mr8214v05n25df74zgvnn696",
+        "name": "Sao Paulo AP U20",
+        "slug": "sao-paulo-ap-u20"
+      },
+      "awayTeam": {
+        "id": "65byvto7j2jl9abfc2fvoehmf",
+        "name": "Juventude U20",
+        "slug": "juventude-u20"
+      },
+      "matchSlug": "sao-paulo-ap-u20-vs-juventude-u20",
+      "seriesId": 28787,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 74,
+      "mstUtc": 1799351100000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "d5oyxycypc9w0jvpxy62h6x3o",
+      "rbId": null,
+      "matchName": "Nacional U20 vs Bernardo U20",
+      "homeTeam": {
+        "id": "b40dldq2c96a8jzu7pcq7xsex",
+        "name": "Nacional U20",
+        "slug": "nacional-u20"
+      },
+      "awayTeam": {
+        "id": "70ba08ruxnu8x99vgwcgubi85",
+        "name": "Bernardo U20",
+        "slug": "bernardo-u20"
+      },
+      "matchSlug": "nacional-u20-vs-bernardo-u20",
+      "seriesId": 28797,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 75,
+      "mstUtc": 1799322300000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "d62ndsn9t64363ybto9w8dlhw",
+      "rbId": null,
+      "matchName": "Patriotas U20 vs Recife U20",
+      "homeTeam": {
+        "id": "efrixg0x5m90p0liaoomkucd0",
+        "name": "Patriotas U20",
+        "slug": "patriotas-u20"
+      },
+      "awayTeam": {
+        "id": "7os1cm41l3lovmpz5y9iqof3k",
+        "name": "Recife U20",
+        "slug": "recife-u20"
+      },
+      "matchSlug": "patriotas-u20-vs-recife-u20",
+      "seriesId": 28797,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 76,
+      "mstUtc": 1799344800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "dcp75bpec2ogybtyfeo70lh5g",
+      "rbId": null,
+      "matchName": "Paysandu U20 vs Atletico GO U20",
+      "homeTeam": {
+        "id": "af6f6nife5kcjdkeurqrk427s",
+        "name": "Paysandu U20",
+        "slug": "paysandu-u20"
+      },
+      "awayTeam": {
+        "id": "awg98ukkvp3ia8iln6l297vo4",
+        "name": "Atletico GO U20",
+        "slug": "atletico-go-u20"
+      },
+      "matchSlug": "paysandu-u20-vs-atletico-go-u20",
+      "seriesId": 28800,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 77,
+      "mstUtc": 1799322300000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "dd23h60xjot3gqmokd40j1uz8",
+      "rbId": null,
+      "matchName": "Ibrachina U20 vs Brasiliense U20",
+      "homeTeam": {
+        "id": "60xw1axqg71tnjqx27n1vbv9w",
+        "name": "Ibrachina U20",
+        "slug": "ibrachina-u20"
+      },
+      "awayTeam": {
+        "id": "9tbg0q7szvx89lzpvjwzbm13o",
+        "name": "Brasiliense U20",
+        "slug": "brasiliense-u20"
+      },
+      "matchSlug": "ibrachina-u20-vs-brasiliense-u20",
+      "seriesId": 28800,
+      "stageId": 92749,
+      "formatId": null,
+      "sortOrder": 78,
+      "mstUtc": 1799344800000,
+      "competitionId": "dnr2hx1avqkwv50eujxo9xuki",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "gn09afbqza0mjrq19vr8zh90",
+      "rbId": null,
+      "matchName": "Persekabpas vs Perseden",
+      "homeTeam": {
+        "id": "z25f58s2qbnbm4il96vdz35e",
+        "name": "Persekabpas",
+        "slug": "persekabpas"
+      },
+      "awayTeam": {
+        "id": "1qcntguu5cbd8h0fscs6a2gwd",
+        "name": "Perseden",
+        "slug": "perseden"
+      },
+      "matchSlug": "persekabpas-vs-perseden",
+      "seriesId": 28854,
+      "stageId": 92824,
+      "formatId": null,
+      "sortOrder": 79,
+      "mstUtc": 1799310600000,
+      "competitionId": "3rgsage2x9nj6c7220m08ll3o",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "g9ufrkotfhtz26nqcicqx5w4",
+      "rbId": null,
+      "matchName": "Persipal vs PSN Ngada",
+      "homeTeam": {
+        "id": "475tr55acy91f7uca7z5fcmzu",
+        "name": "Persipal",
+        "slug": "persipal"
+      },
+      "awayTeam": {
+        "id": "aysjrca6z3gl9zjy8yhk4p4b8",
+        "name": "PSN Ngada",
+        "slug": "psn-ngada"
+      },
+      "matchSlug": "persipal-vs-psn-ngada",
+      "seriesId": 28854,
+      "stageId": 92824,
+      "formatId": null,
+      "sortOrder": 80,
+      "mstUtc": 1799310600000,
+      "competitionId": "3rgsage2x9nj6c7220m08ll3o",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "285ptc704wz43v9am8bxl3uhg",
+      "rbId": null,
+      "matchName": "ASA (K) vs H. Ra'anana (K)",
+      "homeTeam": {
+        "id": "2v7i8d3n1ilpiiquzdgzu54k8",
+        "name": "ASA (K)",
+        "slug": "asa-k"
+      },
+      "awayTeam": {
+        "id": "8pa1jfz0yxbo9iyk2m2s67t5l",
+        "name": "H. Ra'anana (K)",
+        "slug": "h-raanana-k"
+      },
+      "matchSlug": "asa-k-vs-h-raanana-k",
+      "seriesId": null,
+      "stageId": 95134,
+      "formatId": null,
+      "sortOrder": 81,
+      "mstUtc": 1799337600000,
+      "competitionId": "55wk5bkpezt6g1idk4yl7rpaj",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "28g2s5g9sjq86lxxp3hurvz10",
+      "rbId": null,
+      "matchName": "B. Netanya (K) vs H Jerusalem (K)",
+      "homeTeam": {
+        "id": "8q93zoci83rdl46fjcuvzumtb",
+        "name": "B. Netanya (K)",
+        "slug": "b-netanya-k"
+      },
+      "awayTeam": {
+        "id": "d95jryzgbvn45b7708it4df6c",
+        "name": "H Jerusalem (K)",
+        "slug": "h-jerusalem-k"
+      },
+      "matchSlug": "b-netanya-k-vs-h-jerusalem-k",
+      "seriesId": null,
+      "stageId": 95134,
+      "formatId": null,
+      "sortOrder": 82,
+      "mstUtc": 1799337600000,
+      "competitionId": "55wk5bkpezt6g1idk4yl7rpaj",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "27vk6qqa8edbuub9825j0rspg",
+      "rbId": null,
+      "matchName": "M. Holon (K) vs Kiryat Gat (K)",
+      "homeTeam": {
+        "id": "7mfjq0o0rsqctjjcuy3xsmz4v",
+        "name": "M. Holon (K)",
+        "slug": "m-holon-k"
+      },
+      "awayTeam": {
+        "id": "3okjyfpz5oyx1sz3udhixytxi",
+        "name": "Kiryat Gat (K)",
+        "slug": "kiryat-gat-k"
+      },
+      "matchSlug": "m-holon-k-vs-kiryat-gat-k",
+      "seriesId": null,
+      "stageId": 95134,
+      "formatId": null,
+      "sortOrder": 83,
+      "mstUtc": 1799337600000,
+      "competitionId": "55wk5bkpezt6g1idk4yl7rpaj",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": "28pz0izrkgueg7ltl0pvgh9g4",
+      "rbId": null,
+      "matchName": "MK Hadera (K) vs H. Tel Aviv (K)",
+      "homeTeam": {
+        "id": "5no7dqie3x355xfdp6jybcbll",
+        "name": "MK Hadera (K)",
+        "slug": "mk-hadera-k"
+      },
+      "awayTeam": {
+        "id": "8eh0ndg2e5m1748c56l01ocgk",
+        "name": "H. Tel Aviv (K)",
+        "slug": "h-tel-aviv-k"
+      },
+      "matchSlug": "mk-hadera-k-vs-h-tel-aviv-k",
+      "seriesId": null,
+      "stageId": 95134,
+      "formatId": null,
+      "sortOrder": 84,
+      "mstUtc": 1799337600000,
+      "competitionId": "55wk5bkpezt6g1idk4yl7rpaj",
+      "periodId": 16,
+      "periodStart": null,
+      "lastUpdated": 1798807139000,
+      "status": "timestamp",
+      "state": "pre",
+      "substate": "none",
+      "score": {
+        "home": "",
+        "away": "",
+        "ht": null,
+        "agg": null,
+        "pen": null
+      },
+      "statusBoxContent": null,
+      "winner": null,
+      "advancingTeam": null,
+      "redCards": {
+        "home": 0,
+        "away": 0
+      }
+    }
+  ],
+  "mackolikOdds": {}
+}
